@@ -1,0 +1,36 @@
+# 2002 Ariz. Sess. Laws, 2R, ch. 135 (HB2018): regulating fertilizer; state preemption
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-fifth Legislature
+Second Regular Session
+2002
+
+CHAPTER 135
+
+HOUSE BILL 2018
+
+AN ACT
+
+AMENDING TITLE 3, CHAPTER 2, ARTICLE 3, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 3-263; RELATING TO FERTILIZERS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2018
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 3, chapter 2, article 3, Arizona Revised Statutes, is 2
+amended by adding section 3-263, to read: 3
+3-263.  Fertilizer labeling regulation; state preemption 4
+THE PROVISIONS OF THIS ARTICLE AND THE RULES THAT IMPLEMENT THIS 5
+ARTICLE ARE OF STATEWIDE CONCERN.  THE LABELING OF FERTILIZERS AND OTHER 6
+SUBSTANCES REGULATED PURSUANT TO THIS ARTICLE ARE NOT SUBJECT TO FURTHER 7
+REGULATION BY A COUNTY, CITY, TOWN OR OTHER POLITICAL SUBDIVISION OF THIS 8
+STATE.  9
+
+APPROVED BY THE GOVERNOR MAY 6, 2002.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 7, 2002.
