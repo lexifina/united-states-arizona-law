@@ -1,0 +1,85 @@
+# 2002 Ariz. Sess. Laws, 2R, ch. 205 (SB1337): light rail safety; ADOT oversight
+
+House Engrossed Senate Bill
+
+State of Arizona
+Senate
+Forty-fifth Legislature
+Second Regular Session
+2002
+
+CHAPTER 205
+
+SENATE BILL 1337
+
+AN ACT
+
+AMENDING SECTION 12-820.01, ARIZONA REVISED STATUTES; AMENDING TITLE 28,
+ARIZONA REVISED STATUTES, BY ADDING CHAPTER 27; RELATING TO LIGHT RAIL
+TRANSIT SYSTEM SAFETY.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1337
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 12-820.01, Arizona Revised Statutes, is amended to 2
+read: 3
+12-820.01.  Absolute immunity 4
+A.  A public entity shall not be liable for acts and omissions of its 5
+employees constituting EITHER OF THE FOLLOWING: 6
+1.  The exercise of a judicial or legislative function; or. 7
+2.  The exercise of an administrative function involving the 8
+determination of fundamental governmental policy. 9
+B.  The determination of a fundamental governmental policy involves the 10
+exercise of discretion and shall include, but is not limited to: 11
+1.  A determination of whether to seek or whether to provide the 12
+resources necessary for ANY OF THE FOLLOWING: 13
+(a)  The purchase of equipment, . 14
+(b)  The construction or maintenance of facilities, . 15
+(c)  The hiring of personnel, or. 16
+(d)  The provision of governmental services. 17
+2.  A determination of whether and how to spend existing resources, 18
+including those allocated for equipment, facilities and personnel. 19
+3.  The licensing and regulation of any profession or occupation. 20
+4.  THE ESTABLISHMENT, IMPLEMENTATION AND ENFORCEMENT OF MINIMUM SAFETY 21
+STANDARDS FOR LIGHT RAIL TRANSIT SYSTEMS.  22
+Sec. 2.  Title 28, Arizona Revised Statutes, is amended by adding 23
+chapter 27, to read: 24
+CHAPTER 27 25
+LIGHT RAIL TRANSIT SYSTEM SAFETY 26
+ARTICLE 1.  GENERAL PROVISIONS 27
+28-9201.  Minimum safety standards; violation 28
+A.  AS PRESCRIBED BY 49 UNITED STATES CODE SECTION 5330 AND 49 CODE OF 29
+FEDERAL REGULATIONS PART 659 (1995), THE DEPARTMENT SHALL ESTABLISH, 30
+IMPLEMENT AND ENFORCE MINIMUM SAFETY STANDARDS FOR LIGHT RAIL TRANSIT SYSTEMS 31
+IN A COUNTY WITH A POPULATION OF MORE THAN ONE MILLION FIVE HUNDRED THOUSAND 32
+PERSONS.  33
+B.  IF THE DEPARTMENT DISCOVERS A VIOLATION OF THE SAFETY STANDARDS 34
+PRESCRIBED IN SUBSECTION A, THE DEPARTMENT SHALL REPORT THE VIOLATION IN 35
+WRITING TO THE FEDERAL TRANSIT ADMINISTRATION. 36
+28-9202.  Public records; confidentiality 37
+THE DEPARTMENT'S INFORMATION RELATING TO THE SAFETY OVERSIGHT OF LIGHT 38
+RAIL TRANSIT SYSTEMS IN A COUNTY WITH A POPULATION OF MORE THAN ONE MILLION 39
+FIVE HUNDRED THOUSAND PERSONS IS A PUBLIC RECORD PURSUANT TO TITLE 39, 40
+CHAPTER 1, EXCEPT THAT, IF THE DIRECTOR, IN CONSULTATION WITH THE FEDERAL 41
+TRANSIT ADMINISTRATION, DETERMINES THE RELEASE OF CERTAIN INFORMATION WOULD 42
+THREATEN THE SAFETY AND SECURITY OF THE PUBLIC, THE DIRECTOR MAY KEEP THE 43
+INFORMATION CONFIDENTIAL. 44
+28-9203.  Risk management; payment of costs 45
+THE ORGANIZATION THAT OPERATES A LIGHT RAIL TRANSIT SYSTEM SHALL: 46
+
+S.B. 1337
+
+1.  PAY FOR ANY RISK MANAGEMENT COSTS THE DEPARTMENT INCURS RESULTING 1
+FROM THE DEPARTMENT'S SAFETY OVERSIGHT OF LIGHT RAIL TRANSIT SYSTEMS PURSUANT 2
+TO THIS CHAPTER. 3
+2.  PAY FOR JUDGMENTS AGAINST THIS STATE RESULTING FROM THE 4
+DEPARTMENT'S SAFETY OVERSIGHT OF LIGHT RAIL TRANSIT SYSTEMS PURSUANT TO THIS 5
+CHAPTER. 6
+3.  PAY THE DEPARTMENT'S COSTS RESULTING FROM ADMINISTERING THIS 7
+CHAPTER. 8
+
+APPROVED BY THE GOVERNOR MAY 09, 2002.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 09, 2002.
