@@ -1,0 +1,92 @@
+# 2004 Ariz. Sess. Laws, 2R, ch. 49 (HB2046): clinical laboratories; examination of specimens
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-sixth Legislature
+Second Regular Session
+2004
+
+CHAPTER 49
+
+HOUSE BILL 2046
+
+AN ACT
+
+AMENDING TITLE 36, CHAPTER 4.1, ARTICLE 2, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 36-466; RELATING TO THE CLINICAL LABORATORY ADVISORY
+COMMITTEE.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2046
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 36, chapter 4.1, article 2, Arizona Revised Statutes, 2
+is amended by adding section 36-466, to read: 3
+36-466.  Advisory committee on clinical laboratories; 4
+membership; duties; definition 5
+A.  THE ADVISORY COMMITTEE ON CLINICAL LABORATORIES IS ESTABLISHED 6
+CONSISTING OF THE FOLLOWING MEMBERS: 7
+1.  FOUR PHYSICIANS WHO ARE LICENSED PURSUANT TO TITLE 32, CHAPTER 13 8
+OR 17 AND WHO ARE ACTIVELY ENGAGED IN THE PRACTICE OF MEDICINE.  THE DIRECTOR 9
+SHALL APPOINT THESE MEMBERS.  10
+2.  TWO PHYSICIANS WHO ARE LICENSED PURSUANT TO TITLE 32, CHAPTER 13 OR 11
+17 AND WHO ARE EMPLOYED BY A CLINICAL LABORATORY AS PATHOLOGISTS.  THE 12
+DIRECTOR SHALL APPOINT THESE MEMBERS. 13
+3.  THE DIRECTOR OR THE DIRECTOR’S DESIGNEE. 14
+B.  THE COMMITTEE SHALL: 15
+1.  ANNUALLY SELECT A CHAIRPERSON AND VICE-CHAIRPERSON FROM AMONG ITS 16
+MEMBERS. 17
+2.  ADVISE THE DEPARTMENT IN DEVELOPING A LIST OF DIRECT ACCESS TESTS. 18
+THE DEPARTMENT SHALL MAKE THE LIST OF DIRECT ACCESS TESTS AVAILABLE TO THE 19
+PUBLIC. 20
+3.  ADVISE THE DEPARTMENT ON THE USE AND RENEWAL OF STANDING ORDERS.  21
+4.  CONDUCT REGULAR MEETINGS AT THE CALL OF THE CHAIRPERSON OR A 22
+MAJORITY OF THE COMMITTEE MEMBERS. 23
+C.  THE DEPARTMENT'S DESIGNATION OF A TEST AS A DIRECT ACCESS TEST DOES 24
+NOT REQUIRE THAT THE TEST BE COVERED BY A HEALTH INSURANCE PLAN OR PRODUCT 25
+PURSUANT TO TITLE 20 OR BY ANY PROGRAM ADMINISTERED BY THE ARIZONA HEALTH 26
+CARE COST CONTAINMENT SYSTEM ADMINISTRATION PURSUANT TO CHAPTER 29 OF THIS 27
+TITLE. 28
+D.  THE DEPARTMENT SHALL ADOPT RULES BASED ON THE RECOMMENDATIONS OF 29
+THE ADVISORY COMMITTEE.  30
+E.  COMMITTEE MEMBERS ARE NOT ELIGIBLE TO RECEIVE COMPENSATION OR 31
+REIMBURSEMENT OF EXPENSES. 32
+F.  THE DEPARTMENT SHALL PROVIDE NECESSARY STAFF SERVICES TO THE 33
+COMMITTEE.  34
+G.  THE APPOINTED COMMITTEE MEMBERS SERVE THREE YEAR TERMS.  35
+H.  FOR THE PURPOSES OF THIS SECTION, "DIRECT ACCESS TESTS" MEANS TESTS 36
+THAT MAY BE OBTAINED WITHOUT A PHYSICIAN REFERRAL INCLUDING TESTS THAT HAVE 37
+BEEN GRANTED WAIVED STATUS UNDER THE FEDERAL CLINICAL LABORATORY IMPROVEMENT 38
+AMENDMENTS OF 1988 (P.L. 100-518).  DIRECT ACCESS TESTS DO NOT INCLUDE TESTS 39
+THAT ARE REQUIRED TO BE REPORTED TO THIS STATE FOR PUBLIC HEALTH AND SAFETY 40
+REASONS.  41
+
+H.B. 2046
+
+Sec. 2.  Initial terms of members of the advisory committee on 1
+clinical laboratories 2
+A.  Notwithstanding section 36-466, Arizona Revised Statutes, as added 3
+by this act, the initial terms of the appointed members of the advisory 4
+committee on clinical laboratories are: 5
+1.  Two terms ending January 31, 2005. 6
+2.  Two terms ending January 31, 2006. 7
+3.  Two terms ending January 31, 2007. 8
+B.  The director of the department of health services shall make all 9
+subsequent appointments as prescribed by statute. 10
+Sec. 3.  Exemption from rule making 11
+A.  To implement the requirements of section 36-466, Arizona Revised 12
+Statutes, as added by this act, the department of health services is exempt 13
+from the rule making requirements of title 41, chapter 6, Arizona Revised 14
+Statutes, for one year after the effective date of this act. 15
+B.  The department shall hold at least one hearing to provide the 16
+public with an opportunity to comment on the proposed rules. 17
+C.  The department shall submit the notice of hearing and proposed 18
+rules to the secretary of state for publication pursuant to title 41, chapter 19
+6, article 2, Arizona Revised Statutes. 20
+
+APPROVED BY THE GOVERNOR APRIL 7, 2004.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 7, 2004.
