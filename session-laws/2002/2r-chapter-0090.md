@@ -1,0 +1,60 @@
+# 2002 Ariz. Sess. Laws, 2R, ch. 90 (HB2427): liquefied petroleum gas containers
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-fifth Legislature
+Second Regular Session
+2002
+
+CHAPTER 90
+
+HOUSE BILL 2427
+
+AN ACT
+
+AMENDING SECTION 36-1621, ARIZONA REVISED STATUTES; AMENDING TITLE 36,
+CHAPTER 13, ARTICLE 2, ARIZONA REVISED STATUTES, BY ADDING SECTION
+36-1624.01; RELATING TO PUBLIC SAFETY.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2427
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 36-1621, Arizona Revised Statutes, is amended to 2
+read: 3
+36-1621.  Definitions 4
+In this article, unless the context otherwise requires: 5
+1.  "CYLINDER" MEANS A PORTABLE CONTAINER THAT IS CONSTRUCTED TO UNITED 6
+STATES DEPARTMENT OF TRANSPORTATION SPECIFICATIONS THAT HAS LESS THAN TWO 7
+HUNDRED THIRTY-NINE POUNDS OF WATER CAPACITY AND THAT IS CAPABLE OF STORING 8
+LIQUEFIED PETROLEUM GAS. 9
+1.  2.  "Gas appliance" means an appliance which is designed or used 10
+for the combustion of natural gas, manufactured gas, liquefied petroleum 11
+gases in any form or any mixture or combination of natural, manufactured or 12
+liquefied petroleum gas. 13
+3.  "LIQUEFIED PETROLEUM GAS" MEANS ANY HYDROCARBON OR MIXTURE OF 14
+HYDROCARBONS COMPOSED PREDOMINANTLY OF PROPANE, PROPYLEME, BUTANES, NORMAL 15
+BUTANE, ISOBUTANE OR BUTYLENES. 16
+2.  4.  "Person" means a natural person, or a corporation, partnership, 17
+firm, receiver,  OR trustee or any organized group of persons.  18
+Sec. 2.  Title 36, chapter 13, article 2, Arizona Revised Statutes, is 19
+amended by adding section 36-1624.01, to read: 20
+36-1624.01.  Liquefied petroleum gas container; filling; 21
+evacuating; requirements; classification 22
+A.  A PERSON, OTHER THAN THE OWNER OF A LIQUEFIED PETROLEUM GAS 23
+CONTAINER OR A PERSON AUTHORIZED IN WRITING BY THE OWNER, SHALL NOT: 24
+1.  FILL OR REFILL A LIQUEFIED PETROLEUM GAS CONTAINER WITH LIQUEFIED 25
+PETROLEUM GAS OR ANY OTHER GAS OR COMPOUND. 26
+2.  EVACUATE A LIQUEFIED PETROLEUM GAS CONTAINER. 27
+3.  DEFACE, ERASE, OBLITERATE, COVER UP OR OTHERWISE REMOVE OR CONCEAL 28
+ANY NAME, MARK, INITIAL OR DEVISE ON A LIQUEFIED PETROLEUM GAS CONTAINER. 29
+B.  THIS SECTION DOES NOT APPLY TO CYLINDERS. 30
+C.  NOTWITHSTANDING SECTION 36-1626, A PERSON WHO VIOLATES THIS SECTION 31
+IS GUILTY OF A PETTY OFFENSE.   32
+
+APPROVED BY THE GOVERNOR APRIL 29, 2002.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 30, 2002.
