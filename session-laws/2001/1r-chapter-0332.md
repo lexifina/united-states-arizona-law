@@ -1,0 +1,61 @@
+# 2001 Ariz. Sess. Laws, 1R, ch. 332 (HB2194): community health centers
+
+Senate Engrossed House Bill
+
+State of Arizona
+House of Representatives
+Forty-fifth Legislature
+First Regular Session
+2001
+
+CHAPTER 332
+
+HOUSE BILL 2194
+
+AN ACT
+
+AMENDING TITLE 36, CHAPTER 29, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 36-2901.03; MAKING APPROPRIATIONS; RELATING TO THE ARIZONA HEALTH
+CARE COST CONTAINMENT SYSTEM.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2194
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 36, chapter 29, article 1, Arizona Revised Statutes, 2
+is amended by adding section 36-2901.03, to read: 3
+36-2901.03.  Breast and cervical cancer treatment; additional 4
+definition of eligibility 5
+A.  FOR THE PURPOSES OF THIS ARTICLE, BEGINNING JANUARY 1, 2002, 6
+ELIGIBLE PERSON INCLUDES A PERSON WHO MEETS ALL OF THE FOLLOWING 7
+REQUIREMENTS: 8
+1.  HAS BEEN SCREENED FOR BREAST AND CERVICAL CANCER THROUGH THE WELL 9
+WOMAN HEALTHCHECK PROGRAM ADMINISTERED BY THE DEPARTMENT OF HEALTH SERVICES. 10
+2.  NEEDS TREATMENT FOR BREAST OR CERVICAL CANCER. 11
+3.  IS UNDER SIXTY-FIVE YEARS OF AGE. 12
+4.  IS NOT OTHERWISE COVERED UNDER CREDITABLE COVERAGE AS DEFINED IN 13
+SECTION 2701(c) OF THE PUBLIC HEALTH SERVICES ACT (42 UNITED STATES CODE 14
+SECTION 300gg(c)). 15
+B.  THE ADMINISTRATION SHALL LIMIT THE ASSISTANCE IT PROVIDES PURSUANT 16
+TO THIS SECTION TO MEDICALLY NECESSARY SERVICES PROVIDED DURING THE PERIOD 17
+THAT THE PERSON REQUIRES TREATMENT FOR BREAST OR CERVICAL CANCER AS 18
+DETERMINED BY THE ADMINISTRATION. 19
+C.  THE ADMINISTRATION SHALL USE A SIMPLIFIED ELIGIBILITY FORM THAT THE 20
+APPLICANT MAY MAIL TO THE ADMINISTRATION.  ONCE THE ADMINISTRATION RECEIVES A 21
+COMPLETED APPLICATION THE ADMINISTRATION SHALL EXPEDITE THE ELIGIBILITY 22
+DETERMINATION AND ENROLLMENT ON A PROSPECTIVE BASIS.  23
+Sec. 2.  Appropriations; administrative costs; exemption 24
+A.  The sum of $1,300,000 is appropriated in fiscal year 2001-2002 and 25
+$1,400,000 is appropriated in fiscal year 2002-2003 from the state general 26
+fund to the Arizona health care cost containment system for the purposes of 27
+this act. 28
+B.  The administration may not spend more than five per cent of the 29
+monies appropriated in subsection A of this section for administrative costs. 30
+C.  The appropriations made in subsection A of this section are exempt 31
+from the provisions of section 35-190, Arizona Revised Statutes, relating to 32
+lapsing of appropriations. 33
+
+APPROVED BY THE GOVERNOR MAY 4, 2001.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 4, 2001.
