@@ -1,0 +1,35 @@
+# 2004 Ariz. Sess. Laws, 2R, ch. 74 (HB2578): extradition; recovery of expenses
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-sixth Legislature
+Second Regular Session
+2004
+
+CHAPTER 74
+
+HOUSE BILL 2578
+
+AN ACT
+
+AMENDING TITLE 13, CHAPTER 38, ARTICLE 5, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 13-3870.02; RELATING TO CRIMINAL EXTRADITION.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2578
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 13, chapter 38, article 5, Arizona Revised Statutes, 2
+is amended by adding section 13-3870.02, to read: 3
+13-3870.02.  Extradition; recovery of expenses 4
+ON CONVICTION OF THE CRIME THAT CAUSED A PERSON TO BE EXTRADITED TO 5
+THIS STATE, THE STATE OR POLITICAL SUBDIVISION, EITHER JOINTLY OR SEVERALLY, 6
+MAY RECOVER FROM THE CONVICTED PERSON THE ACTUAL EXPENSES INCURRED BY THE 7
+EXTRADITING AGENCY.  8
+
+APPROVED BY THE GOVERNOR APRIL 8, 2004.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 9, 2004.
