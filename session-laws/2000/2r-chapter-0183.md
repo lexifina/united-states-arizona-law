@@ -1,0 +1,180 @@
+# 2000 Ariz. Sess. Laws, 2R, ch. 183 (SB1290): kinship foster care.
+
+House Engrossed Senate Bill
+
+State of Arizona
+Senate
+Forty-fourth Legislature
+Second Regular Session
+2000
+
+CHAPTER 183
+
+SENATE BILL 1290
+
+AN ACT
+
+AMENDING TITLE 8, CHAPTER 5, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 8-514.03 AND 8-514.04; PROVIDING FOR THE DELAYED REPEAL OF SECTIONS
+8-514.03 AND 8-514.04, ARIZONA REVISED STATUTES, AS ADDED BY THIS ACT;
+RELATING TO CHILD WELFARE AND PLACEMENT.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1290
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 8, chapter 5, article 1, Arizona Revised Statutes, is 2
+amended by adding sections 8-514.03 and 8-514.04, to read: 3
+8-514.03.  Kinship foster care; requirements; investigation; 4
+confidentiality 5
+A.  THE DEPARTMENT SHALL ESTABLISH KINSHIP FOSTER CARE SERVICES FOR A 6
+CHILD WHO HAS BEEN REMOVED FROM THE CHILD'S HOME AND IS IN THE CUSTODY OF THE 7
+DEPARTMENT.  THE PROGRAM SHALL PROMOTE THE PLACEMENT OF THE CHILD WITH THE 8
+CHILD'S RELATIVE FOR KINSHIP FOSTER CARE. 9
+B.  A KINSHIP FOSTER CARE PARENT APPLICANT WHO IS NOT A LICENSED FOSTER 10
+CARE PARENT SHALL BE AT LEAST EIGHTEEN YEARS OF AGE.  THE APPLICANT AND EACH 11
+MEMBER OF THE APPLICANT'S HOUSEHOLD WHO IS AT LEAST EIGHTEEN YEARS OF AGE 12
+SHALL SUBMIT A FULL SET OF FINGERPRINTS TO THE DEPARTMENT FOR THE PURPOSE OF 13
+OBTAINING A STATE AND FEDERAL CRIMINAL RECORDS CHECK PURSUANT TO SECTION 14
+41-1750 AND PUBLIC LAW 92-544.  THE DEPARTMENT OF PUBLIC SAFETY MAY EXCHANGE 15
+THIS FINGERPRINT DATA WITH THE FEDERAL BUREAU OF INVESTIGATION.  THE 16
+DEPARTMENT SHALL DETERMINE IF THE APPLICANT IS ABLE TO MEET THE CHILD’S 17
+HEALTH AND SAFETY NEEDS BY CONDUCTING ONE OR MORE HOME VISITS AND 18
+INTERVIEWING THE APPLICANT.  THE DEPARTMENT OF ECONOMIC SECURITY MAY 19
+INTERVIEW OTHER HOUSEHOLD MEMBERS, REVIEW THE APPLICANT’S PERSONAL AND 20
+PROFESSIONAL REFERENCES AND CONDUCT CHILD PROTECTIVE SERVICES CENTRAL 21
+REGISTRY CHECKS. 22
+C.  IF THE DEPARTMENT DETERMINES THAT A KINSHIP FOSTER CARE PLACEMENT 23
+IS NOT IN THE BEST INTEREST OF THE CHILD, THE DEPARTMENT SHALL PROVIDE 24
+WRITTEN NOTIFICATION TO THE APPLICANT WITHIN FIFTEEN BUSINESS DAYS.  THE 25
+NOTICE SHALL INCLUDE THE SPECIFIC REASON FOR DENIAL, THE APPLICANT'S RIGHT TO 26
+APPEAL AND THE PROCESS FOR REVIEWING THE DECISION. 27
+D.  A KINSHIP FOSTER CARE PARENT MAY BE ELIGIBLE TO RECEIVE THE 28
+FOLLOWING FINANCIAL SERVICES FOR THE CHILD: 29
+1.  FULL FOSTER CARE BENEFITS, INCLUDING PAYMENT IF THE KINSHIP FOSTER 30
+CARE PARENT BECOMES A LICENSED FOSTER CARE HOME. 31
+2.  TEMPORARY ASSISTANCE FOR NEEDY FAMILIES CASH ASSISTANCE PAYMENTS 32
+FOR A CHILD ONLY CASE AND SUPPLEMENTAL FINANCIAL SUPPORT. 33
+E.  THE DEPARTMENT SHALL ESTABLISH PROCEDURES FOR CHILD WELFARE WORKERS 34
+TO INFORM KINSHIP FOSTER CARE FAMILIES ABOUT AVAILABLE FINANCIAL AND 35
+NONFINANCIAL SERVICES AND ELIGIBILITY REQUIREMENTS AND SHALL ASSIST THE 36
+FAMILIES IN COMPLETING THE NECESSARY APPLICATION. 37
+F.  IF A FAMILY DECLINES TO APPLY FOR FINANCIAL SERVICES, THE FAMILY 38
+SHALL SIGN A STATEMENT INDICATING THAT THE FAMILY DECLINED SERVICES.  THE 39
+STATEMENT DOES NOT PREVENT THE FAMILY FROM MAKING APPLICATION IN THE FUTURE. 40
+THE WORKER SHALL PROVIDE A COPY OF THE STATEMENT TO THE FAMILY. 41
+G.  THE DEPARTMENT SHALL PROVIDE NONFINANCIAL SERVICES FOR A KINSHIP 42
+FOSTER CARE PARENT THROUGH EXISTING MEANS OR REFERRAL.  NONFINANCIAL SERVICES 43
+MAY INCLUDE: 44
+1.  FAMILY ASSESSMENT. 45
+2.  CASE MANAGEMENT. 46
+
+S.B. 1290
+
+3.  CHILD DAY CARE. 1
+4.  HOUSING SEARCH AND RELOCATION. 2
+5.  PARENTING SKILLS TRAINING. 3
+6.  SUPPORTIVE INTERVENTION AND GUIDANCE COUNSELING. 4
+7.  TRANSPORTATION. 5
+8.  EMERGENCY SERVICES. 6
+9.  PARENT AID SERVICES. 7
+10.  RESPITE SERVICES. 8
+11.  ADDITIONAL SERVICES THAT THE DEPARTMENT DETERMINES ARE NECESSARY 9
+TO MEET THE NEEDS OF THE CHILD AND FAMILY. 10
+8-514.04.  Kinship care program; pilot program; requirements 11
+A.  THE KINSHIP CARE PROGRAM IS ESTABLISHED IN THE DEPARTMENT OF 12
+ECONOMIC SECURITY.  ON OR BEFORE JANUARY 1, 2001, THE DEPARTMENT SHALL 13
+IMPLEMENT A PILOT PROGRAM FOR KINSHIP CARE IN AT LEAST TWO LOCATIONS IN THIS 14
+STATE.  ONE LOCATION SHALL BE IN A COUNTY WITH A POPULATION OF AT LEAST ONE 15
+MILLION TWO HUNDRED THOUSAND PERSONS.  THE GOALS OF THE PROGRAM INCLUDE: 16
+1.  TO STREAMLINE, EXPEDITE AND COORDINATE EXISTING SERVICES AND 17
+REFERRALS. 18
+2.  TO PRESERVE FAMILIES. 19
+3.  TO HELP MEET THE PROTECTION, DEVELOPMENTAL, CULTURAL AND PERMANENCY 20
+NEEDS OF CHILDREN. 21
+4.  TO ENABLE FAMILIES TO SUSTAIN SUPPORT FOR A CHILD WHO CANNOT LIVE 22
+WITH THE CHILD’S PARENTS. 23
+B.  THE DEPARTMENT SHALL ADOPT RULES TO PRESCRIBE APPLICATION AND 24
+ELIGIBILITY REQUIREMENTS THAT PROVIDE AN EXPEDITED PROCESS FOR KINSHIP CARE 25
+FAMILIES TO RECEIVE CHILD ONLY TEMPORARY ASSISTANCE FOR NEEDY FAMILIES. 26
+C.  THE DEPARTMENT SHALL USE EXISTING MEASURES FOR OUTREACH AND 27
+MARKETING IN ORDER TO FACILITATE COMMUNITY AWARENESS REGARDING THE PILOT 28
+PROGRAM. 29
+D.  THE DEPARTMENT SHALL SUBMIT AN AMENDMENT TO MODIFY THE TEMPORARY 30
+ASSISTANCE FOR NEEDY FAMILIES STATE PLAN TO THE UNITED STATES DEPARTMENT OF 31
+HEALTH AND HUMAN SERVICES.  THE AMENDMENT SHALL WAIVE THE FACE-TO-FACE 32
+REQUIREMENT FOR RELATIVE CAREGIVERS APPLYING FOR TEMPORARY ASSISTANCE FOR 33
+NEEDY FAMILIES, FOR A CHILD ONLY CASE. 34
+E.  ANY KINSHIP CARE FAMILY THAT APPLIES FOR OR RECEIVES CASH 35
+ASSISTANCE UNDER THIS SECTION ON BEHALF OF A DEPENDENT CHILD WHO IS UNDER 36
+EIGHTEEN YEARS OF AGE SHALL CONFORM TO THE REQUIREMENTS ESTABLISHED PURSUANT 37
+TO SECTIONS 46-292, 46-295 AND 46-405 AND DEPARTMENT RULE UNLESS THE 38
+REQUIREMENTS HAVE BEEN MODIFIED PURSUANT TO THIS SECTION. 39
+F.  THE DEPARTMENT SHALL KEEP CONFIDENTIAL INFORMATION IT OBTAINS 40
+PURSUANT TO THIS SECTION. 41
+
+S.B. 1290
+
+Sec. 2.  Kinship foster care and kinship care; plan; outcome 1
+evaluation; reports 2
+A.  The department of economic security shall develop a comprehensive 3
+kinship foster care program plan.  The plan shall include requirements, 4
+policies and procedures to license or approve a kinship foster care parent, 5
+the payment schedule for a kinship foster care parent and nonfinancial 6
+services for a kinship foster care parent. 7
+B.  The plan shall include input from each of the following persons: 8
+1.  A licensed relative foster care parent. 9
+2.  An unlicensed relative foster care parent. 10
+3.  A family member unable to provide foster care due to financial 11
+constraints. 12
+4.  A representative from a statewide child advocacy organization. 13
+5.  A representative from a foster home licensing agency. 14
+6.  One member from each political party in the house of 15
+representatives, as designated by the speaker of the house of 16
+representatives, and the senate, as designated by the president of the 17
+senate. 18
+C.  The department of economic security shall submit the plan to the 19
+joint legislative committee on children and family services established by 20
+section 41-1291, Arizona Revised Statutes, by November 30, 2000. 21
+D.  The auditor general shall perform an evaluation of the impact and 22
+effectiveness of kinship foster care and the kinship care pilot program 23
+prescribed in sections 8-514.03 and 8-514.04, Arizona Revised Statutes, as 24
+added by this act and shall prepare an outcome evaluation report by June 30, 25
+2002. 26
+E.  The outcome evaluation report shall include the following 27
+information that the auditor general shall maintain and provide: 28
+1.  The number of children placed in kinship foster care.  29
+2.  The number of families served through kinship foster care.  30
+3.  Demographic information concerning the families in kinship foster 31
+care and the kinship care pilot program. 32
+4.  The type of services provided to kinship foster care families. 33
+5.  The cost of services provided to kinship foster care families.  34
+6.  Information on provider referrals. 35
+7.  Recommendations regarding program administration.  36
+8.  The increase in temporary assistance for needy families, child only 37
+cash assistance payments. 38
+9.  The extent to which the objectives of the pilot project as 39
+prescribed in section 8-514.04, Arizona Revised Statutes, are being 40
+successfully met.  41
+10.  The effect of kinship foster care in reducing the number of 42
+children placed in nonkinship foster care. 43
+11.  A comparison of the placement of children with relative caregivers 44
+to nonrelative placements by the department of economic security.  45
+
+S.B. 1290
+
+F.  On or before January 1, 2002 and 2003, the department of economic 1
+security shall submit a report to the governor, the speaker of the house of 2
+representatives, the president of the senate and the joint legislative 3
+committee on children and family services and shall provide a copy of this 4
+report to the secretary of state and the director of the department of 5
+library, archives and public records.  The report shall include all of the 6
+outcome evaluation data listed in subsection E of this section and any 7
+recommendations for legislative changes. 8
+Sec. 3.  Delayed repeal 9
+This act is repealed from and after December 31, 2004. 10
+
+APPROVED BY THE GOVERNOR APRIL 06, 2000.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 06, 2000.
