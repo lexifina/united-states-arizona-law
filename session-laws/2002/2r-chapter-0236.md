@@ -1,0 +1,943 @@
+# 2002 Ariz. Sess. Laws, 2R, ch. 236 (HB2135): insurance; consumer credit; credit property
+
+Senate Engrossed House Bill
+
+State of Arizona
+House of Representatives
+Forty-fifth Legislature
+Second Regular Session
+2002
+
+CHAPTER 236
+
+HOUSE BILL 2135
+
+AN ACT
+
+CHANGING THE DESIGNATION OF TITLE 20, CHAPTER 6, ARTICLE 10, ARIZONA REVISED
+STATUTES, TO "CONSUMER CREDIT INSURANCE"; REPEALING SECTION 20-1601, ARIZONA
+REVISED STATUTES; AMENDING SECTIONS 20-1602 AND 20-1603, ARIZONA REVISED
+STATUTES; REPEALING SECTION 20-1604, ARIZONA REVISED STATUTES; AMENDING TITLE
+20, CHAPTER 6, ARTICLE 10, ARIZONA REVISED STATUTES, BY ADDING A NEW SECTION
+20-1604; AMENDING SECTIONS 20-1605 AND 20-1606, ARIZONA REVISED STATUTES;
+AMENDING TITLE 20, CHAPTER 6, ARTICLE 10, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 20-1606.01; AMENDING SECTION 20-1607, ARIZONA REVISED STATUTES;
+REPEALING SECTION 20-1608, ARIZONA REVISED STATUTES; AMENDING TITLE 20,
+CHAPTER 6, ARTICLE 10, ARIZONA REVISED STATUTES, BY ADDING A NEW SECTION
+20-1608; AMENDING SECTIONS 20-1609 THROUGH 20-1615, ARIZONA REVISED STATUTES;
+REPEALING SECTION 20-1616, ARIZONA REVISED STATUTES; AMENDING TITLE 20,
+CHAPTER 6, ARTICLE 10, ARIZONA REVISED STATUTES, BY ADDING A NEW SECTION
+20-1616 AND SECTION 20-1616.01; AMENDING TITLE 20, CHAPTER 6, ARIZONA REVISED
+STATUTES, BY ADDING ARTICLE 10.1; RELATING TO CREDIT INSURANCE.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2135
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Heading change 2
+The article heading of title 20, chapter 6, article 10, Arizona Revised 3
+Statutes, is changed from "CREDIT LIFE INSURANCE AND CREDIT DISABILITY 4
+INSURANCE" to "CONSUMER CREDIT INSURANCE".  5
+Sec. 2.  Repeal 6
+Section 20-1601, Arizona Revised Statutes, is repealed. 7
+Sec. 3.  Section 20-1602, Arizona Revised Statutes, is amended to read: 8
+20-1602.  Scope and repeal 9
+A.  All life CONSUMER CREDIT insurance and all disability insurance  10
+issued, SOLD or made effective in connection with a loan or other credit 11
+transaction of not more than fifteen years' duration shall be FOR PERSONAL, 12
+FAMILY OR HOUSEHOLD PURPOSES IS subject to this article and to all other 13
+provisions of this title not inconsistent herewith, except that an insurer's 14
+issuance of any such insurance as an isolated transaction, not pursuant to an 15
+agreement or a plan insuring debtors of the creditor, shall not be subject to 16
+WITH this article.  Any provision of other law, general or special, THAT IS 17
+inconsistent herewith WITH THIS ARTICLE is repealed to the extent of such THE 18
+inconsistency.  In addition, all CONSUMER credit life insurance and credit 19
+disability insurance issued or made effective relative to consumer lender 20
+loans under title 6, chapter 5 shall be IS subject to this article. 21
+B.  THE FOLLOWING CONSUMER CREDIT INSURANCE TRANSACTIONS ARE NOT 22
+SUBJECT TO THIS ARTICLE: 23
+1.  INSURANCE ON CREDIT TRANSACTIONS OF MORE THAN FIFTEEN YEARS 24
+DURATION. 25
+2.  INSURANCE WRITTEN IN CONNECTION WITH A CREDIT TRANSACTION THAT IS 26
+SECURED BY A FIRST MORTGAGE OR DEED OF TRUST AND MADE TO FINANCE THE PURCHASE 27
+OF REAL PROPERTY OR THE CONSTRUCTION OF A DWELLING OR TO REFINANCE A PRIOR 28
+CREDIT TRANSACTION MADE FOR SUCH A PURPOSE. 29
+3.  INSURANCE SOLD AS AN ISOLATED TRANSACTION ON THE PART OF THE 30
+INSURER AND NOT RELATED TO AN AGREEMENT OR A PLAN FOR INSURING DEBTORS OF THE 31
+CREDITOR. 32
+4.  INSURANCE FOR WHICH NO IDENTIFIABLE CHARGE IS MADE TO THE DEBTOR. 33
+Sec. 4.  Section 20-1603, Arizona Revised Statutes, is amended to read: 34
+20-1603.  Definitions 35
+In this article, unless the context otherwise requires: 36
+1.  "CONSUMER CREDIT INSURANCE" MEANS ANY ONE OR A COMBINATION OF THE 37
+FOLLOWING: 38
+(a)  CREDIT LIFE INSURANCE. 39
+(b)  CREDIT DISABILITY INSURANCE. 40
+(c)  CREDIT UNEMPLOYMENT INSURANCE. 41
+1.  2.  "Credit disability insurance" means insurance on a debtor to 42
+provide indemnity for payments becoming due OR OUTSTANDING on a specific loan 43
+or other credit transaction while the debtor is disabled as defined in the 44
+policy OR CERTIFICATE. 45
+
+H.B. 2135
+
+2.  3.  "Credit life insurance" means insurance on the life of a debtor 1
+pursuant to or in connection with a specific loan or other credit transaction 2
+THAT PROVIDES FOR THE SATISFACTION OF A DEBT, IN WHOLE OR IN PART, ON THE 3
+DEATH OF AN INSURED DEBTOR. 4
+4.  "CREDIT PROPERTY INSURANCE" HAS THE SAME MEANING PRESCRIBED IN 5
+SECTION 20-1621.01. 6
+5.  "CREDIT UNEMPLOYMENT INSURANCE" MEANS CASUALTY INSURANCE ON A 7
+DEBTOR TO PROVIDE INDEMNITY FOR PAYMENTS OR DEBT BECOMING DUE ON A SPECIFIC 8
+LOAN OR OTHER CREDIT TRANSACTION WHILE THE DEBTOR IS INVOLUNTARILY UNEMPLOYED 9
+AS DEFINED IN THE POLICY. 10
+3.  6.  "Creditor" means the lender of money or vendor or lessor of 11
+goods, services, property, rights or privileges, including a lessor under a 12
+lease intended as a security, where payment is arranged through a credit 13
+transaction.  "Creditor" means also any successor to the right, title or 14
+interest of any such lender, vendor or lessor or an affiliate, associate or 15
+subsidiary of any of them or any director, officer or employee of any of them 16
+or any other person in any way associated with any of them. 17
+4.  7.  "Debtor" means a borrower of money or a person possessing a 18
+commitment for a loan of certain funds or a purchaser or lessee of goods, 19
+services, property, rights or privileges for which payment is arranged 20
+through a credit transaction. 21
+5.  8.  "Director" means the director of insurance. 22
+6.  "Indebtedness" means the total amount payable by a debtor to a 23
+creditor in connection with a loan, loan commitment or other credit 24
+transaction. 25
+9.  "GROSS DEBT" MEANS THE SUM OF THE REMAINING PAYMENTS THAT A DEBTOR 26
+OWES A CREDITOR. 27
+10.  "IDENTIFIABLE CHARGE" MEANS A CHARGE FOR A TYPE OF CONSUMER CREDIT 28
+INSURANCE THAT IS MADE TO DEBTORS HAVING THAT INSURANCE AND NOT MADE TO 29
+DEBTORS NOT HAVING THE INSURANCE, AND THAT INCLUDES A CHARGE FOR INSURANCE 30
+THAT IS DISCLOSED IN THE CREDIT OR OTHER INSTRUMENT FURNISHED TO THE DEBTOR 31
+THAT STATES THE FINANCIAL ELEMENTS OF THE CREDIT TRANSACTION AND ANY 32
+DIFFERENCE IN THE FINANCE, INTEREST, SERVICE OR OTHER SIMILAR CHARGE MADE TO 33
+DEBTORS IN LIKE CIRCUMSTANCES EXCEPT FOR THE INSURED OR NONINSURED STATUS OF 34
+THE DEBTOR OR OF THE PROPERTY USED AS SECURITY FOR THE CREDIT TRANSACTION. 35
+7.  11.  "Loan" means an advance or commitment of certain funds 36
+pursuant to a repayment agreement.  37
+12.  "NET DEBT" MEANS THE AMOUNT NECESSARY TO LIQUIDATE A DEBT IN A 38
+SINGLE LUMP SUM PAYMENT, EXCLUDING ALL UNEARNED INTEREST AND OTHER UNEARNED 39
+FINANCE CHARGES. 40
+Sec. 5.  Repeal 41
+Section 20-1604, Arizona Revised Statutes, is repealed. 42
+
+H.B. 2135
+
+Sec. 6.  Title 20, chapter 6, article 10, Arizona Revised Statutes, is 1
+amended by adding a new section 20-1604, to read: 2
+20-1604.  Types of consumer credit insurance 3
+THE TYPES OF CONSUMER CREDIT INSURANCE MAY EACH BE WRITTEN SEPARATELY 4
+OR IN COMBINATION ON AN INDIVIDUAL POLICY OR GROUP POLICY BASIS.  THE 5
+DIRECTOR MAY PROHIBIT OR LIMIT ANY COMBINATION BY RULE.   6
+Sec. 7.  Section 20-1605, Arizona Revised Statutes, is amended to read: 7
+20-1605.  Maximum amount of credit life insurance 8
+A.  The initial amount of credit LIFE insurance upon the life of a 9
+debtor in connection with any loan or credit transaction shall not exceed the 10
+total amount repayable under the contract of indebtedness GROSS DEBT. 11
+B.  In cases where an indebtedness  IF A DEBT is repayable in 12
+substantially equal installments, the amount of insurance shall at no time 13
+exceed the scheduled or actual amount of unpaid indebtedness THE GROSS DEBT, 14
+whichever is greater. 15
+C.  Notwithstanding the provisions of subsections A and B, credit LIFE 16
+insurance in connection with a loan not exceeding one year in duration, or 17
+pursuant to a bank or financial institution loan checking account or 18
+revolving line of credit plan, may be issued or made effective on a 19
+nondecreasing or level term plan in an amount not in excess of the loan. 20
+Credit LIFE insurance on an educational transaction commitment may be issued 21
+or made effective in an amount which includes that portion of such THE 22
+commitment not yet advanced by the creditor.  23
+Sec. 8.  Section 20-1606, Arizona Revised Statutes, is amended to read: 24
+20-1606.  Maximum amount of credit disability insurance and 25
+credit unemployment insurance 26
+A.  The total amount of PERIODIC indemnity payable by credit disability 27
+insurance in the event of disability, as defined in the policy, OR CREDIT 28
+UNEMPLOYMENT INSURANCE, IN THE EVENT OF UNEMPLOYMENT, AS DEFINED IN THE 29
+POLICY, shall NOT exceed neither the aggregate of the periodic scheduled 30
+unpaid installments of the indebtedness nor GROSS DEBT OR, with respect to 31
+group insurance where the indebtedness is repayable in installments, the 32
+maximum sum permitted by section 20-1401.  The amount of each periodic 33
+indemnity payment shall not exceed the original indebtedness GROSS DEBT 34
+divided by the number of periodic installments. 35
+B.  NOTWITHSTANDING SUBSECTION A OF THIS SECTION: 36
+1.  FOR CREDIT DISABILITY INSURANCE OR CREDIT UNEMPLOYMENT INSURANCE 37
+WRITTEN IN CONNECTION WITH AN OPEN-END CREDIT AGREEMENT, THE AMOUNT OF 38
+INSURANCE SHALL NOT EXCEED THE GROSS DEBT WHICH WOULD ACCRUE ON THAT AMOUNT 39
+USING THE PERIODIC INDEMNITY.  SUBJECT TO ANY POLICY MAXIMUMS, THE PERIODIC 40
+INDEMNITY SHALL NOT BE LESS THAN THE CREDITOR'S MINIMUM REPAYMENT SCHEDULE. 41
+2.  AN INSURER MAY OFFER CREDIT DISABILITY INSURANCE WITH A PERIODIC OR 42
+LUMP SUM INDEMNITY THAT EXCEEDS THE CREDITOR'S MINIMUM REPAYMENT SCHEDULE IF 43
+NO SINGLE INDEMNITY EXCEEDS THE NET DEBT. 44
+Sec. 9.  Title 20, chapter 6, article 10, Arizona Revised Statutes, is 45
+amended by adding section 20-1606.01, to read: 46
+
+H.B. 2135
+
+20-1606.01.  Credit unemployment insurance; provisions 1
+A.  A CREDIT UNEMPLOYMENT INSURANCE POLICY SHALL CONTAIN BENEFITS THAT 2
+ARE AT LEAST AS FAVORABLE TO INSUREDS AS THE FOLLOWING PROVISIONS: 3
+1.  THE POLICY SHALL PROVIDE COVERAGE FOR UNEMPLOYMENT FOR ANY REASON, 4
+EXCEPT THAT COVERAGE MAY BE EXCLUDED FOR UNEMPLOYMENT DUE TO: 5
+(a)  VOLUNTARY FORFEITURE OF SALARY, WAGE OR OTHER EMPLOYMENT INCOME. 6
+(b)  RESIGNATION. 7
+(c)  RETIREMENT. 8
+(d)  GENERAL STRIKE. 9
+(e)  ILLEGAL WALK OUT. 10
+(f)  WAR. 11
+(g)  SEPARATION FROM THE MILITARY. 12
+(h)  WILLFUL MISCONDUCT, CRIMINAL MISCONDUCT OR UNLAWFUL BEHAVIOR. 13
+(i)  DISABILITY CAUSED BY INJURY, SICKNESS OR PREGNANCY. 14
+2.  FOR CREDIT UNEMPLOYMENT INSURANCE THAT PROVIDES A MONTHLY BENEFIT, 15
+BENEFITS SHALL START AFTER A WAITING PERIOD OF NO MORE THAN THIRTY DAYS, BUT 16
+NEED NOT BE RETROACTIVE TO THE FIRST DAY OF UNEMPLOYMENT AND SHALL HAVE A 17
+MAXIMUM BENEFIT PERIOD OF AT LEAST SIX MONTHS. 18
+B.  A CREDIT UNEMPLOYMENT INSURANCE POLICY SHALL NOT CONTAIN 19
+ELIGIBILITY REQUIREMENTS MORE RESTRICTIVE THAN THE FOLLOWING:   20
+1.  THE POLICY MAY EXCLUDE FROM QUALIFICATION FOR COVERAGE: 21
+(a)  A SELF-EMPLOYED INDIVIDUAL. 22
+(b)  A WORKER IN A SEASONAL OR TEMPORARY JOB.  FOR THE PURPOSES OF THIS 23
+SUBDIVISION, "SEASONAL OR TEMPORARY JOB" MEANS A JOB DESIGNED TO LAST NO MORE 24
+THAN SIX CONSECUTIVE MONTHS. 25
+(c)  A DEBTOR WHO HAS BEEN NOTIFIED IN WRITING OF ANY LAYOFF OR 26
+EMPLOYMENT TERMINATION THAT IS TO OCCUR WITHIN SIXTY DAYS OF THE DATE 27
+COVERAGE BEGINS. 28
+2.  THE POLICY SHALL NOT HAVE AN EMPLOYMENT REQUIREMENT MORE 29
+RESTRICTIVE THAN REQUIRING A DEBTOR TO BE EMPLOYED FULL-TIME ON THE EFFECTIVE 30
+DATE OF COVERAGE FOR AT LEAST SIX CONSECUTIVE MONTHS BEFORE THE EFFECTIVE 31
+DATE OF COVERAGE.  FOR THE PURPOSES OF THIS PARAGRAPH, "FULL-TIME" MEANS A 32
+REGULAR WORK WEEK OF NOT LESS THAN THIRTY HOURS. 33
+Sec. 10.  Section 20-1607, Arizona Revised Statutes, is amended to 34
+read: 35
+20-1607.  Term of insurance 36
+A.  SUBJECT TO ACCEPTANCE BY THE INSURER, the term of any CONSUMER 37
+credit life insurance or credit disability insurance shall, subject to 38
+acceptance by the insurer, SHALL commence on the date when the debtor becomes 39
+obligated to the creditor, except that, where.  40
+B.  NOTWITHSTANDING SUBSECTION A OF THIS SECTION, THE TERM OF a policy 41
+THAT provides coverage with respect to FOR an existing obligation, the term 42
+of any such insurance shall commence on the effective date of the policy and 43
+where evidence of insurability is required and such THE evidence is furnished 44
+more than thirty days after the date when the debtor becomes obligated to the 45
+creditor, the term of the insurance shall commence on the date on which the 46
+
+H.B. 2135
+
+insurer determines the evidence to be satisfactory and in such event, 1
+respecting collections from or charges to the debtor for earlier coverage, 2
+there shall be an appropriate refund or adjustment. 3
+B.  C.  Except where the creditor grants an extension of time for 4
+repayment of an indebtedness A DEBT, the term of such ANY CONSUMER CREDIT 5
+insurance shall not extend more than fifteen days beyond the scheduled 6
+maturity date of the indebtedness DEBT unless done without additional cost to 7
+the debtor.  If the indebtedness DEBT is discharged due to renewal or 8
+refinancing prior to the scheduled maturity date, the insurance in force 9
+shall be terminated before any new insurance may be issued in connection with 10
+the renewed or refinanced indebtedness DEBT.  In each case of termination 11
+prior to scheduled maturity, a refund shall be paid or credited as provided 12
+in section 20-1611.  13
+Sec. 11.  Repeal 14
+Section 20-1608, Arizona Revised Statutes, is repealed. 15
+Sec. 12.  Title 20, chapter 6, article 10, Arizona Revised Statutes, is 16
+amended by adding a new section 20-1608, to read: 17
+20-1608.  Policy provisions and disclosures 18
+A.  BEFORE A DEBTOR ELECTS TO PURCHASE CONSUMER CREDIT INSURANCE, THE 19
+FOLLOWING INFORMATION SHALL BE DISCLOSED TO THE DEBTOR IN THE MANNER PROVIDED 20
+IN SUBSECTION C OF THIS SECTION: 21
+1.  PURCHASE OF CONSUMER CREDIT INSURANCE IS OPTIONAL AND NOT A 22
+CONDITION OF OBTAINING CREDIT APPROVAL. 23
+2.  IF MORE THAN ONE KIND OF CONSUMER CREDIT INSURANCE IS BEING MADE 24
+AVAILABLE TO THE DEBTOR, WHETHER THE DEBTOR CAN PURCHASE EACH KIND SEPARATELY 25
+OR THE MULTIPLE COVERAGES ONLY AS A PACKAGE. 26
+3.  THE CONDITIONS OF ELIGIBILITY. 27
+4.  IF THE CONSUMER HAS OTHER LIFE OR DISABILITY INSURANCE, THE 28
+CONSUMER MAY NOT WANT OR NEED CREDIT INSURANCE. 29
+5.  WITHIN THE FIRST THIRTY DAYS AFTER RECEIVING THE INDIVIDUAL POLICY 30
+OR GROUP CERTIFICATE, THE DEBTOR MAY CANCEL THE COVERAGE AND HAVE ALL 31
+PREMIUMS PAID BY THE DEBTOR REFUNDED OR CREDITED. 32
+6.  A DESCRIPTION OF: 33
+(a)  THE AMOUNT. 34
+(b)  THE TERM IF LESS THAN THE TERM OF THE LOAN OR EXTENSION OF CREDIT. 35
+(c)  THE PREMIUM RATE FOR EACH COVERAGE OR FOR ALL COVERAGES IN A 36
+PACKAGE. 37
+7.  IF THE PREMIUM OR INSURANCE CHARGE IS FINANCED, IT WILL BE SUBJECT 38
+TO FINANCE CHARGES AT THE RATE APPLICABLE TO THE CREDIT TRANSACTION. 39
+B.  A PERSON MAY COMBINE THE DISCLOSURES REQUIRED BY SUBSECTION A OF 40
+THIS SECTION WITH OTHER DISCLOSURES REQUIRED BY THE LAWS OF THIS STATE OR THE 41
+FEDERAL GOVERNMENT. 42
+C.  THE DISCLOSURES REQUIRED UNDER SUBSECTION A OF THIS SECTION SHALL 43
+BE PROVIDED IN THE FOLLOWING MANNER: 44
+1.  FOR CONSUMER CREDIT INSURANCE OFFERED CONTEMPORANEOUSLY WITH THE 45
+EXTENSION OF CREDIT OR OFFERED THROUGH DIRECT MAIL ADVERTISEMENTS, THE 46
+
+H.B. 2135
+
+DISCLOSURES SHALL BE MADE IN WRITING AND PRESENTED TO THE CONSUMER IN A CLEAR 1
+AND CONSPICUOUS MANNER. 2
+2.  FOR CONSUMER CREDIT INSURANCE OFFERED AFTER THE EXTENSION OF CREDIT 3
+BY OTHER THAN DIRECT MAIL ADVERTISEMENTS, THE DISCLOSURES REQUIRED BY 4
+SUBSECTION A, PARAGRAPHS 1, 6 AND 7 OF THIS SECTION MAY BE PROVIDED ORALLY OR 5
+ELECTRONICALLY IF BOTH OF THE FOLLOWING OCCUR: 6
+(a)  THE FOLLOWING ORAL DISCLOSURE IS ALSO MADE TO A DEBTOR WHO ELECTS 7
+TO PURCHASE ANY CONSUMER CREDIT INSURANCE: 8
+"YOU WILL BE RECEIVING IMPORTANT WRITTEN INFORMATION ABOUT 9
+THE INSURANCE YOU HAVE CHOSEN TO PURCHASE AND YOUR RIGHTS.  WE 10
+RECOMMEND THAT YOU READ AND CAREFULLY REVIEW THIS INFORMATION AS 11
+SOON AS YOU RECEIVE IT." 12
+(b)  WRITTEN DISCLOSURE OF ALL INFORMATION REQUIRED BY SUBSECTION A OF 13
+THIS SECTION IS PROVIDED TO THE DEBTOR NO LATER THAN THE EARLIER OF EITHER: 14
+(i)  TEN DAYS AFTER THE DEBTOR ELECTS COVERAGE. 15
+(ii)  THE DATE ANY OTHER WRITTEN MATERIAL IS PROVIDED TO THE DEBTOR.  16
+D.  ALL CONSUMER CREDIT INSURANCE SHALL BE EVIDENCED BY AN INDIVIDUAL 17
+POLICY OR A GROUP CERTIFICATE OF INSURANCE THAT SHALL BE DELIVERED TO THE 18
+DEBTOR. 19
+E.  IN ADDITION TO OTHER REQUIREMENTS OF LAW, THE INDIVIDUAL POLICY OR 20
+GROUP CERTIFICATE SHALL STATE ALL OF THE FOLLOWING: 21
+1.  THE NAME AND HOME OFFICE ADDRESS OF THE INSURER. 22
+2.  THE NAME OF THE DEBTOR, OR, IN THE CASE OF A GROUP CERTIFICATE, THE 23
+IDENTITY BY NAME OR OTHERWISE OF THE DEBTOR. 24
+3.  THE PREMIUM OR AMOUNT OF PAYMENT BY THE DEBTOR SEPARATELY FOR EACH 25
+KIND OF COVERAGE OR FOR ALL COVERAGES IN A PACKAGE, EXCEPT THAT, FOR OPEN-END 26
+LOANS, THE PREMIUM RATE AND THE BASIS OF THE PREMIUM CALCULATION, SUCH AS 27
+AVERAGE DAILY BALANCE AND PRIOR MONTHLY BALANCE, SHALL BE SPECIFIED. 28
+4.  A FULL DESCRIPTION OF THE COVERAGE OR COVERAGES, INCLUDING THE 29
+AMOUNT AND TERM AND ANY EXCEPTIONS, LIMITATIONS AND EXCLUSIONS. 30
+5.  A STATEMENT THAT THE BENEFITS SHALL BE PAID TO THE CREDITOR TO 31
+REDUCE OR EXTINGUISH THE UNPAID DEBT AND, WHENEVER THE AMOUNT OF INSURANCE 32
+BENEFIT EXCEEDS THE UNPAID DEBT, THAT ANY EXCESS SHALL BE PAYABLE TO A 33
+BENEFICIARY, OTHER THAN THE CREDITOR, NAMED BY THE DEBTOR OR TO THE DEBTOR'S 34
+ESTATE. 35
+6.  IF THE SCHEDULED TERM OF INSURANCE IS LESS THAN THE SCHEDULED TERM 36
+OF THE CREDIT TRANSACTION, A STATEMENT TO THAT EFFECT ON THE FACE OF THE 37
+INDIVIDUAL POLICY OR GROUP CERTIFICATE IN NOT LESS THAN TEN POINT BOLD FACE 38
+TYPE. 39
+F.  UNLESS THE INDIVIDUAL POLICY OR GROUP CERTIFICATE OF INSURANCE IS 40
+DELIVERED TO THE DEBTOR AT THE TIME THE DEBT IS INCURRED, OR AT SUCH OTHER 41
+TIME THAT THE DEBTOR ELECTS TO PURCHASE COVERAGE, A COPY OF THE APPLICATION 42
+FOR THE POLICY THAT IS SIGNED BY THE DEBTOR OR A NOTICE OF PROPOSED INSURANCE 43
+THAT SETS FORTH THE NAME AND HOME OFFICE ADDRESS OF THE INSURER, THE NAME OF 44
+THE DEBTOR, THE PREMIUM RATE OR AMOUNT OF PAYMENT BY THE DEBTOR FOR THE 45
+INSURANCE AND THE AMOUNT, TERM AND A BRIEF DESCRIPTION OF THE COVERAGE 46
+
+H.B. 2135
+
+PROVIDED SHALL BE DELIVERED TO THE DEBTOR AT THE TIME THE DEBT IS INCURRED OR 1
+THE ELECTION TO PURCHASE COVERAGE IS MADE.  THE COPY OF THE APPLICATION FOR, 2
+OR NOTICE OF PROPOSED INSURANCE, SHALL ALSO REFER EXCLUSIVELY TO INSURANCE 3
+COVERAGE AND SHALL BE SEPARATE AND APART FROM THE LOAN, SALE OR OTHER CREDIT 4
+STATEMENT OF ACCOUNT, INSTRUMENT OR AGREEMENT, UNLESS THE INFORMATION 5
+REQUIRED BY THIS SUBSECTION IS PROMINENTLY SET FORTH THEREIN. ON ACCEPTANCE 6
+OF THE INSURANCE BY THE INSURER AND WITHIN THIRTY DAYS OF THE DATE ON WHICH 7
+THE DEBT IS INCURRED OR THE ELECTION TO PURCHASE COVERAGE IS MADE, THE 8
+INSURER SHALL CAUSE THE INDIVIDUAL POLICY OR GROUP CERTIFICATE OF INSURANCE 9
+TO BE DELIVERED TO THE DEBTOR.  THE APPLICATION OR NOTICE OF PROPOSED 10
+INSURANCE SHALL STATE THAT ON ACCEPTANCE BY THE INSURER, THE INSURANCE SHALL 11
+BECOME EFFECTIVE AS PROVIDED IN SECTION 20-1607. 12
+G.  THE APPLICATION, NOTICE OF PROPOSED INSURANCE OR CERTIFICATE MAY BE 13
+USED TO FULFILL ALL OF THE REQUIREMENTS OF SUBSECTION A OF THIS SECTION AND 14
+SUBSECTION E OF THIS SECTION IF IT CONTAINS ALL OF THE INFORMATION REQUIRED 15
+BY THOSE SUBSECTIONS. 16
+H.  THE DEBTOR HAS THIRTY DAYS FROM THE DATE THAT THE DEBTOR RECEIVES 17
+EITHER THE INDIVIDUAL POLICY OR THE GROUP CERTIFICATE TO REVIEW THE COVERAGE 18
+PURCHASED.  AT ANY TIME WITHIN THE THIRTY-DAY PERIOD, THE DEBTOR MAY CONTACT 19
+THE CREDITOR OR INSURER ISSUING THE POLICY OR CERTIFICATE AND REQUEST THAT 20
+THE COVERAGE BE CANCELLED.  THE INDIVIDUAL POLICY OR GROUP CERTIFICATE MAY 21
+REQUIRE THE REQUEST TO BE IN WRITING OR THAT THE POLICY OR CERTIFICATE BE 22
+RETURNED TO THE INSURER, OR BOTH.  WITHIN THIRTY DAYS OF THE REQUEST, THE 23
+DEBTOR SHALL RECEIVE A FULL REFUND OR CREDIT OF ALL PREMIUMS OR INSURANCE 24
+CHARGES PAID BY THE DEBTOR. 25
+I.  IF THE INSURER IS NOT WILLING TO INSURE THE PARTICULAR RISK, 26
+ANOTHER INSURER MAY AGREE TO ACCEPT THE RISK AND BE SUBSTITUTED FOR THE 27
+ORIGINAL INSURER.  A SUBSTITUTE INSURER SHALL PROVIDE THE DEBTOR WITH A 28
+POLICY OR CERTIFICATE OF INSURANCE STATING THE NAME AND HOME OFFICE ADDRESS 29
+OF THE SUBSTITUTED INSURER AND THE AMOUNT OF THE PREMIUM TO BE CHARGED.  IF 30
+THE AMOUNT OF PREMIUM IS LESS THAN THAT STATED IN THE NOTICE OF PROPOSED 31
+INSURANCE, AN APPROPRIATE REFUND SHALL BE MADE WITHIN THIRTY DAYS.  IF NO 32
+INSURER ACCEPTS THE RISK, THEN ALL PREMIUMS PAID SHALL BE REFUNDED OR 33
+CREDITED WITHIN THIRTY DAYS OF APPLICATION TO THE PERSON ENTITLED TO THE 34
+REFUND. 35
+J.  FOR THE PURPOSE OF SUBSECTION F OF THIS SECTION, AN INDIVIDUAL 36
+POLICY OR GROUP CERTIFICATE DELIVERED IN CONJUNCTION WITH AN OPEN-END 37
+CONSUMER CREDIT AGREEMENT OR ANY CONSUMER CREDIT INSURANCE REQUESTED BY THE 38
+DEBTOR AFTER THE DATE OF THE DEBT IS DEEMED TO BE DELIVERED AT THE TIME THE 39
+DEBT IS INCURRED OR ELECTION TO PURCHASE COVERAGE IS MADE IF THE DELIVERY 40
+OCCURS WITHIN THIRTY DAYS OF THE DATE THE INSURANCE IS EFFECTIVE. 41
+K.  AN INDIVIDUAL POLICY OR GROUP CERTIFICATE DELIVERED IN CONJUNCTION 42
+WITH AN OPEN-END CREDIT AGREEMENT CONTINUES FROM ITS EFFECTIVE DATE THROUGH 43
+THE TERM OF THE AGREEMENT UNLESS THE INDIVIDUAL POLICY OR GROUP CERTIFICATE 44
+IS TERMINATED ACCORDING TO ITS TERMS AT AN EARLIER DATE.   45
+
+H.B. 2135
+
+Sec. 13.  Section 20-1609, Arizona Revised Statutes, is amended to 1
+read: 2
+20-1609.  Filing, approval and withdrawal of forms 3
+A.  Each policy, certificate of insurance, application for insurance, 4
+endorsement and rider that relates to credit life insurance or credit 5
+disability insurance and is delivered or issued for delivery in this state 6
+shall be filed with the director and shall not be issued or used until 7
+expiration of thirty days thereafter unless the director gives written 8
+approval. 9
+A.  A PERSON SHALL NOT USE OR ISSUE FOR DELIVERY IN THIS STATE A 10
+POLICY, CERTIFICATE OF INSURANCE, APPLICATION FOR INSURANCE, ENDORSEMENT OR 11
+RIDER THAT RELATES TO CONSUMER CREDIT INSURANCE UNLESS THE PERSON HAS FIRST 12
+FILED THE FORM WITH THE DIRECTOR AND THE DIRECTOR HAS APPROVED THE 13
+FORM.  UNLESS THE DIRECTOR ISSUES AN ORDER AFFIRMATIVELY APPROVING OR 14
+DISAPPROVING THE FORM WITHIN THIRTY DAYS AFTER THE FILING, THE FORM IS DEEMED 15
+APPROVED. ON WRITTEN NOTICE GIVEN WITHIN THE THIRTY DAY PERIOD TO THE PERSON 16
+MAKING THE FILING, THE DIRECTOR MAY EXTEND THE PERIOD FOR REVIEW UP TO 17
+FIFTEEN ADDITIONAL DAYS. 18
+B.  The director shall , within thirty days after the filing of any 19
+policy, certificate of insurance, application for insurance, endorsement and 20
+rider, disapprove any such form FILED PURSUANT TO SUBSECTION A if in the 21
+director's opinion the form contains provisions that are unjust, unfair, 22
+inequitable, misleading, AMBIGUOUS OR deceptive, or that encourage 23
+misrepresentations of the coverage or which THAT are contrary to any 24
+provision of this title or of any rule adopted pursuant to this title. 25
+C.  If the director disapproves any form or determines that approval 26
+once given should be withdrawn, he shall not issue the form and THE DIRECTOR 27
+shall notify the insurer.  In the notice the director shall specify OF the 28
+reason for the decision and advise the insurer of the hearing procedure 29
+prescribed by title 41, chapter 6, article 10. 30
+D.  With respect to any group policy of credit life insurance or credit 31
+disability insurance which has been delivered in this state before June 23, 32
+1961 or has been or is delivered to another state before or after June 23, 33
+1961, the insurer shall be required to file with the director its schedule of 34
+applicable premium rates and the group certificate.   A group certificate 35
+shall be approved by the director if it conforms with the requirements 36
+specified in section 20-1608, subsection C and if the schedule of premium 37
+rates applicable to the insurance evidenced by the certificate is not in 38
+excess of the insurer's schedule of premium rates filed with the director, 39
+provided any premium rate in effect on existing group policies may be 40
+continued until the first policy anniversary date following June 23, 1961.  41
+Sec. 14.  Section 20-1610, Arizona Revised Statutes, is amended to 42
+read: 43
+20-1610.  Premiums 44
+A.  The amount charged to a debtor for CONSUMER credit life insurance 45
+or credit disability insurance neither CHARGE TO THE DEBTOR shall NOT exceed 46
+
+H.B. 2135
+
+the premium for the particular coverage that is specified in the INSURER'S 1
+RATE schedule of rates then on file with the director. nor, If the premium be 2
+IS less than that specified in the RATE schedule, THE INSURER shall it exceed 3
+CHARGE the LESSER amount actually charged by the insurer. 4
+B.  Each schedule of premium rates and revision thereof pertaining to 5
+the sale or provision in Arizona of any credit life insurance or credit 6
+disability insurance shall be filed with the director by each insurer 7
+engaging in these transactions and shall not be used until the expiration of 8
+thirty days thereafter unless the director shall give written approval.   A 9
+PERSON SHALL NOT USE IN THIS STATE A SCHEDULE OF PREMIUM RATES OR ANY 10
+REVISION OF THE SCHEDULE FOR CONSUMER CREDIT INSURANCE UNLESS THE PERSON HAS 11
+FIRST FILED THE SCHEDULE OR REVISION WITH THE DIRECTOR AND THE DIRECTOR HAS 12
+APPROVED THE SCHEDULE OR REVISION.  UNLESS THE DIRECTOR ISSUES AN ORDER 13
+AFFIRMATIVELY APPROVING OR DISAPPROVING THE SCHEDULE OR REVISION WITHIN 14
+THIRTY DAYS AFTER FILING, THE SCHEDULE OR REVISION IS DEEMED APPROVED.  ON 15
+WRITTEN NOTICE GIVEN WITHIN THE THIRTY DAY PERIOD TO THE PERSON MAKING THE 16
+FILING, THE DIRECTOR MAY EXTEND THE PERIOD FOR REVIEW UP TO FIFTEEN 17
+ADDITIONAL DAYS.  The director shall disapprove the schedule OR REVISION if 18
+in the director's opinion the premium rates charged or to be charged are 19
+excessive in relation to benefits that may be awarded.  In determining 20
+whether to disapprove the schedule OR REVISION the director shall accord due 21
+consideration to past and prospective loss experience within and outside 22
+Arizona THIS STATE, to underwriting practice and judgment and to all other 23
+factors relevant to the relationship between premium rates and benefits. 24
+C.  RATES FOR CREDIT UNEMPLOYMENT INSURANCE ARE SUBJECT TO SECTION 25
+20-1621.05. 26
+C.  D.  If the director disapproves any schedule of premium rates or 27
+determines that approval once given should be withdrawn, the director shall 28
+so notify the insurer and thereafter the schedule shall not be used.  The 29
+notice issued by the director shall specify the reason for the decision and 30
+advise the insurer of the hearing procedure prescribed by title 41, chapter 31
+6, article 10. 32
+D.  E.  Premiums in accordance with a schedule of rates filed with and 33
+approved by the director for CONSUMER credit life insurance or credit 34
+disability insurance shall be deemed not interest or as an amount in excess 35
+of permitted charges in connection with a loan or credit transaction, and any 36
+gain or advantage to a creditor arising from a premium or commission in the 37
+sale or provision of this insurance shall be deemed not interest or charges.  38
+Sec. 15.  Section 20-1611, Arizona Revised Statutes, is amended to 39
+read: 40
+20-1611.  Refunds 41
+A.  Each individual policy or group certificate of CONSUMER credit life 42
+insurance or credit disability insurance shall provide that, in the event of 43
+termination of insurance prior to the scheduled maturity date of the 44
+indebtedness DEBT, any refund of an amount paid by the debtor for insurance 45
+shall be remitted or credited promptly to the person entitled thereto, 46
+
+H.B. 2135
+
+provided that TO THE REFUND OR CREDIT.  The director shall prescribe a 1
+minimum refund, which shall be not less than one dollar FIVE DOLLARS.  , and 2
+no AN INSURER IS NOT REQUIRED TO refund need be made which would be  ANY 3
+AMOUNT THAT IS less than such THE minimum.  The formula to be used in 4
+computing refunds shall be filed with the director and shall be subject to 5
+his THE DIRECTOR'S approval. 6
+B.  If a creditor requires a debtor to make any payment for CONSUMER 7
+credit life insurance or credit disability insurance and an individual policy 8
+or group certificate is not issued, the creditor shall immediately give 9
+written notice to such THE debtor and shall promptly make an appropriate 10
+refund to him THE DEBTOR or credit to his THE DEBTOR'S account.  11
+Sec. 16.  Section 20-1612, Arizona Revised Statutes, is amended to 12
+read: 13
+20-1612.  Authorization for issuance of policies 14
+A.  Each policy, certificate of insurance, application for insurance, 15
+endorsement and rider of CONSUMER credit life insurance or credit disability 16
+insurance delivered or issued for delivery in this state shall be by an 17
+insurer authorized by the director to transact insurance in Arizona. 18
+B.  In any transaction where a premium is collected from, or a payment 19
+made by, a debtor for CONSUMER credit life insurance or credit disability 20
+insurance, each policy, certificate of insurance, application for insurance, 21
+endorsement and rider shall be solicited by and placed through a holder of a 22
+license issued by the director in accordance with chapter 2, article 3 of 23
+this title. Nothing in this section requires a creditor to be licensed as an 24
+insurance agent PRODUCER solely because the creditor enrolls individuals in 25
+or administers a subsisting contract of group insurance.  26
+Sec. 17.  Section 20-1613, Arizona Revised Statutes, is amended to 27
+read: 28
+20-1613.  Reporting and settlement of claims 29
+A.  In accordance with the terms of the applicable insurance contract, 30
+each claim shall be promptly reported to the insurer or to its designated 31
+claim representative and once reported shall be settled as soon as 32
+practicable. 33
+B.  Each claim shall be paid either by draft drawn upon the insurer, BY 34
+ELECTRONIC FUNDS TRANSFER or by check of the insurer to the order of the 35
+claimant to whom payment of benefits is due pursuant to UNDER the policy 36
+provisions or upon his THE CLAIMANT'S direction paid to another. 37
+C.  No plan or arrangement shall be used whereby any person, firm or 38
+corporation, other than the insurer or its designated claim representative, 39
+shall be authorized to settle or adjust claims.  The creditor shall not be 40
+designated as claim representative for the insurer in adjusting claims.  41
+Sec. 18.  Section 20-1614, Arizona Revised Statutes, is amended to 42
+read: 43
+20-1614.  Debtor's option in satisfying security 44
+When CONSUMER credit life insurance or credit disability insurance is 45
+required as a condition to a loan or credit transaction or as security for 46
+
+H.B. 2135
+
+any indebtedness A DEBT, IF SO PERMITTED BY LAW, the debtor, upon request to 1
+the creditor, shall have the option of satisfying the requirements by 2
+furnishing existing policies of insurance in sufficient amount owned or 3
+controlled by him THE DEBTOR or by procuring the necessary coverage from any 4
+insurer authorized by the director.  5
+Sec. 19.  Section 20-1615, Arizona Revised Statutes, is amended to 6
+read: 7
+20-1615.  Rules 8
+In the manner prescribed by section 20-143, the director may make such 9
+reasonable rules and regulations as he THE DIRECTOR deems appropriate for 10
+proper administration of this article.  11
+Sec. 20.  Repeal 12
+Section 20-1616, Arizona Revised Statutes, is repealed. 13
+Sec. 21.  Title 20, chapter 6, article 10, Arizona Revised Statutes, is 14
+amended by adding a new section 20-1616 and section 20-1616.01, to read: 15
+20-1616.  Cease and desist order; hearing 16
+ON FINDING THAT A PERSON HAS VIOLATED THIS ARTICLE OR A RULE ADOPTED 17
+PURSUANT TO THIS ARTICLE, THE DIRECTOR MAY ISSUE AN ORDER DIRECTING THAT THE 18
+PERSON CEASE AND DESIST FROM COMMITTING THE VIOLATION. ON THE ISSUANCE OF AN 19
+ORDER TO CEASE AND DESIST, THE PERSON MAY REQUEST A HEARING PURSUANT TO 20
+SECTION 20-161 AND TITLE 41, CHAPTER 6, ARTICLE 10.  21
+20-1616.01.  Penalties 22
+IN ADDITION TO ANY OTHER PENALTIES AUTHORIZED BY THIS TITLE, AFTER 23
+NOTICE AND A HEARING, THE DIRECTOR MAY IMPOSE ON AN INSURER THAT VIOLATES AN 24
+ORDER OF THE DIRECTOR THAT IS ISSUED PURSUANT TO THIS ARTICLE OR ANY RULE 25
+ADOPTED PURSUANT TO THIS ARTICLE A CIVIL PENALTY OF NOT MORE THAN ONE 26
+THOUSAND DOLLARS FOR EACH VIOLATION BUT NOT TO EXCEED AN AGGREGATE PENALTY OF 27
+ONE HUNDRED THOUSAND DOLLARS, EXCEPT THAT, IF THE VIOLATION WAS COMMITTED 28
+FLAGRANTLY IN A CONSCIOUS DISREGARD OF THIS ARTICLE, THE CIVIL PENALTY SHALL 29
+NOT BE MORE THAN TWENTY-FIVE THOUSAND DOLLARS FOR EACH VIOLATION BUT NOT TO 30
+EXCEED AN AGGREGATE PENALTY OF TWO HUNDRED FIFTY THOUSAND DOLLARS.  31
+Sec. 22.  Title 20, chapter 6, Arizona Revised Statutes, is amended by 32
+adding article 10.1, to read: 33
+ARTICLE 10.1.  CREDIT PROPERTY INSURANCE 34
+20-1621.  Scope of article 35
+A.  THIS ARTICLE APPLIES TO AN INSURER OR PRODUCER TRANSACTING CREDIT 36
+PROPERTY INSURANCE. 37
+B.  ALL CREDIT PROPERTY INSURANCE WRITTEN IN CONNECTION WITH CREDIT 38
+TRANSACTIONS FOR PERSONAL, FAMILY OR HOUSEHOLD PURPOSES IS SUBJECT TO THIS 39
+ARTICLE, EXCEPT: 40
+1.  INSURANCE RESULTING FROM TRANSACTIONS INVOLVING EXTENSIONS OF 41
+CREDIT PRIMARILY FOR BUSINESS OR COMMERCIAL PURPOSES. 42
+2.  INSURANCE ON MOBILE HOMES. 43
+3.  INSURANCE WRITTEN IN CONNECTION WITH A CREDIT TRANSACTION THAT IS 44
+SECURED BY A REAL ESTATE MORTGAGE OR DEED OF TRUST. 45
+4.  CREDITOR-PLACED INSURANCE. 46
+
+H.B. 2135
+
+5.  TITLE INSURANCE. 1
+6.  NONRECORDING INSURANCE. 2
+7.  INSURANCE PURCHASED BY A CREDITOR AFTER REPOSSESSION OR A SIMILAR 3
+EVENT WHERE THE CREDITOR GAINS POSSESSION OF THE PROPERTY. 4
+C.  ALL CREDIT PROPERTY INSURANCE ISSUED OR MADE EFFECTIVE RELATIVE TO 5
+CONSUMER LENDER LOANS UNDER TITLE 6, CHAPTER 5 IS SUBJECT TO THIS ARTICLE. 6
+D.  ALL OTHER PROVISIONS OF THIS TITLE NOT INCONSISTENT WITH THIS 7
+ARTICLE APPLY TO TRANSACTION OF CREDIT PROPERTY INSURANCE.  8
+20-1621.01.  Definitions 9
+IN THIS ARTICLE, UNLESS THE CONTEXT OTHERWISE REQUIRES: 10
+1.  "CLOSED-END CREDIT" MEANS A CREDIT TRANSACTION THAT DOES NOT MEET 11
+THE DEFINITION OF OPEN-END CREDIT. 12
+2.  "COLLATERAL" MEANS PERSONAL PROPERTY IN WHICH A PURCHASE MONEY 13
+SECURITY INTEREST IS RETAINED OR THAT IS PLEDGED AS SECURITY FOR THE 14
+SATISFACTION OF A DEBT. 15
+3.  "COMPENSATION" MEANS COMMISSION, SERVICE FEE, BROKERAGE OR ANY 16
+OTHER VALUABLE CONSIDERATION THAT IS PAID TO A PERSON AS A RESULT OF THE SALE 17
+OF CREDIT INSURANCE. 18
+4.  "CONSUMER CREDIT INSURANCE" HAS THE SAME MEANING PRESCRIBED IN 19
+SECTION 20-1603. 20
+5.  "CREDIT AGREEMENT" MEANS A WRITTEN DOCUMENT THAT SETS FORTH THE 21
+TERMS OF A CREDIT TRANSACTION AND INCLUDES THE SECURITY AGREEMENT. 22
+6.  "CREDIT PROPERTY INSURANCE" MEANS A POLICY OF INSURANCE THAT COVERS 23
+PERILS TO GOODS PURCHASED THROUGH A CREDIT TRANSACTION OR USED AS COLLATERAL 24
+FOR A CREDIT TRANSACTION AND THAT CONCERNS A CREDITOR'S INTEREST IN THE 25
+PURCHASED GOODS OR PLEDGED COLLATERAL EITHER IN WHOLE OR IN PART. 26
+7.  "CREDIT TRANSACTION" MEANS A TRANSACTION IN WHICH THE REPAYMENT OF 27
+MONEY LOANED OR CREDIT COMMITMENT MADE OR PAYMENT OF GOODS, SERVICES OR 28
+PROPERTIES SOLD OR LEASED IS TO BE MADE AT A FUTURE DATE. 29
+8.  "CREDITOR" MEANS THE LENDER OF MONEY OR THE VENDOR OR LESSOR OF 30
+GOODS, SERVICES, PROPERTY, RIGHTS OR PRIVILEGES FOR WHICH PAYMENT IS ARRANGED 31
+THROUGH A CREDIT TRANSACTION, OR ANY SUCCESSOR TO THE RIGHT, TITLE OR 32
+INTEREST OF A LENDER, VENDOR OR LESSOR AND AN AFFILIATE, ASSOCIATE OR 33
+SUBSIDIARY OF ANY OF THEM, ANY DIRECTOR, OFFICER OR EMPLOYEE OF ANY OF THEM 34
+OR ANY PERSON IN ANY WAY ASSOCIATED WITH ANY OF THEM. 35
+9.  "CREDITOR-PLACED INSURANCE" MEANS INSURANCE THAT: 36
+(a)  A CREDITOR UNILATERALLY PURCHASES AFTER THE DATE OF A CREDIT 37
+TRANSACTION. 38
+(b)  NAMES THE CREDITOR AS THE INSURED. 39
+(c)  PROVIDES COVERAGE AGAINST LOSS, EXPENSE OR DAMAGE TO 40
+COLLATERALIZED PERSONAL PROPERTY AS A RESULT OF FIRE, THEFT, COLLISION OR 41
+OTHER RISKS OF LOSS THAT WOULD EITHER IMPAIR THE CREDITOR'S INTEREST OR 42
+ADVERSELY AFFECT THE VALUE OF COLLATERAL COVERED BY DUAL INTEREST INSURANCE. 43
+(d)  IS PURCHASED ACCORDING TO THE TERMS OF THE CREDIT AGREEMENT 44
+BECAUSE OF THE DEBTOR'S FAILURE TO PROVIDE REQUIRED INSURANCE AND THE COST OF 45
+WHICH COVERAGE IS CHARGED TO THE DEBTOR. 46
+
+H.B. 2135
+
+(e)  IS EITHER SINGLE INTEREST INSURANCE OR DUAL INTEREST INSURANCE. 1
+10.  "DEBTOR" MEANS THE BORROWER OF MONEY OR A PURCHASER OR LESSEE OF 2
+GOODS, SERVICES, PROPERTY, RIGHTS OR PRIVILEGES FOR WHICH PAYMENT IS ARRANGED 3
+THROUGH A CREDIT TRANSACTION. 4
+11.  "DUAL INTEREST INSURANCE" MEANS A CREDIT PERSONAL PROPERTY 5
+INSURANCE COVERING A SELLER'S OR CREDITOR'S INTEREST AND AT LEAST PARTIALLY 6
+THE BORROWER'S INTEREST IN THE GOODS PURCHASED THROUGH THE CREDIT TRANSACTION 7
+OR PLEDGED AS COLLATERAL FOR THE CREDIT TRANSACTION. 8
+12.  "EXPERIENCE" MEANS EARNED PREMIUMS AND INCURRED LOSSES DURING THE 9
+EXPERIENCE PERIOD. 10
+13.  "EXPERIENCE PERIOD" MEANS THE MOST RECENT PERIOD OF TIME FOR WHICH 11
+EARNED PREMIUMS AND INCURRED LOSSES ARE REPORTED, NOT TO EXCEED A PERIOD OF 12
+THREE YEARS. 13
+14.  "FINANCE CHARGE" MEANS ANY CHARGE PAYABLE DIRECTLY OR INDIRECTLY TO 14
+A LENDER AS AN INCIDENT TO OR AS A CONDITION OF THE EXTENSION OF CREDIT, 15
+INCLUDING INTEREST, TIME PRICE DIFFERENTIALS, AMOUNTS PAYABLE UNDER A 16
+DISCOUNT SYSTEM OF ADDITIONAL CHARGES, SERVICE, TRANSACTION OR CARRYING 17
+CHARGES, LOAN FEES, POINTS OR SIMILAR CHARGES, APPRAISAL FEES, OR CHARGES 18
+INCURRED FOR INVESTIGATING THE CREDIT WORTHINESS OF A CONSUMER, BUT DOES NOT 19
+INCLUDE CHARGES AS A RESULT OF DEFAULT, TAXES, LICENSE FEES, DELINQUENCY 20
+CHARGES OR FILING FEES. 21
+15.  "GROSS DEBT" MEANS THE SUM OF THE REMAINING PAYMENTS OWED TO A 22
+CREDITOR BY A DEBTOR, INCLUDING COMPENSATION, FINANCE CHARGES, INTEREST OR 23
+ANY OTHER CHARGES. 24
+16.  "INCURRED LOSSES" MEANS TOTAL CLAIMS PAID DURING THE EXPERIENCE 25
+PERIOD PLUS ANY CHANGE IN CLAIM AND CLAIM ADJUSTMENT EXPENSE RESERVES AND 26
+CLAIM ADJUSTMENT EXPERIENCES. 27
+17.  "LOSS RATIO" MEANS INCURRED LOSSES DIVIDED BY THE SUM OF EARNED 28
+PREMIUMS. 29
+18.  "NET DEBT" MEANS THE AMOUNT NECESSARY TO LIQUIDATE THE REMAINING 30
+DEBT IN A SINGLE LUMP SUM PAYMENT, EXCLUDING ALL UNEARNED INTEREST AND OTHER 31
+UNEARNED FINANCE CHARGES. 32
+19.  "NONRECORDING INSURANCE" MEANS INSURANCE THAT PROTECTS A CREDITOR 33
+IF THE CREDITOR SUFFERS A LOSS AS A RESULT OF ITS FAILURE TO PERFECT ITS 34
+SECURITY INTEREST IN COLLATERAL BY FAILURE TO FILE A LIEN OR RECORD A 35
+SECURITY INTEREST IN THE COLLATERAL AS REQUIRED BY LAW FOR PERFECTION OF A 36
+SECURITY INTEREST. 37
+20.  "OPEN-END CREDIT" MEANS CREDIT EXTENDED BY A CREDITOR UNDER AN 38
+AGREEMENT IN WHICH: 39
+(a)  THE CREDITOR REASONABLY CONTEMPLATES REPEATED TRANSACTIONS. 40
+(b)  THE CREDITOR IMPOSES A FINANCE CHARGE FROM TIME TO TIME ON AN 41
+OUTSTANDING UNPAID BALANCE. 42
+(c)  THE AMOUNT OF CREDIT THAT MAY BE EXTENDED TO THE DEBTOR DURING THE 43
+TERM OF THE AGREEMENT, UP TO ANY LIMIT SET BY THE CREDITOR, IS GENERALLY MADE 44
+AVAILABLE TO THE EXTENT THAT ANY OUTSTANDING BALANCE IS REPAID. 45
+
+H.B. 2135
+
+21.  "PERSONAL PROPERTY" MEANS ALL TANGIBLE PROPERTY NOT CLASSIFIED AS 1
+REAL PROPERTY. 2
+22.  "POLICY" MEANS A POLICY, CONTRACT, ENDORSEMENT, BINDER, CERTIFICATE 3
+OR EVIDENCE OF CREDIT PROPERTY INSURANCE, BY WHATEVER NAME CALLED, AND 4
+INCLUDES ALL ATTACHED OR INCORPORATED CLAUSES, ENDORSEMENTS AND PAPERS. 5
+23.  "PRODUCER" MEANS A PERSON OR ENTITY THAT RECEIVES A COMMISSION FOR 6
+INSURANCE WRITTEN OR THAT, ON BEHALF OF AN INSURER OR CREDITOR, SOLICITS, 7
+NEGOTIATES, EFFECTS, PROCURES, DELIVERS, RENEWS, CONTINUES OR BINDS CREDIT 8
+INSURANCE TO WHICH THIS ARTICLE APPLIES. 9
+24.  "SINGLE INTEREST INSURANCE" MEANS CREDIT PROPERTY INSURANCE 10
+COVERING ONLY A SELLER'S OR CREDITOR'S INTEREST IN THE GOODS PURCHASED 11
+THROUGH THE CREDIT TRANSACTION OR PLEDGED AS COLLATERAL IN THE CREDIT 12
+TRANSACTION.   13
+20-1621.02.  Amount; term; coverage; prohibited practices 14
+A.  FOR CREDIT PROPERTY INSURANCE SOLD IN CONJUNCTION WITH A CLOSED-END 15
+TRANSACTION, AN INSURER SHALL NOT: 16
+1.  ISSUE CREDIT PROPERTY INSURANCE COVERAGE UNLESS THE AMOUNT FINANCED 17
+EXCEEDS ONE HUNDRED DOLLARS. 18
+2.  ISSUE CREDIT PROPERTY INSURANCE IN AN AMOUNT THAT EXCEEDS THE 19
+AMOUNT OF THE UNDERLYING CREDIT TRANSACTION UNLESS OTHERWISE REQUIRED BY THE 20
+LAWS OF THIS STATE. 21
+3.  SELL CREDIT PROPERTY INSURANCE WITH A TERM THAT EXCEEDS IN DURATION 22
+THE SCHEDULED TERM OF THE UNDERLYING CREDIT TRANSACTION. 23
+B.  AT A MINIMUM, CREDIT PROPERTY INSURANCE COVERAGE SHALL INCLUDE THE 24
+COVERAGES IN THE STANDARD FIRE POLICY PRESCRIBED IN SECTION 20-1503 WITH 25
+COVERAGE ATTACHMENT AND EXTENDED COVERAGE ENDORSEMENT. 26
+C.  CREDIT PROPERTY INSURANCE SHALL COVER THE POSSIBILITY OF AN ACTUAL 27
+AND SUBSTANTIAL RISK OF LOSS OF OR DAMAGE TO THE PROPERTY RELATED TO THE 28
+CREDIT TRANSACTION. 29
+D.  AN INSURER MAY NOT REQUIRE THE BUNDLING OF ANY OTHER CONSUMER 30
+CREDIT INSURANCE COVERAGE WITH THE PURCHASE OF CREDIT PROPERTY INSURANCE 31
+COVERAGE.  A DEBTOR MAY CHOOSE TO PURCHASE CREDIT PROPERTY INSURANCE COVERAGE 32
+SEPARATE FROM ANY OTHER CONSUMER CREDIT INSURANCE COVERAGE. 33
+E.  AN INSURER SHALL NOT USE GROSS DEBT AS AN EXPOSURE RATING BASE IN 34
+DETERMINING CREDIT PROPERTY INSURANCE PREMIUMS.   35
+20-1621.03.  Disclosure to debtors; provisions of policies; 36
+certificates of insurance 37
+A.  BEFORE A DEBTOR ELECTS TO PURCHASE CREDIT PROPERTY INSURANCE, THE 38
+FOLLOWING INFORMATION SHALL BE DISCLOSED TO THE DEBTOR IN WRITING: 39
+1.  PURCHASE OF CREDIT PROPERTY INSURANCE THROUGH THE CREDITOR IS 40
+OPTIONAL AND NOT A CONDITION OF OBTAINING CREDIT APPROVAL. 41
+2.  IF MORE THAN ONE KIND OF CREDIT INSURANCE IS BEING MADE AVAILABLE 42
+TO THE DEBTOR, THE DEBTOR CAN PURCHASE CREDIT PROPERTY INSURANCE SEPARATELY. 43
+3.  IF THE DEBTOR HAS OTHER INSURANCE THAT COVERS THE PROPERTY, THE 44
+DEBTOR MAY NOT WANT OR NEED CREDIT PROPERTY INSURANCE. 45
+
+H.B. 2135
+
+4.  WITHIN THE FIRST THIRTY DAYS OF INSURANCE COVERAGE, THE DEBTOR MAY 1
+CANCEL THE COVERAGE AND RECEIVE A REFUND OR CREDIT OF ALL PREMIUM THE DEBTOR 2
+HAS PAID. 3
+5.  THE PREMIUM OR PREMIUM RATE FOR EACH TYPE OF COVERAGE. 4
+6.  IF THE PREMIUM OR INSURANCE CHARGE IS FINANCED, THAT IT WILL BE 5
+SUBJECT TO FINANCE CHARGES AT THE RATE APPLICABLE TO THE CREDIT TRANSACTION. 6
+B.  A PERSON MAY COMBINE THE DISCLOSURES REQUIRED BY SUBSECTION A WITH 7
+OTHER DISCLOSURES REQUIRED BY THE LAWS OF THIS STATE OR BY FEDERAL LAW. 8
+C.  THE DISCLOSURES REQUIRED BY SUBSECTION A SHALL BE PROVIDED IN THE 9
+FOLLOWING MANNER: 10
+1.  FOR CREDIT PROPERTY INSURANCE OFFERED CONTEMPORANEOUSLY WITH THE 11
+EXTENSION OF CREDIT OR OFFERED THROUGH DIRECT MAIL ADVERTISEMENTS, THE 12
+DISCLOSURES SHALL BE MADE IN WRITING AND PRESENTED TO THE CONSUMER IN A CLEAR 13
+AND CONSPICUOUS MANNER. 14
+2.  FOR CREDIT PROPERTY INSURANCE OFFERED AFTER THE EXTENSION OF CREDIT 15
+BY OTHER THAN DIRECT MAIL ADVERTISEMENTS, THE DISCLOSURES REQUIRED BY 16
+SUBSECTION A, PARAGRAPHS 1, 5 AND 6 MAY BE PROVIDED ORALLY OR ELECTRONICALLY 17
+IF BOTH OF THE FOLLOWING OCCUR: 18
+(a)  THE FOLLOWING ORAL DISCLOSURE IS ALSO MADE TO A DEBTOR WHO ELECTS 19
+TO PURCHASE ANY CONSUMER CREDIT INSURANCE: 20
+YOU WILL BE RECEIVING IMPORTANT WRITTEN INFORMATION ABOUT 21
+THE INSURANCE YOU HAVE CHOSEN TO PURCHASE AND YOUR RIGHTS.  WE 22
+RECOMMEND THAT YOU READ AND CAREFULLY REVIEW THIS INFORMATION AS 23
+SOON AS YOU RECEIVE IT. 24
+(b)  WRITTEN DISCLOSURE OF ALL INFORMATION REQUIRED BY SUBSECTION A OF 25
+THIS SECTION IS PROVIDED TO THE DEBTOR NO LATER THAN THE EARLIER OF: 26
+(i)  TEN DAYS AFTER THE DEBTOR ELECTS COVERAGE. 27
+(ii)  THE DATE ANY OTHER WRITTEN MATERIAL IS PROVIDED TO THE DEBTOR. 28
+D.  AN OFFER TO EXTEND CREDIT PROPERTY INSURANCE COVERAGE FOR AN 29
+OPEN-END CONSUMER TRANSACTION SHALL INCLUDE, AT THE TIME OF THE INVITATION TO 30
+CONTRACT, THE WRITTEN DISCLOSURE PRESCRIBED BELOW IN AT LEAST TEN-POINT TYPE. 31
+ IF THE SOLICITATION IS MADE BY TELEPHONE, THE WRITTEN DISCLOSURE SHALL BE 32
+MAILED WITHIN TEN DAYS OF ENROLLMENT. 33
+THIS COVERAGE MAY DUPLICATE EXISTING COVERAGE IF YOU HAVE 34
+A RESIDENTIAL PROPERTY INSURANCE POLICY.  IT APPLIES TO ANY ITEM 35
+OF COVERED PROPERTY ON WHICH YOU OWE A DEBT.  THIS COVERAGE IS 36
+PRIMARY, SO IT IS THE FIRST SOURCE TO BE USED IN THE EVENT OF A 37
+LOSS ON PROPERTY IT COVERS.  YOU MAY CANCEL THIS COVERAGE AT ANY 38
+TIME BY CALLING THE INSURER AT THE TELEPHONE NUMBER PROVIDED TO 39
+YOU OR BY WRITING TO THE INSURER.  WE ARE CHARGING YOU A PREMIUM 40
+THAT MAY BE BASED ON THINGS FOR WHICH A CLAIM CANNOT BE MADE, 41
+SUCH AS SERVICES, MEALS OR OTHER CONSUMABLES, ENTERTAINMENT, 42
+FINANCE OR SERVICE FEES, LOAN INTEREST, DELIVERY CHARGES OR 43
+OTHER INSURANCE PREMIUMS.   44
+E.  ALL CREDIT PROPERTY INSURANCE SHALL BE EVIDENCED BY AN INDIVIDUAL 45
+POLICY OR A CERTIFICATE OF INSURANCE THAT SHALL BE DELIVERED TO THE DEBTOR. 46
+
+H.B. 2135
+
+F.  IN ADDITION TO OTHER REQUIREMENTS OF LAW, THE INDIVIDUAL POLICY OR 1
+CERTIFICATE OF INSURANCE SHALL CONTAIN ALL OF THE FOLLOWING INFORMATION: 2
+1.  THE NAME AND HOME OFFICE ADDRESS OF THE INSURER. 3
+2.  THE NAME OF EACH DEBTOR, OR, IN THE CASE OF A CERTIFICATE OF 4
+INSURANCE, THE IDENTITY BY NAME OR OTHERWISE OF EACH DEBTOR. 5
+3.  THE PREMIUM OR AMOUNT OF PAYMENT BY THE DEBTOR, EXCEPT THAT, FOR 6
+OPEN-END LOANS, THE PREMIUM RATE AND BALANCE TO WHICH THE RATE APPLIES SHALL 7
+BE SPECIFIED. 8
+4.  A FULL DESCRIPTION OF THE COVERAGE OR COVERAGES, INCLUDING THE 9
+AMOUNT AND TERM AND ANY EXCEPTIONS, LIMITATIONS AND EXCLUSIONS. 10
+5.  A STATEMENT THAT THE BENEFITS SHALL BE PAID TO THE CREDITOR TO 11
+REDUCE OR EXTINGUISH THE UNPAID DEBT OR, FOR CREDIT PERSONAL PROPERTY 12
+INSURANCE COVERAGE, TO REPAIR OR REPLACE THE PROPERTY AND, WHENEVER THE 13
+AMOUNT OF LOSS PAYMENT EXCEEDS THE UNPAID DEBT, THAT ANY EXCESS PAYMENT IS 14
+PAYABLE TO THE DEBTOR. 15
+6.  IF THE SCHEDULED TERM OF THE INSURANCE IS LESS THAN THE SCHEDULED 16
+TERM OF THE CREDIT TRANSACTION, A STATEMENT TO THAT EFFECT ON THE FACE OF THE 17
+INDIVIDUAL POLICY OR CERTIFICATE OF INSURANCE IN NOT LESS THAN TWELVE-POINT 18
+BOLD FACE TYPE. 19
+G.  POLICIES ISSUED TO COVER OPEN-END CONSUMER TRANSACTIONS SHALL 20
+PROVIDE THAT THE POLICYHOLDER OR CERTIFICATE HOLDER WILL BE FURNISHED THE 21
+FOLLOWING DISCLOSURE NOTICE WITH THE ACCOUNT STATEMENT AT LEAST ANNUALLY IN 22
+NO SMALLER THAN TEN-POINT TYPE: 23
+YOU ARE PAYING CREDIT PROPERTY INSURANCE PREMIUMS BASED ON 24
+THE OUTSTANDING BALANCE OF THIS ACCOUNT.  YOU MAY CANCEL THIS 25
+COVERAGE AT ANY TIME BY CALLING THE INSURER AT THE TELEPHONE 26
+NUMBER THE INSURER HAS PROVIDED TO YOU OR BY WRITING TO THE 27
+INSURER.  YOUR PREMIUM MAY BE BASED ON THINGS FOR WHICH A CLAIM 28
+CANNOT BE MADE, SUCH AS SERVICES, MEALS OR OTHER CONSUMABLES, 29
+ENTERTAINMENT, FINANCE OR SERVICE FEES, LOAN INTEREST, DELIVERY 30
+CHARGES OR OTHER INSURANCE PREMIUMS. 31
+H.  THE POLICY SHALL BE DELIVERED TO THE DEBTOR WHEN THE INSURER 32
+ACCEPTS THE INSURANCE, EXCEPT THAT A POLICY ISSUED IN CONJUNCTION WITH AN 33
+OPEN-END CREDIT AGREEMENT OR REQUESTED AFTER THE DATE THE INDEBTEDNESS IS 34
+INCURRED MAY BE DELIVERED WITHIN THIRTY DAYS OF THE DATE THE DEBTOR REQUESTS 35
+INSURANCE.  36
+20-1621.04.  Rates and forms; filing; approval; withdrawal of 37
+approval 38
+A.  A PERSON SHALL NOT DELIVER, OR ISSUE FOR DELIVERY IN THIS STATE, 39
+ANY CREDIT PROPERTY INSURANCE POLICY OR RATE UNLESS THE PERSON HAS FIRST 40
+FILED THE FORM OR RATE WITH THE DIRECTOR AND THE DIRECTOR HAS APPROVED THE 41
+FORM OR RATE.  UNLESS THE DIRECTOR ISSUES AN ORDER AFFIRMATIVELY APPROVING OR 42
+DISAPPROVING THE FORM OR RATE WITHIN THIRTY DAYS AFTER FILING, THE FORM OR 43
+RATE IS DEEMED APPROVED.  ON WRITTEN NOTICE GIVEN TO THE INSURER WITHIN THE 44
+THIRTY DAY PERIOD, THE DIRECTOR MAY EXTEND THE THIRTY DAY REVIEW PERIOD FOR 45
+UP TO FIFTEEN ADDITIONAL DAYS. 46
+
+H.B. 2135
+
+B.  THE DIRECTOR SHALL DISAPPROVE A RATE OR FORM IF EITHER: 1
+1.  THE RATE IS INADEQUATE, UNFAIRLY DISCRIMINATORY OR EXCESSIVE OR NOT 2
+REASONABLE IN RELATION TO THE COVERAGE PROVIDED. 3
+2.  THE FORM CONTAINS PROVISIONS THAT ARE UNJUST, UNFAIR, INEQUITABLE, 4
+AMBIGUOUS, MISLEADING OR DECEPTIVE, THAT ENCOURAGE MISREPRESENTATION OF THE 5
+COVERAGE OR THAT ARE CONTRARY TO THIS TITLE OR OF ANY RULE ADOPTED PURSUANT 6
+TO THIS TITLE. 7
+C.  IF THE DIRECTOR DISAPPROVES A RATE OR FORM, THE DIRECTOR SHALL SEND 8
+THE INSURER A WRITTEN NOTICE SPECIFYING THE REASON FOR DISAPPROVAL.  THE 9
+INSURER MAY REQUEST A HEARING PURSUANT TO TITLE 41, CHAPTER 6, ARTICLE 10 TO 10
+CONTEST THE DISAPPROVAL.  IT IS UNLAWFUL FOR THE INSURER TO ISSUE OR USE A 11
+RATE OR FORM THAT HAS BEEN DISAPPROVED. 12
+D.  AT ANY TIME AFTER NOTICE AND FOR CAUSE SHOWN, THE DIRECTOR MAY 13
+ISSUE AN ORDER WITHDRAWING APPROVAL OF ANY FORM OR RATE FOR ANY REASON LISTED 14
+IN SUBSECTION B.  THE INSURER MAY REQUEST A HEARING PURSUANT TO TITLE 41, 15
+CHAPTER 6, ARTICLE 10 TO CONTEST THE DIRECTOR'S ORDER. 16
+E.  AN INSURER SHALL NOT ISSUE OR USE A RATE OR FORM AFTER THE 17
+EFFECTIVE DATE OF AN ORDER WITHDRAWING APPROVAL. 18
+F.  AN INSURER SHALL NOT ISSUE ANY CREDIT PROPERTY INSURANCE POLICY FOR 19
+WHICH THE RATES HAVE NOT BEEN FILED WITH THE DIRECTOR.  20
+20-1621.05.  Reasonableness of benefits in relation to premium 21
+charged 22
+A.  AN INSURER'S PREMIUM RATES SHALL BE REASONABLE IN RELATION TO THE 23
+BENEFITS PROVIDED AND SHALL NOT BE EXCESSIVE, INADEQUATE OR UNFAIRLY 24
+DISCRIMINATORY. 25
+B.  AT LEAST ONCE EVERY THREE YEARS, THE DIRECTOR SHALL ESTABLISH BY 26
+ORDER A LOSS RATIO STANDARD.  IN ESTABLISHING THE LOSS RATIO STANDARD, THE 27
+DIRECTOR SHALL CONSIDER THE STANDARD PRESCRIBED IN SUBSECTION A OF THIS 28
+SECTION AND THE ACTUAL AND EXPECTED LOSS EXPERIENCE OF INSURERS, INCLUDING A 29
+REASONABLE CATASTROPHE PROVISION.  THE DIRECTOR SHALL ALSO CONSIDER OTHER 30
+RATE COMPONENTS, INCLUDING REASONABLE GENERAL AND ADMINISTRATIVE EXPENSES, 31
+REASONABLE ACQUISITION EXPENSES, REASONABLE CREDITOR COMPENSATION, INVESTMENT 32
+INCOME, PREMIUM TAXES, LICENSES, FEES, ASSESSMENTS AND REASONABLE 33
+UNDERWRITING PROFIT AND CONTINGENCIES. 34
+C.  CONCURRENTLY WITH THE ESTABLISHMENT OF A LOSS RATIO STANDARD 35
+PURSUANT TO SUBSECTION B OF THIS SECTION, THE DIRECTOR, BY ORDER, SHALL 36
+ESTABLISH PRIMA FACIE RATES.  IF AN INSURER'S ACTUAL RATES DO NOT EXCEED THE 37
+PRIMA FACIE RATES, THE INSURER'S RATES ARE PRESUMED NOT TO BE EXCESSIVE AND 38
+THE INSURER IS NOT REQUIRED TO FILE ITS RATES WITH THE DIRECTOR, SUBJECT TO 39
+THE FOLLOWING: 40
+1.  ON OR BEFORE APRIL 1 OF EACH YEAR, ON A FORM PRESCRIBED BY THE 41
+DIRECTOR, THE INSURER SHALL CERTIFY TO THE DIRECTOR THAT THE RATES CURRENTLY 42
+APPLIED BY THE INSURER DO NOT EXCEED THE PRIMA FACIE RATES AND THAT THE RATES 43
+ARE NOT INADEQUATE OR UNFAIRLY DISCRIMINATORY.  THE INSURER SHALL ALSO STATE 44
+THE ACTUAL RATES THEN IN EFFECT.  IF THE INSURER CHANGES THE RATES BEFORE THE 45
+
+H.B. 2135
+
+NEXT APRIL 1, THE INSURER SHALL FILE AN AMENDED CERTIFICATION WITH THE 1
+DIRECTOR. 2
+2.  AT ANY TIME THE DIRECTOR MAY REQUIRE THE INSURER TO MAKE RATE 3
+FILINGS ACCORDING TO SECTION 20-1621.04. 4
+D.  THE REASONABLE COST OF ACTUARIAL OR OTHER PROFESSIONAL SERVICES 5
+NECESSARY TO PERFORM THE DUTIES REQUIRED BY THIS SECTION ARE CHARGEABLE AS 6
+EXAMINATION EXPENSES PURSUANT TO SECTION 20-159 AND SHALL BE ALLOCATED AMONG 7
+INSURERS TRANSACTING CREDIT PROPERTY INSURANCE OR CREDIT UNEMPLOYMENT 8
+INSURANCE IN THIS STATE IN PROPORTION TO THE RELATIVE AMOUNTS OF COMBINED 9
+DIRECT CREDIT PROPERTY AND CREDIT UNEMPLOYMENT INSURANCE PREMIUMS RECEIVED IN 10
+THIS STATE FOR THE CALENDAR YEAR IMMEDIATELY BEFORE THE DATE OF THE 11
+DIRECTOR'S ORDER PURSUANT TO THIS SECTION. 12
+20-1621.06.  Experience reports 13
+AN INSURER TRANSACTING CREDIT PROPERTY INSURANCE IN THIS STATE SHALL 14
+ANNUALLY FILE WITH THE DIRECTOR AND THE NATIONAL ASSOCIATION OF INSURANCE 15
+COMMISSIONER'S A REPORT OF CREDIT PROPERTY INSURANCE WRITTEN ON A CALENDAR 16
+YEAR BASIS.  THE REPORT SHALL USE THE CREDIT INSURANCE SUPPLEMENT ANNUAL 17
+STATEMENT BLANK APPROVED BY THE COMMISSIONERS, AND SHALL CONTAIN DATA 18
+SEPARATELY FOR EACH STATE, RATHER THAN AN ALLOCATION OF THE COMPANY'S 19
+COUNTRYWIDE EXPERIENCE.  THE FILING SHALL BE MADE IN ACCORDANCE WITH AND NO 20
+LATER THAN THE DUE DATE IN THE INSTRUCTIONS TO THE ANNUAL STATEMENT. 21
+20-1621.07.  Cancellation and refund of unearned premium 22
+ON CANCELLATION FOR ANY REASON, THE DEBTOR IS ENTITLED TO A REFUND OF 23
+UNEARNED PREMIUMS CALCULATED ON A DAILY PRO RATA BASIS, EXCEPT THAT AN 24
+INSURER IS NOT REQUIRED TO MAKE ANY REFUND OF LESS THAN FIVE DOLLARS. 25
+20-1621.08.  Claims 26
+A.  A CREDITOR SHALL PROMPTLY REPORT ALL CLAIMS TO THE INSURER OR ITS 27
+DESIGNATED CLAIM REPRESENTATIVE. 28
+B.  ALL CLAIMS SHALL BE PAID EITHER BY DRAFT DRAWN ON THE INSURER, BY 29
+ELECTRONIC FUNDS TRANSFER, BY CHECK OF THE INSURER TO THE ORDER OF THE 30
+CLAIMANT TO WHOM PAYMENT OF THE CLAIM IS DUE PURSUANT TO THE POLICY 31
+PROVISIONS OR ON DIRECTION OF THE CLAIMANT TO THE PARTY SPECIFIED BY THE 32
+CLAIMANT. 33
+C.  A PERSON SHALL NOT AUTHORIZE A PERSON, FIRM OR CORPORATION, OTHER 34
+THAN THE INSURER OR ITS DESIGNATED CLAIM REPRESENTATIVE, TO SETTLE OR ADJUST 35
+CLAIMS.  THE CREDITOR SHALL NOT BE DESIGNATED AS CLAIM REPRESENTATIVE FOR THE 36
+INSURER IN ADJUSTING CLAIMS, EXCEPT THAT ONCE THE AMOUNT IS DETERMINED, A 37
+GROUP POLICYHOLDER, BY ARRANGEMENT WITH THE GROUP INSURER, MAY DRAW DRAFTS, 38
+CHECKS OR ELECTRONIC TRANSFERS IN PAYMENT OF CLAIMS DUE TO THE GROUP 39
+POLICYHOLDER SUBJECT TO AUDIT AND REVIEW BY THE INSURER. 40
+D.  A PERSON SHALL NOT DENY A CLAIM BECAUSE THE DEBTOR WAS INELIGIBLE 41
+FOR COVERAGE LATER THAN NINETY DAYS AFTER THE INITIATION OF COVERAGE UNLESS 42
+THE DEBTOR MISREPRESENTED A MATERIAL FACT.  IF A CLAIM IS DENIED BECAUSE THE 43
+DEBTOR WAS INELIGIBLE FOR COVERAGE WITHIN NINETY DAYS OF INITIATION OF 44
+COVERAGE OR BECAUSE THE DEBTOR MISREPRESENTED A MATERIAL FACT FOR COVERAGE, 45
+
+H.B. 2135
+
+THE INSURER SHALL REFUND TO THE DEBTOR ALL PREMIUMS PAID AND THE CREDITOR 1
+SHALL REFUND ANY FINANCE CHARGE PAID ON THE PREMIUMS. 2
+20-1621.09.  Cease and desist order; hearing 3
+ON FINDING THAT A PERSON HAS VIOLATED THIS ARTICLE OR A RULE ADOPTED 4
+PURSUANT TO THIS ARTICLE, THE DIRECTOR MAY ISSUE AN ORDER DIRECTING THAT THE 5
+PERSON CEASE AND DESIST FROM COMMITTING THE VIOLATION. ON THE ISSUANCE OF AN 6
+ORDER TO CEASE AND DESIST, THE PERSON MAY REQUEST A HEARING PURSUANT TO 7
+SECTION 20-161 AND TITLE 41, CHAPTER 6, ARTICLE 10.  8
+20-1621.10.  Rules 9
+THE DIRECTOR MAY ADOPT ANY RULES REASONABLY NECESSARY TO CARRY OUT AND 10
+EFFECTUATE THIS ARTICLE. 11
+20-1621.11.  Penalties 12
+IN ADDITION TO ANY OTHER PENALTIES AUTHORIZED BY THIS TITLE, AFTER 13
+NOTICE AND A HEARING, THE DIRECTOR MAY IMPOSE ON AN INSURER THAT VIOLATES AN 14
+ORDER OF THE DIRECTOR THAT IS ISSUED PURSUANT TO THIS ARTICLE OR ANY RULE 15
+ADOPTED PURSUANT TO THIS ARTICLE A CIVIL PENALTY OF NOT MORE THAN ONE 16
+THOUSAND DOLLARS FOR EACH VIOLATION BUT NOT TO EXCEED AN AGGREGATE PENALTY OF 17
+ONE HUNDRED THOUSAND DOLLARS, EXCEPT THAT, IF THE VIOLATION WAS COMMITTED 18
+FLAGRANTLY IN A CONSCIOUS DISREGARD OF THIS ARTICLE, THE CIVIL PENALTY SHALL 19
+NOT BE MORE THAN TWENTY-FIVE THOUSAND DOLLARS FOR EACH VIOLATION BUT NOT TO 20
+EXCEED AN AGGREGATE PENALTY OF TWO HUNDRED FIFTY THOUSAND DOLLARS.  21
+Sec. 23.  Legislative purpose 22
+The legislature intends by this act to promote the public welfare by 23
+regulating consumer credit insurance and credit property insurance, to create 24
+a legal framework within which the insurance may be written in this state to 25
+help maintain the separation between creditors and insurers and to minimize 26
+the possibilities of unfair competitive practices in the sale of the 27
+insurance.  Nothing in this act is intended to prohibit or discourage 28
+reasonable competition. 29
+Sec. 24.  Effective date 30
+This act is effective from and after December 31, 2002. 31
+
+APPROVED BY THE GOVERNOR MAY 20, 2002.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 20, 2002.
