@@ -1,0 +1,1292 @@
+# 2001 Ariz. Sess. Laws, 1R, ch. 137 (SB1130): sales tax; transient lodging exemptions
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Forty-fifth Legislature
+First Regular Session
+2001
+
+CHAPTER 137
+
+SENATE BILL 1130
+
+AN ACT
+
+AMENDING SECTIONS 42-5061 AND 42-5159, ARIZONA REVISED STATUTES; RELATING TO
+TRANSACTION PRIVILEGE AND AFFILIATED EXCISE TAX EXEMPTIONS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1130
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 42-5061, Arizona Revised Statutes, is amended to 2
+read: 3
+42-5061.  Retail classification; definitions 4
+A.  The retail classification is comprised of the business of selling 5
+tangible personal property at retail.  The tax base for the retail 6
+classification is the gross proceeds of sales or gross income derived from 7
+the business.  The tax imposed on the retail classification does not apply to 8
+the gross proceeds of sales or gross income from: 9
+1.  Professional or personal service occupations or businesses which 10
+involve sales or transfers of tangible personal property only as 11
+inconsequential elements. 12
+2.  Services rendered in addition to selling tangible personal property 13
+at retail. 14
+3.  Sales of warranty or service contracts.  The storage, use or 15
+consumption of tangible personal property provided under the conditions of 16
+such contracts is subject to tax under section 42-5156. 17
+4.  Sales of tangible personal property by any nonprofit organization 18
+organized and operated exclusively for charitable purposes and recognized by 19
+the United States internal revenue service under section 501(c)(3) of the 20
+internal revenue code. 21
+5.  Sales to persons engaged in business classified under the 22
+restaurant classification of articles used by human beings for food, drink or 23
+condiment, whether simple, mixed or compounded. 24
+6.  Business activity which is properly included in any other business 25
+classification which is taxable under article 1 of this chapter. 26
+7.  The sale of stocks and bonds. 27
+8.  Drugs and medical oxygen, including delivery hose, mask or tent, 28
+regulator and tank, on the prescription of a member of the medical, dental or 29
+veterinarian profession who is licensed by law to administer such substances. 30
+9.  Prosthetic appliances as defined in section 23-501 prescribed or 31
+recommended by a health professional licensed pursuant to title 32, chapter 32
+7, 8, 11, 13, 14, 15, 16, 17 or 29. 33
+10.  Insulin, insulin syringes and glucose test strips. 34
+11.  Prescription eyeglasses or contact lenses. 35
+12.  Hearing aids as defined in section 36-1901. 36
+13.  Durable medical equipment which has a federal health care financing 37
+administration common procedure code, is designated reimbursable by medicare, 38
+is prescribed by a person who is licensed under title 32, chapter 7, 8, 13, 39
+14, 15, 17 or 29, can withstand repeated use, is primarily and customarily 40
+used to serve a medical purpose, is generally not useful to a person in the 41
+absence of illness or injury and is appropriate for use in the home. 42
+14.  Sales to nonresidents of this state for use outside this state if 43
+the vendor ships or delivers the tangible personal property out of this 44
+state. 45
+
+S.B. 1130
+
+15.  Food, as provided in and subject to the conditions of article 3 of 1
+this chapter and section 42-5074. 2
+16.  Items purchased with United States department of agriculture food 3
+stamp coupons issued under the food stamp act of 1977 (P.L. 95-113; 91 Stat. 4
+958) or food instruments issued under section 17 of the child nutrition act 5
+(P.L. 95-627; 92 Stat. 3603; P.L. 99-661, section 4302; 42 United States Code 6
+section 1786). 7
+17.  Textbooks by any bookstore that are required by any state 8
+university or community college. 9
+18.  Food and drink to a person who is engaged in business which is 10
+classified under the restaurant classification and which provides such food 11
+and drink without monetary charge to its employees for their own consumption 12
+on the premises during the employees' hours of employment. 13
+19.  Articles of food, drink or condiment and accessory tangible 14
+personal property to a school district if such articles and accessory 15
+tangible personal property are to be prepared and served to persons for 16
+consumption on the premises of a public school within the district during 17
+school hours. 18
+20.  Lottery tickets or shares pursuant to title 5, chapter 5, 19
+article 1. 20
+21.  The sale of precious metal bullion and monetized bullion to the 21
+ultimate consumer, but the sale of coins or other forms of money for 22
+manufacture into jewelry or works of art is subject to the tax.  In this 23
+paragraph: 24
+(a)  "Monetized bullion" means coins and other forms of money which are 25
+manufactured from gold, silver or other metals and which have been or are 26
+used as a medium of exchange in this or another state, the United States or a 27
+foreign nation. 28
+(b)  "Precious metal bullion" means precious metal, including gold, 29
+silver, platinum, rhodium and palladium, which has been smelted or refined so 30
+that its value depends on its contents and not on its form. 31
+22.  Motor vehicle fuel and use fuel which are subject to a tax imposed 32
+under title 28, chapter 16, article 1 or 2, sales of use fuel to a holder of 33
+a valid single trip use fuel tax permit issued under section 28-5739, sales 34
+of aviation fuel which are subject to the tax imposed under section 28-8344 35
+and sales of jet fuel which are subject to the tax imposed under article 8 of 36
+this chapter. 37
+23.  Tangible personal property sold to a person engaged in the business 38
+of leasing or renting such property under the personal property rental 39
+classification if such property is to be leased or rented by such person. 40
+24.  Tangible personal property sold in interstate or foreign commerce 41
+if prohibited from being so taxed by the Constitution of the United States or 42
+the constitution of this state. 43
+25.  Tangible personal property sold to: 44
+(a)  A qualifying hospital as defined in section 42-5001. 45
+
+S.B. 1130
+
+(b)  A qualifying health care organization as defined in section 1
+42-5001 if the tangible personal property is used by the organization solely 2
+to provide health and medical related educational and charitable services. 3
+(c)  A qualifying health care organization as defined in section 4
+42-5001 if the organization is dedicated to providing educational, 5
+therapeutic, rehabilitative and family medical education training for blind, 6
+visually impaired and multihandicapped children from the time of birth to age 7
+twenty-one. 8
+(d)  A qualifying community health center as defined in section 9
+42-5001. 10
+(e)  A nonprofit charitable organization that has qualified under 11
+section 501(c)(3) of the internal revenue code and that regularly serves 12
+meals to the needy and indigent on a continuing basis at no cost. 13
+(f)  For taxable periods beginning from and after June 30, 2001, a 14
+nonprofit charitable organization that has qualified under section 501(c)(3) 15
+of the internal revenue code and that provides residential apartment housing 16
+for low income persons over sixty-two years of age in a facility that 17
+qualifies for a federal housing subsidy, if the tangible personal property is 18
+used by the organization solely to provide residential apartment housing for 19
+low income persons over sixty-two years of age in a facility that qualifies 20
+for a federal housing subsidy. 21
+26.  Magazines or other periodicals or other publications by this state 22
+to encourage tourist travel. 23
+27.  Tangible personal property sold to a person that is subject to tax 24
+under this article by reason of being engaged in business classified under 25
+the prime contracting classification under section 42-5075, or to a 26
+subcontractor working under the control of a prime contractor that is subject 27
+to tax under article 1 of this chapter, if the property so sold is any of the 28
+following: 29
+(a)  Incorporated or fabricated by the person into any real property, 30
+structure, project, development or improvement as part of the business.  31
+(b)  Used in environmental response or remediation activities under 32
+section 42-5075, subsection B, paragraph 6. 33
+(c)  Incorporated or fabricated by the person into any lake facility 34
+development in a commercial enhancement reuse district under conditions 35
+prescribed for the deduction allowed by section 42-5075, subsection B, 36
+paragraph 8. 37
+28.  The sale of a motor vehicle to: 38
+(a)  A nonresident of this state if the purchaser's state of residence 39
+does not allow a corresponding use tax exemption to the tax imposed by 40
+article 1 of this chapter and if the nonresident has secured a special 41
+thirty-day nonresident registration of the vehicle by applying according to 42
+section 28-2154. 43
+(b)  An enrolled member of an Indian tribe who resides on the Indian 44
+reservation established for that tribe. 45
+
+S.B. 1130
+
+29.  Tangible personal property purchased or leased in this state by a 1
+nonprofit charitable organization that has qualified under section 501(c)(3) 2
+of the United States internal revenue code and that engages in and uses such 3
+property exclusively for training, job placement or rehabilitation programs 4
+or testing for mentally or physically handicapped persons. 5
+30.  Sales of tangible personal property by a nonprofit organization 6
+that is exempt from taxation under section 501(c)(3), 501(c)(4) or 501(c)(6) 7
+of the internal revenue code if the organization is associated with a major 8
+league baseball team or a national touring professional golfing association 9
+and no part of the organization's net earnings inures to the benefit of any 10
+private shareholder or individual. 11
+31.  Sales of commodities, as defined by title 7 United States Code 12
+section 2, that are consigned for resale in a warehouse in this state in or 13
+from which the commodity is deliverable on a contract for future delivery 14
+subject to the rules of a commodity market regulated by the United States 15
+commodity futures trading commission. 16
+32.  Sales of tangible personal property by a nonprofit organization 17
+that is exempt from taxation under section 501(c)(3), 501(c)(4), 501(c)(6), 18
+501(c)(7) or 501(c)(8) of the internal revenue code if the organization 19
+sponsors or operates a rodeo featuring primarily farm and ranch animals and 20
+no part of the organization's net earnings inures to the benefit of any 21
+private shareholder or individual. 22
+33.  Sales of new semitrailers, as defined in section 28-101, 23
+manufactured in Arizona, or new parts manufactured in Arizona for 24
+semitrailers sold by the manufacturer to a person who holds an interstate 25
+commerce commission license for use in interstate commerce. 26
+34.  Sales of seeds, seedlings, roots, bulbs, cuttings and other 27
+propagative material to persons who use those items to commercially produce 28
+agricultural, horticultural, viticultural or floricultural crops in this 29
+state. 30
+35.  Machinery, equipment, technology or related supplies that are only 31
+useful to assist a person who is physically disabled as defined in section 32
+46-191, has a developmental disability as defined in section 36-551 or has a 33
+head injury as defined in section 41-3201 to be more independent and 34
+functional. 35
+36.  Sales of tangible personal property that is shipped or delivered 36
+directly to a destination outside the United States for use in that foreign 37
+country. 38
+37.  Sales of natural gas or liquefied petroleum gas used to propel a 39
+motor vehicle. 40
+38.  Paper machine clothing, such as forming fabrics and dryer felts, 41
+sold to a paper manufacturer and directly used or consumed in paper 42
+manufacturing. 43
+39.  Coal, petroleum, coke, natural gas, virgin fuel oil and electricity 44
+sold to a qualified environmental technology manufacturer, producer or 45
+processor as defined in section 41-1514.02 and directly used or consumed in 46
+
+S.B. 1130
+
+the generation or provision of on-site power or energy solely for 1
+environmental technology manufacturing, producing or processing or 2
+environmental protection.  This paragraph shall apply for fifteen full 3
+consecutive calendar or fiscal years from the date the first paper 4
+manufacturing machine is placed in service.  In the case of an environmental 5
+technology manufacturer, producer or processor who does not manufacture 6
+paper, the time period shall begin with the date the first manufacturing, 7
+processing or production equipment is placed in service. 8
+40.  Sales of liquid, solid or gaseous chemicals used in manufacturing, 9
+processing, fabricating, mining, refining, metallurgical operations, research 10
+and development and, beginning on January 1, 1999, printing, if using or 11
+consuming the chemicals, alone or as part of an integrated system of 12
+chemicals, involves direct contact with the materials from which the product 13
+is produced for the purpose of causing or permitting a chemical or physical 14
+change to occur in the materials as part of the production process.  This 15
+paragraph does not include chemicals that are used or consumed in activities 16
+such as packaging, storage or transportation but does not affect any 17
+deduction for such chemicals that is otherwise provided by this section.  For 18
+purposes of this paragraph, "printing" means a commercial printing operation 19
+and includes job printing, engraving, embossing, copying and bookbinding. 20
+41.  Through December 31, 1994, personal property liquidation 21
+transactions, conducted by a personal property liquidator.  From and after 22
+December 31, 1994, personal property liquidation transactions shall be 23
+taxable under this section provided that nothing in this subsection shall be 24
+construed to authorize the taxation of casual activities or transactions 25
+under this chapter.  In this paragraph: 26
+(a)  "Personal property liquidation transaction" means a sale of 27
+personal property made by a personal property liquidator acting solely on 28
+behalf of the owner of the personal property sold at the dwelling of the 29
+owner or upon the death of any owner, on behalf of the surviving spouse, if 30
+any, any devisee or heir or the personal representative of the estate of the 31
+deceased, if one has been appointed. 32
+(b)  "Personal property liquidator" means a person who is retained to 33
+conduct a sale in a personal property liquidation transaction. 34
+42.  Sales of food, drink and condiment for consumption within the 35
+premises of any prison, jail or other institution under the jurisdiction of 36
+the state department of corrections, the department of public safety, the 37
+department of juvenile corrections or a county sheriff. 38
+43.  A motor vehicle and any repair and replacement parts and tangible 39
+personal property becoming a part of such motor vehicle sold to a motor 40
+carrier who is subject to a fee prescribed in title 28, chapter 16, article 4 41
+and who is engaged in the business of leasing or renting such property. 42
+44.  Livestock and poultry feed, salts, vitamins and other additives for 43
+livestock or poultry consumption that are sold to persons who are engaged in 44
+producing livestock, poultry, or livestock or poultry products or who are 45
+
+S.B. 1130
+
+engaged in feeding livestock or poultry commercially. For purposes of this 1
+paragraph, "poultry" includes ratites. 2
+45.  Sales of implants used as growth promotants and injectable 3
+medicines, not already exempt under paragraph 8 of this subsection, for 4
+livestock or poultry owned by or in possession of persons who are engaged in 5
+producing livestock, poultry, or livestock or poultry products or who are 6
+engaged in feeding livestock or poultry commercially.  For purposes of this 7
+paragraph, "poultry" includes ratites. 8
+46.  Sales of motor vehicles at auction to nonresidents of this state 9
+for use outside this state if the vehicles are shipped or delivered out of 10
+this state, regardless of where title to the motor vehicles passes or its 11
+free on board point. 12
+47.  Tangible personal property sold to a person engaged in business and 13
+subject to tax under the transient lodging classification if the tangible 14
+personal property is a personal hygiene item OR ARTICLES USED BY HUMAN BEINGS 15
+FOR FOOD, DRINK OR CONDIMENT, EXCEPT ALCOHOLIC BEVERAGES, which is ARE 16
+furnished WITHOUT ADDITIONAL CHARGE to and intended to be consumed by the 17
+transient during the transient's occupancy. 18
+48.  Sales of alternative fuel, as defined in section 1-215, to a used 19
+oil fuel burner who has received a permit to burn used oil or used oil fuel 20
+under section 49-426 or 49-480. 21
+49.  Sales of materials that are purchased by or for publicly funded 22
+libraries including school district libraries, charter school libraries, 23
+community college libraries, state university libraries or federal, state, 24
+county or municipal libraries for use by the public as follows: 25
+(a)  Printed or photographic materials, beginning August 7, 1985. 26
+(b)  Electronic or digital media materials, beginning July 17, 1994. 27
+50.  Tangible personal property sold to a commercial airline and 28
+consisting of food, beverages and condiments and accessories used for serving 29
+the food and beverages, if those items are to be provided without additional 30
+charge to passengers for consumption in flight.  For purposes of this 31
+paragraph, "commercial airline" means a person holding a federal certificate 32
+of public convenience and necessity or foreign air carrier permit for air 33
+transportation to transport persons, property or United States mail in 34
+intrastate, interstate or foreign commerce. 35
+51.  Sales of alternative fuel vehicles, as defined in section 43-1086, 36
+if the vehicle was manufactured as a diesel fuel vehicle and converted to 37
+operate on alternative fuel and equipment that is installed in a conventional 38
+diesel fuel motor vehicle to convert the vehicle to operate on an alternative 39
+fuel, as defined in section 1-215. 40
+52.  Sales of any spirituous, vinous or malt liquor by a person that is 41
+licensed in this state as a wholesaler by the department of liquor licenses 42
+and control pursuant to title 4, chapter 2, article 1. 43
+53.  Sales of tangible personal property to be incorporated or installed 44
+as part of environmental response or remediation activities under section 45
+42-5075, subsection B, paragraph 6. 46
+
+S.B. 1130
+
+B.  In addition to the deductions from the tax base prescribed by 1
+subsection A of this section, the gross proceeds of sales or gross income 2
+derived from sales of the following categories of tangible personal property 3
+shall be deducted from the tax base: 4
+1.  Machinery, or equipment, used directly in manufacturing, 5
+processing, fabricating, job printing, refining or metallurgical operations. 6
+The terms "manufacturing", "processing", "fabricating", "job printing", 7
+"refining" and "metallurgical" as used in this paragraph refer to and include 8
+those operations commonly understood within their ordinary meaning. 9
+"Metallurgical operations" includes leaching, milling, precipitating, 10
+smelting and refining. 11
+2.  Mining machinery, or equipment, used directly in the process of 12
+extracting ores or minerals from the earth for commercial purposes, including 13
+equipment required to prepare the materials for extraction and handling, 14
+loading or transporting such extracted material to the surface.  "Mining" 15
+includes underground, surface and open pit operations for extracting ores and 16
+minerals. 17
+3.  Tangible personal property sold to persons engaged in business 18
+classified under the telecommunications classification and consisting of 19
+central office switching equipment, switchboards, private branch exchange 20
+equipment, microwave radio equipment and carrier equipment including optical 21
+fiber, coaxial cable and other transmission media which are components of 22
+carrier systems. 23
+4.  Machinery, equipment or transmission lines used directly in 24
+producing or transmitting electrical power, but not including distribution. 25
+Transformers and control equipment used at transmission substation sites 26
+constitute equipment used in producing or transmitting electrical power. 27
+5.  Neat animals, horses, asses, sheep, ratites, swine or goats used or 28
+to be used as breeding or production stock, including sales of breedings or 29
+ownership shares in such animals used for breeding or production. 30
+6.  Pipes or valves four inches in diameter or larger used to transport 31
+oil, natural gas, artificial gas, water or coal slurry, including compressor 32
+units, regulators, machinery and equipment, fittings, seals and any other 33
+part that is used in operating the pipes or valves. 34
+7.  Aircraft, navigational and communication instruments and other 35
+accessories and related equipment sold to: 36
+(a)  A person holding a federal certificate of public convenience and 37
+necessity, a supplemental air carrier certificate under federal aviation 38
+regulations (14 Code of Federal Regulations part 121) or a foreign air 39
+carrier permit for air transportation for use as or in conjunction with or 40
+becoming a part of aircraft to be used to transport persons, property or 41
+United States mail in intrastate, interstate or foreign commerce. 42
+(b)  Any foreign government for use by such government outside of this 43
+state. 44
+(c)  Persons who are not residents of this state and who will not use 45
+such property in this state other than in removing such property from this 46
+
+S.B. 1130
+
+state.  This subdivision also applies to corporations that are not 1
+incorporated in this state, regardless of maintaining a place of business in 2
+this state, if the principal corporate office is located outside this state 3
+and the property will not be used in this state other than in removing the 4
+property from this state. 5
+8.  Machinery, tools, equipment and related supplies used or consumed 6
+directly in repairing, remodeling or maintaining aircraft, aircraft engines 7
+or aircraft component parts by or on behalf of a certificated or licensed 8
+carrier of persons or property. 9
+9.  Railroad rolling stock, rails, ties and signal control equipment 10
+used directly to transport persons or property. 11
+10.  Machinery or equipment used directly to drill for oil or gas or 12
+used directly in the process of extracting oil or gas from the earth for 13
+commercial purposes. 14
+11.  Buses or other urban mass transit vehicles which are used directly 15
+to transport persons or property for hire or pursuant to a governmentally 16
+adopted and controlled urban mass transportation program and which are sold 17
+to bus companies holding a federal certificate of convenience and necessity 18
+or operated by any city, town or other governmental entity or by any person 19
+contracting with such governmental entity as part of a governmentally adopted 20
+and controlled program to provide urban mass transportation. 21
+12.  Groundwater measuring devices required under section 45-604. 22
+13.  New machinery and equipment consisting of tractors, tractor-drawn 23
+implements, self-powered implements, machinery and equipment necessary for 24
+extracting milk and for producing livestock, and machinery and equipment 25
+necessary for cooling milk and producing livestock, and drip irrigation lines 26
+not already exempt under paragraph 6 of this subsection and that are used for 27
+commercial production of agricultural, horticultural, viticultural and 28
+floricultural crops and products in this state.  In this paragraph: 29
+(a)  "New machinery and equipment" means machinery and equipment which 30
+have never been sold at retail except pursuant to leases or rentals which do 31
+not total two years or more. 32
+(b)  "Self-powered implements" includes machinery and equipment that 33
+are electric-powered. 34
+14.  Machinery or equipment used in research and development.  In this 35
+paragraph, "research and development" means basic and applied research in the 36
+sciences and engineering, and designing, developing or testing prototypes, 37
+processes or new products, including research and development of computer 38
+software that is embedded in or an integral part of the prototype or new 39
+product or that is required for machinery or equipment otherwise exempt under 40
+this section to function effectively.  Research and development do not 41
+include manufacturing quality control, routine consumer product testing, 42
+market research, sales promotion, sales service, research in social sciences 43
+or psychology, computer software research that is not included in the 44
+definition of research and development, or other nontechnological activities 45
+or technical services. 46
+
+S.B. 1130
+
+15.  Machinery and equipment that are purchased by or on behalf of the 1
+owners of a soundstage complex and primarily used for motion picture, 2
+multimedia or interactive video production in the complex.  This paragraph 3
+applies only if the initial construction of the soundstage complex begins 4
+after June 30, 1996 and before January 1, 2002 and the machinery and 5
+equipment are purchased before the expiration of five years after the start 6
+of initial construction.  For purposes of this paragraph: 7
+(a)  "Motion picture, multimedia or interactive video production" 8
+includes products for theatrical and television release, educational 9
+presentations, electronic retailing, documentaries, music videos, industrial 10
+films, CD-ROM, video game production, commercial advertising and television 11
+episode production and other genres that are introduced through developing 12
+technology. 13
+(b)  "Soundstage complex" means a facility of multiple stages including 14
+production offices, construction shops and related areas, prop and costume 15
+shops, storage areas, parking for production vehicles and areas that are 16
+leased to businesses that complement the production needs and orientation of 17
+the overall facility. 18
+16.  Tangible personal property that is used by either of the following 19
+to receive, store, convert, produce, generate, decode, encode, control or 20
+transmit telecommunications information: 21
+(a)  Any direct broadcast satellite television or data transmission 22
+service that operates pursuant to 47 Code of Federal Regulations parts 25 and 23
+100. 24
+(b)  Any satellite television or data transmission facility, if both of 25
+the following conditions are met: 26
+(i)  Over two-thirds of the transmissions, measured in megabytes, 27
+transmitted by the facility during the test period were transmitted to or on 28
+behalf of one or more direct broadcast satellite television or data 29
+transmission services that operate pursuant to 47 Code of Federal Regulations 30
+parts 25 and 100. 31
+(ii)  Over two-thirds of the transmissions, measured in megabytes, 32
+transmitted by or on behalf of those direct broadcast television or data 33
+transmission services during the test period were transmitted by the facility 34
+to or on behalf of those services. 35
+For purposes of subdivision (b) of this paragraph, "test period" means the 36
+three hundred sixty-five day period beginning on the later of the date on 37
+which the tangible personal property is purchased or the date on which the 38
+direct broadcast satellite television or data transmission service first 39
+transmits information to its customers. 40
+17.  Clean rooms that are used for manufacturing, processing, 41
+fabrication or research and development, as defined in paragraph 14 of this 42
+subsection, of semiconductor products.  For purposes of this paragraph, 43
+"clean room" means all property that comprises or creates an environment 44
+where humidity, temperature, particulate matter and contamination are 45
+precisely controlled within specified parameters, without regard to whether 46
+
+S.B. 1130
+
+the property is actually contained within that environment or whether any of 1
+the property is affixed to or incorporated into real property.  Clean room: 2
+(a)  Includes the integrated systems, fixtures, piping, movable 3
+partitions, lighting and all property that is necessary or adapted to reduce 4
+contamination or to control airflow, temperature, humidity, chemical purity 5
+or other environmental conditions or manufacturing tolerances, as well as the 6
+production machinery and equipment operating in conjunction with the clean 7
+room environment. 8
+(b)  Does not include the building or other permanent, nonremovable 9
+component of the building that houses the clean room environment. 10
+18.  Machinery and equipment used directly in the feeding of poultry, 11
+the environmental control of housing for poultry, the movement of eggs within 12
+a production and packaging facility or the sorting or cooling of eggs.  This 13
+exemption does not apply to vehicles used for transporting eggs. 14
+19.  Machinery or equipment, including related structural components, 15
+that is employed in connection with manufacturing, processing, fabricating, 16
+job printing, refining, mining, natural gas pipelines, metallurgical 17
+operations, telecommunications, producing or transmitting electricity or 18
+research and development and that is used directly to meet or exceed rules or 19
+regulations adopted by the federal energy regulatory commission, the United 20
+States environmental protection agency, the United States nuclear regulatory 21
+commission, the Arizona department of environmental quality or a political 22
+subdivision of this state to prevent, monitor, control or reduce land, water 23
+or air pollution. 24
+20.  Machinery and equipment that are sold to a person engaged in the 25
+commercial production of livestock, livestock products or agricultural, 26
+horticultural, viticultural or floricultural crops or products in this state 27
+and that are used directly and primarily to prevent, monitor, control or 28
+reduce air, water or land pollution. 29
+21.  Machinery or equipment that enables a television station to 30
+originate and broadcast or to receive and broadcast digital television 31
+signals and that was purchased to facilitate compliance with the 32
+telecommunications act of 1996 (P.L. 104-104; 110 Stat. 56; 47 United States 33
+Code section 336) and the federal communications commission order issued 34
+April 21, 1997 (47 Code of Federal Regulations part 73). This paragraph does 35
+not exempt any of the following: 36
+(a)  Repair or replacement parts purchased for the machinery or 37
+equipment described in this paragraph. 38
+(b)  Machinery or equipment purchased to replace machinery or equipment 39
+for which an exemption was previously claimed and taken under this paragraph. 40
+(c)  Any machinery or equipment purchased after the television station 41
+has ceased analog broadcasting, or purchased after November 1, 2009, 42
+whichever occurs first. 43
+C.  The deductions provided by subsection B of this section do not 44
+include sales of: 45
+
+S.B. 1130
+
+1.  Expendable materials.  For purposes of this paragraph, expendable 1
+materials do not include any of the categories of tangible personal property 2
+specified in subsection B of this section regardless of the cost or useful 3
+life of that property. 4
+2.  Janitorial equipment and hand tools. 5
+3.  Office equipment, furniture and supplies. 6
+4.  Tangible personal property used in selling or distributing 7
+activities, other than the telecommunications transmissions described in 8
+subsection B, paragraph 16 of this section. 9
+5.  Motor vehicles required to be licensed by this state, except buses 10
+or other urban mass transit vehicles specifically exempted pursuant to 11
+subsection B, paragraph 11 of this section, without regard to the use of such 12
+motor vehicles. 13
+6.  Shops, buildings, docks, depots and all other materials of whatever 14
+kind or character not specifically included as exempt. 15
+7.  Motors and pumps used in drip irrigation systems. 16
+D.  In computing the tax base, gross proceeds of sales or gross income 17
+from retail sales of automobiles does not include any amount attributable to 18
+federal excise taxes imposed by 26 United States Code section 4001. 19
+E.  In addition to the deductions from the tax base prescribed by 20
+subsection A of this section, there shall be deducted from the tax base the 21
+gross proceeds of sales or gross income derived from sales of machinery, 22
+equipment, materials and other tangible personal property used directly and 23
+predominantly to construct a qualified environmental technology 24
+manufacturing, producing or processing facility as described in section 25
+41-1514.02.  This subsection applies for ten full consecutive calendar or 26
+fiscal years after the start of initial construction. 27
+F.  In computing the tax base, gross proceeds of sales or gross income 28
+from retail sales of heavy trucks and trailers does not include any amount 29
+attributable to federal excise taxes imposed by 26 United States Code section 30
+4051. 31
+G.  In computing the tax base, gross proceeds of sales or gross income 32
+from the sale of use fuel, as defined in section 28-5701, does not include 33
+any amount attributable to federal excise taxes imposed by 26 United States 34
+Code section 4091. 35
+H.  If a person is engaged in an occupation or business to which 36
+subsection A of this section applies, the person's books shall be kept so as 37
+to show separately the gross proceeds of sales of tangible personal property 38
+and the gross income from sales of services, and if not so kept the tax shall 39
+be imposed on the total of the person's gross proceeds of sales of tangible 40
+personal property and gross income from services. 41
+I.  If a person is engaged in the business of selling tangible personal 42
+property at both wholesale and retail, the tax under this section applies 43
+only to the gross proceeds of the sales made other than at wholesale if the 44
+person's books are kept so as to show separately the gross proceeds of sales 45
+
+S.B. 1130
+
+of each class, and if the books are not so kept, the tax under this section 1
+applies to the gross proceeds of every sale so made. 2
+J.  A person who engages in manufacturing, baling, crating, boxing, 3
+barreling, canning, bottling, sacking, preserving, processing or otherwise 4
+preparing for sale or commercial use any livestock, agricultural or 5
+horticultural product or any other product, article, substance or commodity 6
+and who sells the product of such business at retail in this state is deemed, 7
+as to such sales, to be engaged in business classified under the retail 8
+classification.  This subsection does not apply to businesses classified 9
+under the: 10
+1.  Transporting classification. 11
+2.  Utility classification. 12
+3.  Telecommunications classification. 13
+4.  Pipeline classification. 14
+5.  Private car line classification. 15
+6.  Publication classification. 16
+7.  Job printing classification. 17
+8.  Prime contracting classification. 18
+9.  Owner builder sales classification. 19
+10.  Restaurant classification. 20
+K.  The gross proceeds of sales or gross income derived from the 21
+following shall be deducted from the tax base for the retail classification: 22
+1.  Sales made directly to the United States government or its 23
+departments or agencies by a manufacturer, modifier, assembler or repairer. 24
+2.  Sales made directly to a manufacturer, modifier, assembler or 25
+repairer if such sales are of any ingredient or component part of products 26
+sold directly to the United States government or its departments or agencies 27
+by the manufacturer, modifier, assembler or repairer. 28
+3.  Overhead materials or other tangible personal property that is used 29
+in performing a contract between the United States government and a 30
+manufacturer, modifier, assembler or repairer, including property used in 31
+performing a subcontract with a government contractor who is a manufacturer, 32
+modifier, assembler or repairer, to which title passes to the government 33
+under the terms of the contract or subcontract. 34
+4.  Sales of overhead materials or other tangible personal property to 35
+a manufacturer, modifier, assembler or repairer if the gross proceeds of 36
+sales or gross income derived from the property by the manufacturer, 37
+modifier, assembler or repairer will be exempt under paragraph 3 of this 38
+subsection. 39
+L.  There shall be deducted from the tax base fifty per cent of the 40
+gross proceeds or gross income from any sale of tangible personal property 41
+made directly to the United States government or its departments or agencies, 42
+which is not deducted under subsection K of this section. 43
+M.  The department shall require every person claiming a deduction 44
+provided by subsection K or L of this section to file on forms prescribed by 45
+the department at such times as the department directs a sworn statement 46
+
+S.B. 1130
+
+disclosing the name of the purchaser and the exact amount of sales on which 1
+the exclusion or deduction is claimed. 2
+N.  In computing the tax base, gross proceeds of sales or gross income 3
+does not include: 4
+1.  A manufacturer's cash rebate on the sales price of a motor vehicle 5
+if the buyer assigns the buyer's right in the rebate to the retailer. 6
+2.  The waste tire disposal fee imposed pursuant to section 44-1302. 7
+O.  There shall be deducted from the tax base the amount received from 8
+sales of solar energy devices, but the deduction shall not exceed five 9
+thousand dollars for each solar energy device.  Before deducting any amount 10
+under this subsection, the retailer shall register with the department as a 11
+solar energy retailer.  By registering, the retailer acknowledges that it 12
+will make its books and records relating to sales of solar energy devices 13
+available to the department for examination. 14
+P.  In computing the tax base in the case of the sale or transfer of 15
+wireless telecommunications equipment as an inducement to a customer to enter 16
+into or continue a contract for telecommunications services that are taxable 17
+under section 42-5064, gross proceeds of sales or gross income does not 18
+include any sales commissions or other compensation received by the retailer 19
+as a result of the customer entering into or continuing a contract for the 20
+telecommunications services. 21
+Q.  For the purposes of this section, a sale of wireless 22
+telecommunications equipment to a person who holds the equipment for sale or 23
+transfer to a customer as an inducement to enter into or continue a contract 24
+for telecommunications services that are taxable under section 42-5064 is 25
+considered to be a sale for resale in the regular course of business. 26
+R.  Retail sales of prepaid calling cards or prepaid authorization 27
+numbers for telecommunications services, including sales of reauthorization 28
+of a prepaid card or authorization number, are subject to tax under this 29
+section. 30
+S.  For the purposes of this section, the diversion of gas from a 31
+pipeline by a person engaged in the business of operating a natural or 32
+artificial gas pipeline, for the sole purpose of fueling compressor equipment 33
+to pressurize the pipeline, is not a sale of the gas to the operator of the 34
+pipeline. 35
+T.  If a seller is entitled to a deduction pursuant to subsection B, 36
+paragraph 16, subdivision (b) of this section, the department may require the 37
+purchaser to establish that the requirements of subsection B, paragraph 16, 38
+subdivision (b) of this section have been satisfied. If the purchaser cannot 39
+establish that the requirements of subsection B, paragraph 16, subdivision 40
+(b) of this section have been satisfied, the purchaser is liable in an amount 41
+equal to any tax, penalty and interest which the seller would have been 42
+required to pay under article 1 of this chapter if the seller had not made a 43
+deduction pursuant to subsection B, paragraph 16, subdivision (b) of this 44
+section.  Payment of the amount under this subsection exempts the purchaser 45
+from liability for any tax imposed under article 4 of this chapter and 46
+
+S.B. 1130
+
+related to the tangible personal property purchased.  The amount shall be 1
+treated as transaction privilege tax to the purchaser and as tax revenues 2
+collected from the seller to designate the distribution base pursuant to 3
+section 42-5029. 4
+U.  For purposes of section 42-5032.01, the department shall separately 5
+account for revenues collected under the retail classification from 6
+businesses selling tangible personal property at retail: 7
+1.  On the premises of a multipurpose facility that is owned, leased or 8
+operated by the tourism and sports authority pursuant to title 5, chapter 8. 9
+2.  At professional football contests that are held in a stadium 10
+located on the campus of an institution under the jurisdiction of the Arizona 11
+board of regents. 12
+V.  For the purposes of this section: 13
+1.  "Aircraft" includes: 14
+(a)  An airplane flight simulator that is approved by the federal 15
+aviation administration for use as a phase II or higher flight simulator 16
+under appendix H, 14 Code of Federal Regulations part 121. 17
+(b)  Tangible personal property that is permanently affixed or attached 18
+as a component part of an aircraft that is owned or operated by a 19
+certificated or licensed carrier of persons or property. 20
+2.  "Other accessories and related equipment" includes aircraft 21
+accessories and equipment such as ground service equipment that physically 22
+contact aircraft at some point during the overall carrier operation. 23
+3.  "Selling at retail" means a sale for any purpose other than for 24
+resale in the regular course of business in the form of tangible personal 25
+property, but transfer of possession, lease and rental as used in the 26
+definition of sale mean only such transactions as are found on investigation 27
+to be in lieu of sales as defined without the words lease or rental. 28
+W.  For purposes of subsection K of this section: 29
+1.  "Assembler" means a person who unites or combines products, wares 30
+or articles of manufacture so as to produce a change in form or substance 31
+without changing or altering the component parts. 32
+2.  "Manufacturer" means a person who is principally engaged in the 33
+fabrication, production or manufacture of products, wares or articles for use 34
+from raw or prepared materials, imparting to those materials new forms, 35
+qualities, properties and combinations. 36
+3.  "Modifier" means a person who reworks, changes or adds to products, 37
+wares or articles of manufacture. 38
+4.  "Overhead materials" means tangible personal property, the gross 39
+proceeds of sales or gross income derived from which would otherwise be 40
+included in the retail classification, and which are used or consumed in the 41
+performance of a contract, the cost of which is charged to an overhead 42
+expense account and allocated to various contracts based upon generally 43
+accepted accounting principles and consistent with government contract 44
+accounting standards. 45
+
+S.B. 1130
+
+5.  "Repairer" means a person who restores or renews products, wares or 1
+articles of manufacture. 2
+6.  "Subcontract" means an agreement between a contractor and any 3
+person who is not an employee of the contractor for furnishing of supplies or 4
+services that, in whole or in part, are necessary to the performance of one 5
+or more government contracts, or under which any portion of the contractor's 6
+obligation under one or more government contracts is performed, undertaken or 7
+assumed and that includes provisions causing title to overhead materials or 8
+other tangible personal property used in the performance of the subcontract 9
+to pass to the government or that includes provisions incorporating such 10
+title passing clauses in a government contract into the subcontract.  11
+Sec. 2.  Section 42-5159, Arizona Revised Statutes, is amended to read: 12
+42-5159.  Exemptions 13
+A.  The tax levied by this article does not apply to the storage, use 14
+or consumption in this state of the following described tangible personal 15
+property: 16
+1.  Tangible personal property sold in this state, the gross receipts 17
+from the sale of which are included in the measure of the tax imposed by 18
+articles 1 and 2 of this chapter. 19
+2.  Tangible personal property the sale or use of which has already 20
+been subjected to an excise tax at a rate equal to or exceeding the tax 21
+imposed by this article under the laws of another state of the United States. 22
+If the excise tax imposed by the other state is at a rate less than the tax 23
+imposed by this article, the tax imposed by this article is reduced by the 24
+amount of the tax already imposed by the other state. 25
+3.  Tangible personal property, the storage, use or consumption of 26
+which the constitution or laws of the United States prohibit this state from 27
+taxing. 28
+4.  Tangible personal property which directly enters into and becomes 29
+an ingredient or component part of any manufactured, fabricated or processed 30
+article, substance or commodity for sale in the regular course of business. 31
+5.  Motor vehicle fuel and use fuel, the sales, distribution or use of 32
+which in this state is subject to the tax imposed under the provisions of 33
+title 28, chapter 16, article 1 or 2, use fuel which is sold to or used by a 34
+person holding a valid single trip use fuel tax permit issued under section 35
+28-5739, aviation fuel, the sales, distribution or use of which in this state 36
+is subject to the tax imposed under section 28-8344, and jet fuel, the sales, 37
+distribution or use of which in this state is subject to the tax imposed 38
+under article 8 of this chapter. 39
+6.  Tangible personal property brought into this state by an individual 40
+who was a nonresident at the time the property was purchased for storage, use 41
+or consumption by the individual if the first actual use or consumption of 42
+the property was outside this state, unless the property is used in 43
+conducting a business in this state. 44
+7.  Purchases of implants used as growth promotants and injectable 45
+medicines, not already exempt under paragraph 16 of this subsection, for 46
+
+S.B. 1130
+
+livestock and poultry owned by, or in possession of, persons who are engaged 1
+in producing livestock, poultry, or livestock or poultry products, or who are 2
+engaged in feeding livestock or poultry commercially.  For purposes of this 3
+paragraph, "poultry" includes ratites. 4
+8.  Livestock, poultry, supplies, feed, salts, vitamins and other 5
+additives for use or consumption in the businesses of farming, ranching and 6
+feeding livestock or poultry, not including fertilizers, herbicides and 7
+insecticides.  For purposes of this paragraph, "poultry" includes ratites.  8
+9.  Seeds, seedlings, roots, bulbs, cuttings and other propagative 9
+material for use in commercially producing agricultural, horticultural, 10
+viticultural or floricultural crops in this state. 11
+10.  Tangible personal property not exceeding two hundred dollars in any 12
+one month purchased by an individual at retail outside the continental limits 13
+of the United States for the individual's own personal use and enjoyment. 14
+11.  Advertising supplements which are intended for sale with newspapers 15
+published in this state and which have already been subjected to an excise 16
+tax under the laws of another state in the United States which equals or 17
+exceeds the tax imposed by this article. 18
+12.  Materials that are purchased by or for publicly funded libraries 19
+including school district libraries, charter school libraries, community 20
+college libraries, state university libraries or federal, state, county or 21
+municipal libraries for use by the public as follows: 22
+(a)  Printed or photographic materials, beginning August 7, 1985. 23
+(b)  Electronic or digital media materials, beginning July 17, 1994. 24
+13.  Tangible personal property purchased by: 25
+(a)  A hospital organized and operated exclusively for charitable 26
+purposes, no part of the net earnings of which inures to the benefit of any 27
+private shareholder or individual. 28
+(b)  A hospital operated by this state or a political subdivision of 29
+this state. 30
+(c)  A licensed nursing care institution or a licensed residential care 31
+institution or a residential care facility operated in conjunction with a 32
+licensed nursing care institution or a licensed kidney dialysis center, which 33
+provides medical services, nursing services or health related services and is 34
+not used or held for profit. 35
+(d)  A qualifying health care organization, as defined in section 36
+42-5001, if the tangible personal property is used by the organization solely 37
+to provide health and medical related educational and charitable services. 38
+(e)  A qualifying health care organization as defined in section 39
+42-5001 if the organization is dedicated to providing educational, 40
+therapeutic, rehabilitative and family medical education training for blind, 41
+visually impaired and multihandicapped children from the time of birth to age 42
+twenty-one. 43
+(f)  A nonprofit charitable organization that has qualified under 44
+section 501(c)(3) of the United States internal revenue code and that engages 45
+in and uses such property exclusively for training, job placement or 46
+
+S.B. 1130
+
+rehabilitation programs or testing for mentally or physically handicapped 1
+persons. 2
+(g)  A person that is subject to tax under article 1 of this chapter by 3
+reason of being engaged in business classified under the prime contracting 4
+classification under section 42-5075, or a subcontractor working under the 5
+control of a prime contractor, if the tangible personal property is any of 6
+the following: 7
+(i)  Incorporated or fabricated by the contractor into a structure, 8
+project, development or improvement in fulfillment of a contract. 9
+(ii)  Used in environmental response or remediation activities under 10
+section 42-5075, subsection B, paragraph 6. 11
+(iii)  Incorporated or fabricated by the person into any lake facility 12
+development in a commercial enhancement reuse district under conditions 13
+prescribed for the deduction allowed by section 42-5075, subsection B, 14
+paragraph 8. 15
+(h)  A nonprofit charitable organization that has qualified under 16
+section 501(c)(3) of the internal revenue code if the property is purchased 17
+from the parent or an affiliate organization that is located outside this 18
+state. 19
+(i)  A qualifying community health center as defined in section 20
+42-5001. 21
+(j)  A nonprofit charitable organization that has qualified under 22
+section 501(c)(3) of the internal revenue code and that regularly serves 23
+meals to the needy and indigent on a continuing basis at no cost. 24
+(k)  A person engaged in business under the transient lodging 25
+classification if the property is a personal hygiene product OR ARTICLES USED 26
+BY HUMAN BEINGS FOR FOOD, DRINK OR CONDIMENT, EXCEPT ALCOHOLIC BEVERAGES, 27
+which is ARE furnished without additional charge to and intended to be 28
+consumed by the transient during the transient's occupancy. 29
+(l)  For taxable periods beginning from and after June 30, 2001, a 30
+nonprofit charitable organization that has qualified under section 501(c)(3) 31
+of the internal revenue code and that provides residential apartment housing 32
+for low income persons over sixty-two years of age in a facility that 33
+qualifies for a federal housing subsidy, if the tangible personal property is 34
+used by the organization solely to provide residential apartment housing for 35
+low income persons over sixty-two years of age in a facility that qualifies 36
+for a federal housing subsidy. 37
+14.  Commodities, as defined by title 7 United States Code section 2, 38
+that are consigned for resale in a warehouse in this state in or from which 39
+the commodity is deliverable on a contract for future delivery subject to the 40
+rules of a commodity market regulated by the United States commodity futures 41
+trading commission. 42
+15.  Tangible personal property sold by: 43
+(a)  Any nonprofit organization organized and operated exclusively for 44
+charitable purposes and recognized by the United States internal revenue 45
+service under section 501(c)(3) of the internal revenue code. 46
+
+S.B. 1130
+
+(b)  A nonprofit organization that is exempt from taxation under 1
+section 501(c)(3) or 501(c)(6) of the internal revenue code if the 2
+organization is associated with a major league baseball team or a national 3
+touring professional golfing association and no part of the organization's 4
+net earnings inures to the benefit of any private shareholder or individual. 5
+(c)  A nonprofit organization that is exempt from taxation under 6
+section 501(c)(3), 501(c)(4), 501(c)(6), 501(c)(7) or 501(c)(8) of the 7
+internal revenue code if the organization sponsors or operates a rodeo 8
+featuring primarily farm and ranch animals and no part of the organization's 9
+net earnings inures to the benefit of any private shareholder or individual. 10
+16.  Drugs and medical oxygen, including delivery hose, mask or tent, 11
+regulator and tank, on the prescription of a member of the medical, dental or 12
+veterinarian profession who is licensed by law to administer such substances. 13
+17.  Prosthetic appliances, as defined in section 23-501, prescribed or 14
+recommended by a person who is licensed, registered or otherwise 15
+professionally credentialed as a physician, dentist, podiatrist, 16
+chiropractor, naturopath, homeopath, nurse or optometrist. 17
+18.  Prescription eyeglasses and contact lenses. 18
+19.  Insulin, insulin syringes and glucose test strips. 19
+20.  Hearing aids as defined in section 36-1901. 20
+21.  Durable medical equipment which has a federal health care financing 21
+administration common procedure code, is designated reimbursable by medicare, 22
+is prescribed by a person who is licensed under title 32, chapter 7, 13, 17 23
+or 29, can withstand repeated use, is primarily and customarily used to serve 24
+a medical purpose, is generally not useful to a person in the absence of 25
+illness or injury and is appropriate for use in the home. 26
+22.  Food, as provided in and subject to the conditions of article 3 of 27
+this chapter and section 42-5074. 28
+23.  Items purchased with United States department of agriculture food 29
+stamp coupons issued under the food stamp act of 1977 (P.L. 95-113; 91 Stat. 30
+958) or food instruments issued under section 17 of the child nutrition act 31
+(P.L. 95-627; 92 Stat. 3603; P.L. 99-661, section 4302; 42 United States Code 32
+section 1786). 33
+24.  Food and drink provided without monetary charge by a taxpayer which 34
+is subject to section 42-5074 to its employees for their own consumption on 35
+the premises during the employees' hours of employment. 36
+25.  Tangible personal property that is used or consumed in a business 37
+subject to section 42-5074 for human food, drink or condiment, whether 38
+simple, mixed or compounded. 39
+26.  Food, drink or condiment and accessory tangible personal property 40
+if they are to be prepared and served to persons for consumption on the 41
+premises of a public school in a school district during school hours. 42
+27.  Lottery tickets or shares purchased pursuant to title 5, chapter 5, 43
+article 1. 44
+28.  Textbooks, sold by a bookstore, that are required by any state 45
+university or community college. 46
+
+S.B. 1130
+
+29.  Magazines, other periodicals or other publications produced by this 1
+state to encourage tourist travel. 2
+30.  Paper machine clothing, such as forming fabrics and dryer felts, 3
+purchased by a paper manufacturer and directly used or consumed in paper 4
+manufacturing. 5
+31.  Coal, petroleum, coke, natural gas, virgin fuel oil and electricity 6
+purchased by a qualified environmental technology manufacturer, producer or 7
+processor as defined in section 41-1514.02 and directly used or consumed in 8
+the generation or provision of on-site power or energy solely for 9
+environmental technology manufacturing, producing or processing or 10
+environmental protection.  This paragraph shall apply for fifteen full 11
+consecutive calendar or fiscal years from the date the first paper 12
+manufacturing machine is placed in service.  In the case of an environmental 13
+technology manufacturer, producer or processor who does not manufacture 14
+paper, the time period shall begin with the date the first manufacturing, 15
+processing or production equipment is placed in service. 16
+32.  Motor vehicles that are removed from inventory by a motor vehicle 17
+dealer as defined in section 28-4301 and that are provided to: 18
+(a)  Charitable or educational institutions that are exempt from 19
+taxation under section 501(c)(3) of the internal revenue code. 20
+(b)  Public educational institutions. 21
+(c)  State universities or affiliated organizations of a state 22
+university if no part of the organization's net earnings inures to the 23
+benefit of any private shareholder or individual. 24
+33.  Natural gas or liquefied petroleum gas used to propel a motor 25
+vehicle. 26
+34.  Machinery, equipment, technology or related supplies that are only 27
+useful to assist a person who is physically disabled as defined in section 28
+46-191, has a developmental disability as defined in section 36-551 or has a 29
+head injury as defined in section 41-3201 to be more independent and 30
+functional. 31
+35.  Liquid, solid or gaseous chemicals used in manufacturing, 32
+processing, fabricating, mining, refining, metallurgical operations, research 33
+and development and, beginning on January 1, 1999, printing, if using or 34
+consuming the chemicals, alone or as part of an integrated system of 35
+chemicals, involves direct contact with the materials from which the product 36
+is produced for the purpose of causing or permitting a chemical or physical 37
+change to occur in the materials as part of the production process.  This 38
+paragraph does not include chemicals that are used or consumed in activities 39
+such as packaging, storage or transportation but does not affect any 40
+exemption for such chemicals that is otherwise provided by this section.  For 41
+purposes of this paragraph "printing" means a commercial printing operation 42
+and includes job printing, engraving, embossing, copying and bookbinding. 43
+36.  Food, drink and condiment purchased for consumption within the 44
+premises of any prison, jail or other institution under the jurisdiction of 45
+
+S.B. 1130
+
+the state department of corrections, the department of public safety, the 1
+department of juvenile corrections or a county sheriff. 2
+37.  A motor vehicle and any repair and replacement parts and tangible 3
+personal property becoming a part of such motor vehicle sold to a motor 4
+carrier who is subject to a fee prescribed in title 28, chapter 16, article 4 5
+and who is engaged in the business of leasing or renting such property. 6
+38.  Tangible personal property which is or directly enters into and 7
+becomes an ingredient or component part of cards used as prescription plan 8
+identification cards. 9
+39.  Overhead materials or other tangible personal property that is used 10
+in performing a contract between the United States government and a 11
+manufacturer, modifier, assembler or repairer, including property used in 12
+performing a subcontract with a government contractor who is a manufacturer, 13
+modifier, assembler or repairer, to which title passes to the government 14
+under the terms of the contract or subcontract.  For purposes of this 15
+paragraph: 16
+(a)  "Overhead materials" means tangible personal property, the gross 17
+proceeds of sales or gross income derived from which would otherwise be 18
+included in the retail classification, and which are used or consumed in the 19
+performance of a contract, the cost of which is charged to an overhead 20
+expense account and allocated to various contracts based upon generally 21
+accepted accounting principles and consistent with government contract 22
+accounting standards. 23
+(b)  "Subcontract" means an agreement between a contractor and any 24
+person who is not an employee of the contractor for furnishing of supplies or 25
+services that, in whole or in part, are necessary to the performance of one 26
+or more government contracts, or under which any portion of the contractor's 27
+obligation under one or more government contracts is performed, undertaken or 28
+assumed, and that includes provisions causing title to overhead materials or 29
+other tangible personal property used in the performance of the subcontract 30
+to pass to the government or that includes provisions incorporating such 31
+title passing clauses in a government contract into the subcontract. 32
+40.  Through December 31, 1994, tangible personal property sold pursuant 33
+to a personal property liquidation transaction, as defined in section 34
+42-5061.  From and after December 31, 1994, tangible personal property sold 35
+pursuant to a personal property liquidation transaction, as defined in 36
+section 42-5061, if the gross proceeds of the sales were included in the 37
+measure of the tax imposed by article 1 of this chapter or if the personal 38
+property liquidation was a casual activity or transaction. 39
+41.  Wireless telecommunications equipment that is held for sale or 40
+transfer to a customer as an inducement to enter into or continue a contract 41
+for telecommunications services that are taxable under section 42-5064. 42
+42.  Alternative fuel, as defined in section 1-215, purchased by a used 43
+oil fuel burner who has received a permit to burn used oil or used oil fuel 44
+under section 49-426 or 49-480. 45
+
+S.B. 1130
+
+43.  Tangible personal property purchased by a commercial airline and 1
+consisting of food, beverages and condiments and accessories used for serving 2
+the food and beverages, if those items are to be provided without additional 3
+charge to passengers for consumption in flight.  For purposes of this 4
+paragraph, "commercial airline" means a person holding a federal certificate 5
+of public convenience and necessity or foreign air carrier permit for air 6
+transportation to transport persons, property or United States mail in 7
+intrastate, interstate or foreign commerce. 8
+44.  Alternative fuel vehicles, as defined in section 43-1086, if the 9
+vehicle was manufactured as a diesel fuel vehicle and converted to operate on 10
+alternative fuel and equipment that is installed in a conventional diesel 11
+fuel motor vehicle to convert the vehicle to operate on an alternative fuel, 12
+as defined in section 1-215. 13
+45.  Gas diverted from a pipeline, by a person engaged in the business 14
+of operating a natural or artificial gas pipeline, and used or consumed for 15
+the sole purpose of fueling compressor equipment that pressurizes the 16
+pipeline. 17
+46.  Tangible personal property that is excluded, exempt or deductible 18
+from transaction privilege tax pursuant to section 42-5063. 19
+47.  Tangible personal property purchased to be incorporated or 20
+installed as part of environmental response or remediation activities under 21
+section 42-5075, subsection B, paragraph 6. 22
+B.  In addition to the exemptions allowed by subsection A of this 23
+section, the following categories of tangible personal property are also 24
+exempt: 25
+1.  Machinery, or equipment, used directly in manufacturing, 26
+processing, fabricating, job printing, refining or metallurgical operations. 27
+The terms "manufacturing", "processing", "fabricating", "job printing", 28
+"refining" and "metallurgical" as used in this paragraph refer to and include 29
+those operations commonly understood within their ordinary meaning. 30
+"Metallurgical operations" includes leaching, milling, precipitating, 31
+smelting and refining. 32
+2.  Machinery, or equipment, used directly in the process of extracting 33
+ores or minerals from the earth for commercial purposes, including equipment 34
+required to prepare the materials for extraction and handling, loading or 35
+transporting such extracted material to the surface.  "Mining" includes 36
+underground, surface and open pit operations for extracting ores and 37
+minerals. 38
+3.  Tangible personal property sold to persons engaged in business 39
+classified under the telecommunications classification under section 42-5064 40
+and consisting of central office switching equipment, switchboards, private 41
+branch exchange equipment, microwave radio equipment and carrier equipment 42
+including optical fiber, coaxial cable and other transmission media which are 43
+components of carrier systems. 44
+4.  Machinery, equipment or transmission lines used directly in 45
+producing or transmitting electrical power, but not including distribution. 46
+
+S.B. 1130
+
+Transformers and control equipment used at transmission substation sites 1
+constitute equipment used in producing or transmitting electrical power. 2
+5.  Neat animals, horses, asses, sheep, ratites, swine or goats used or 3
+to be used as breeding or production stock, including sales of breedings or 4
+ownership shares in such animals used for breeding or production. 5
+6.  Pipes or valves four inches in diameter or larger used to transport 6
+oil, natural gas, artificial gas, water or coal slurry, including compressor 7
+units, regulators, machinery and equipment, fittings, seals and any other 8
+part that is used in operating the pipes or valves. 9
+7.  Aircraft, navigational and communication instruments and other 10
+accessories and related equipment sold to: 11
+(a)  A person holding a federal certificate of public convenience and 12
+necessity, a supplemental air carrier certificate under federal aviation 13
+regulations (14 Code of Federal Regulations part 121) or a foreign air 14
+carrier permit for air transportation for use as or in conjunction with or 15
+becoming a part of aircraft to be used to transport persons, property or 16
+United States mail in intrastate, interstate or foreign commerce. 17
+(b)  Any foreign government for use by such government outside of this 18
+state, or sold to persons who are not residents of this state and who will 19
+not use such property in this state other than in removing such property from 20
+this state. 21
+8.  Machinery, tools, equipment and related supplies used or consumed 22
+directly in repairing, remodeling or maintaining aircraft, aircraft engines 23
+or aircraft component parts by or on behalf of a certificated or licensed 24
+carrier of persons or property. 25
+9.  Rolling stock, rails, ties and signal control equipment used 26
+directly to transport persons or property. 27
+10.  Machinery or equipment used directly to drill for oil or gas or 28
+used directly in the process of extracting oil or gas from the earth for 29
+commercial purposes. 30
+11.  Buses or other urban mass transit vehicles which are used directly 31
+to transport persons or property for hire or pursuant to a governmentally 32
+adopted and controlled urban mass transportation program and which are sold 33
+to bus companies holding a federal certificate of convenience and necessity 34
+or operated by any city, town or other governmental entity or by any person 35
+contracting with such governmental entity as part of a governmentally adopted 36
+and controlled program to provide urban mass transportation. 37
+12.  Groundwater measuring devices required under section 45-604. 38
+13.  New machinery and equipment consisting of tractors, tractor-drawn 39
+implements, self-powered implements, machinery and equipment that are 40
+necessary for extracting milk, and for cooling milk and livestock, and drip 41
+irrigation lines not already exempt under paragraph 6 of this subsection and 42
+used for commercial production of agricultural, horticultural, viticultural 43
+and floricultural crops and products in this state.  In this paragraph: 44
+
+S.B. 1130
+
+(a)  "New machinery and equipment" means machinery or equipment which 1
+has never been sold at retail except pursuant to leases or rentals which do 2
+not total two years or more. 3
+(b)  "Self-powered implements" includes machinery and equipment that 4
+are electric-powered. 5
+14.  Machinery or equipment used in research and development.  In this 6
+paragraph, "research and development" means basic and applied research in the 7
+sciences and engineering, and designing, developing or testing prototypes, 8
+processes or new products, including research and development of computer 9
+software that is embedded in or an integral part of the prototype or new 10
+product or that is required for machinery or equipment otherwise exempt under 11
+this section to function effectively.  Research and development do not 12
+include manufacturing quality control, routine consumer product testing, 13
+market research, sales promotion, sales service, research in social sciences 14
+or psychology, computer software research that is not included in the 15
+definition of research and development, or other nontechnological activities 16
+or technical services. 17
+15.  Machinery and equipment that are purchased by or on behalf of the 18
+owners of a soundstage complex and primarily used for motion picture, 19
+multimedia or interactive video production in the complex. This paragraph 20
+applies only if the initial construction of the soundstage complex begins 21
+after June 30, 1996 and before January 1, 2002 and the machinery and 22
+equipment are purchased before the expiration of five years after the start 23
+of initial construction.  For purposes of this paragraph: 24
+(a)  "Motion picture, multimedia or interactive video production" 25
+includes products for theatrical and television release, educational 26
+presentations, electronic retailing, documentaries, music videos, industrial 27
+films, CD-ROM, video game production, commercial advertising and television 28
+episode production and other genres that are introduced through developing 29
+technology. 30
+(b)  "Soundstage complex" means a facility of multiple stages including 31
+production offices, construction shops and related areas, prop and costume 32
+shops, storage areas, parking for production vehicles and areas that are 33
+leased to businesses that complement the production needs and orientation of 34
+the overall facility. 35
+16.  Tangible personal property that is used by either of the following 36
+to receive, store, convert, produce, generate, decode, encode, control or 37
+transmit telecommunications information: 38
+(a)  Any direct broadcast satellite television or data transmission 39
+service that operates pursuant to 47 Code of Federal Regulations parts 25 and 40
+100. 41
+(b)  Any satellite television or data transmission facility, if both of 42
+the following conditions are met: 43
+(i)  Over two-thirds of the transmissions, measured in megabytes, 44
+transmitted by the facility during the test period were transmitted to or on 45
+behalf of one or more direct broadcast satellite television or data 46
+
+S.B. 1130
+
+transmission services that operate pursuant to 47 Code of Federal Regulations 1
+parts 25 and 100. 2
+(ii)  Over two-thirds of the transmissions, measured in megabytes, 3
+transmitted by or on behalf of those direct broadcast television or data 4
+transmission services during the test period were transmitted by the facility 5
+to or on behalf of those services. 6
+For purposes of subdivision (b) of this paragraph, "test period" means the 7
+three hundred sixty-five day period beginning on the later of the date on 8
+which the tangible personal property is purchased or the date on which the 9
+direct broadcast satellite television or data transmission service first 10
+transmits information to its customers. 11
+17.  Clean rooms that are used for manufacturing, processing, 12
+fabrication or research and development, as defined in paragraph 14 of this 13
+subsection, of semiconductor products.  For purposes of this paragraph, 14
+"clean room" means all property that comprises or creates an environment 15
+where humidity, temperature, particulate matter and contamination are 16
+precisely controlled within specified parameters, without regard to whether 17
+the property is actually contained within that environment or whether any of 18
+the property is affixed to or incorporated into real property.  Clean room: 19
+(a)  Includes the integrated systems, fixtures, piping, movable 20
+partitions, lighting and all property that is necessary or adapted to reduce 21
+contamination or to control airflow, temperature, humidity, chemical purity 22
+or other environmental conditions or manufacturing tolerances, as well as the 23
+production machinery and equipment operating in conjunction with the clean 24
+room environment. 25
+(b)  Does not include the building or other permanent, nonremovable 26
+component of the building that houses the clean room environment. 27
+18.  Machinery and equipment that are used directly in the feeding of 28
+poultry, the environmental control of housing for poultry, the movement of 29
+eggs within a production and packaging facility or the sorting or cooling of 30
+eggs.  This exemption does not apply to vehicles used for transporting eggs. 31
+19.  Machinery or equipment, including related structural components, 32
+that is employed in connection with manufacturing, processing, fabricating, 33
+job printing, refining, mining, natural gas pipelines, metallurgical 34
+operations, telecommunications, producing or transmitting electricity or 35
+research and development and that is used directly to meet or exceed rules or 36
+regulations adopted by the federal energy regulatory commission, the United 37
+States environmental protection agency, the United States nuclear regulatory 38
+commission, the Arizona department of environmental quality or a political 39
+subdivision of this state to prevent, monitor, control or reduce land, water 40
+or air pollution. 41
+20.  Machinery and equipment that are used in the commercial production 42
+of livestock, livestock products or agricultural, horticultural, viticultural 43
+or floricultural crops or products in this state and that are used directly 44
+and primarily to prevent, monitor, control or reduce air, water or land 45
+pollution. 46
+
+S.B. 1130
+
+21.  Machinery or equipment that enables a television station to 1
+originate and broadcast or to receive and broadcast digital television 2
+signals and that was purchased to facilitate compliance with the 3
+telecommunications act of 1996 (P.L. 104-104; 110 Stat. 56; 47 United States 4
+Code section 336) and the federal communications commission order issued 5
+April 21, 1997 (47 Code of Federal Regulations part 73). This paragraph does 6
+not exempt any of the following: 7
+(a)  Repair or replacement parts purchased for the machinery or 8
+equipment described in this paragraph. 9
+(b)  Machinery or equipment purchased to replace machinery or equipment 10
+for which an exemption was previously claimed and taken under this paragraph. 11
+(c)  Any machinery or equipment purchased after the television station 12
+has ceased analog broadcasting, or purchased after November 1, 2009, 13
+whichever occurs first. 14
+C.  The exemptions provided by subsection B of this section do not 15
+include: 16
+1.  Expendable materials.  For purposes of this paragraph, expendable 17
+materials do not include any of the categories of tangible personal property 18
+specified in subsection B of this section regardless of the cost or useful 19
+life of that property. 20
+2.  Janitorial equipment and hand tools. 21
+3.  Office equipment, furniture and supplies. 22
+4.  Tangible personal property used in selling or distributing 23
+activities, other than the telecommunications transmissions described in 24
+subsection B, paragraph 16 of this section. 25
+5.  Motor vehicles required to be licensed by this state, except buses 26
+or other urban mass transit vehicles specifically exempted pursuant to 27
+subsection B, paragraph 11 of this section, without regard to the use of such 28
+motor vehicles. 29
+6.  Shops, buildings, docks, depots and all other materials of whatever 30
+kind or character not specifically included as exempt. 31
+7.  Motors and pumps used in drip irrigation systems. 32
+D.  The following shall be deducted in computing the purchase price of 33
+electricity by a retail electric customer from a utility business: 34
+1.  Revenues received from sales of ancillary services, electric 35
+distribution services, electric generation services, electric transmission 36
+services and other services related to providing electricity to a retail 37
+electric customer who is located outside this state for use outside this 38
+state if the electricity is delivered to a point of sale outside this state. 39
+2.  Revenues received from providing electricity, including ancillary 40
+services, electric distribution services, electric generation services, 41
+electric transmission services and other services related to providing 42
+electricity with respect to which the transaction privilege tax imposed under 43
+section 42-5063 has been paid. 44
+E.  The tax levied by this article does not apply to: 45
+
+S.B. 1130
+
+1.  The storage, use or consumption in Arizona of machinery, equipment, 1
+materials or other tangible personal property if used directly and 2
+predominantly to construct a qualified environmental technology 3
+manufacturing, producing or processing facility, as described in section 4
+41-1514.02.  This paragraph applies for ten full consecutive calendar or 5
+fiscal years after the start of initial construction. 6
+2.  The purchase of electricity by a qualified environmental technology 7
+manufacturer, producer or processor as defined in section 41-1514.02 that is 8
+used directly in environmental technology manufacturing, producing or 9
+processing.  This paragraph shall apply for fifteen full consecutive calendar 10
+or fiscal years from the date the first paper manufacturing machine is placed 11
+in service.  In the case of an environmental technology manufacturer, 12
+producer or processor who does not manufacture paper, the time period shall 13
+begin with the date the first manufacturing, processing or production 14
+equipment is placed in service. 15
+F.  The following shall be deducted in computing the purchase price of 16
+electricity by a retail electric customer from a utility business: 17
+1.  Fees charged by a municipally owned utility to persons constructing 18
+residential, commercial or industrial developments or connecting residential, 19
+commercial or industrial developments to a municipal utility system or 20
+systems if the fees are segregated and used only for capital expansion, 21
+system enlargement or debt service of the utility system or systems. 22
+2.  Reimbursement or contribution compensation to any person or persons 23
+owning a utility system for property and equipment installed to provide 24
+utility access to, on or across the land of an actual utility consumer if the 25
+property and equipment become the property of the utility.  This deduction 26
+shall not exceed the value of such property and equipment. 27
+G.  For the purposes of subsection B of this section: 28
+1.  "Aircraft" includes: 29
+(a)  An airplane flight simulator that is approved by the federal 30
+aviation administration for use as a phase II or higher flight simulator 31
+under appendix H, 14 Code of Federal Regulations part 121. 32
+(b)  Tangible personal property that is permanently affixed or attached 33
+as a component part of an aircraft that is owned or operated by a 34
+certificated or licensed carrier of persons or property. 35
+2.  "Other accessories and related equipment" includes aircraft 36
+accessories and equipment such as ground service equipment that physically 37
+contact aircraft at some point during the overall carrier operation. 38
+H.  For purposes of subsection D of this section, "ancillary services", 39
+"electric distribution service", "electric generation service", "electric 40
+transmission service" and "other services" have the same meanings prescribed 41
+by section 42-5063. 42
+Sec. 3.  Retroactivity 43
+A.  Section 42-5061, subsection A, paragraph 47, Arizona Revised 44
+Statutes, as amended by this act, applies retroactively to taxable periods 45
+beginning from and after June 7, 1994. 46
+
+S.B. 1130
+
+B.  Section 42-5159, subsection A, paragraph 13, item (k), Arizona 1
+Revised Statutes, as amended by this act, applies retroactively to taxable 2
+periods beginning from and after June 7, 1994. 3
+
+APPROVED BY THE GOVERNOR APRIL 17, 2001.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 17, 2001.
