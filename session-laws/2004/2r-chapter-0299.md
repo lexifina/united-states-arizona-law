@@ -1,0 +1,59 @@
+# 2004 Ariz. Sess. Laws, 2R, ch. 299 (HB2478): homeowner's associations; political signs
+
+Conference Engrossed
+
+State of Arizona
+House of Representatives
+Forty-sixth Legislature
+Second Regular Session
+2004
+
+CHAPTER 299
+
+HOUSE BILL 2478
+
+AN ACT
+
+AMENDING SECTION 33-1808, ARIZONA REVISED STATUTES; RELATING TO PLANNED
+COMMUNITIES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2478
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 33-1808, Arizona Revised Statutes, is amended to 2
+read: 3
+33-1808.  American flag display; political signs 4
+Notwithstanding any provision in the community documents, an 5
+association shall not prohibit ANY OF THE FOLLOWING: 6
+1.  The outdoor display of the American flag by an association member 7
+on that member's property if the American flag is displayed in a manner 8
+consistent with the federal flag code (P.L. 94-344; 90 Stat. 810; 4 United 9
+States Code sections 4 through 10).  The association shall adopt reasonable 10
+rules and regulations regarding the placement and manner of display of the 11
+American flag.  The association rules may regulate the location and size of 12
+flagpoles but shall not prohibit the installation of a flagpole.  13
+2.  THE INDOOR OR OUTDOOR DISPLAY OF A POLITICAL SIGN BY AN ASSOCIATION 14
+MEMBER ON THAT MEMBER'S PROPERTY, EXCEPT THAT AN ASSOCIATION MAY PROHIBIT THE 15
+DISPLAY OF POLITICAL SIGNS EARLIER THAN FORTY-FIVE DAYS BEFORE THE DAY OF AN 16
+ELECTION AND LATER THAN SEVEN DAYS AFTER AN ELECTION DAY.  AN ASSOCIATION MAY 17
+REGULATE THE SIZE AND NUMBER OF POLITICAL SIGNS THAT MAY BE PLACED ON A 18
+MEMBER'S PROPERTY IF THE ASSOCIATION'S REGULATION IS NO MORE RESTRICTIVE THAN 19
+ANY APPLICABLE CITY, TOWN OR COUNTY ORDINANCE THAT REGULATES THE SIZE AND 20
+NUMBER OF POLITICAL SIGNS ON RESIDENTIAL PROPERTY.  IF THE CITY, TOWN OR 21
+COUNTY IN WHICH THE PROPERTY IS LOCATED DOES NOT REGULATE THE SIZE AND NUMBER 22
+OF POLITICAL SIGNS ON RESIDENTIAL PROPERTY, THE ASSOCIATION SHALL PERMIT AT 23
+LEAST ONE POLITICAL SIGN WITH THE MAXIMUM DIMENSIONS OF TWENTY-FOUR INCHES BY 24
+TWENTY-FOUR INCHES ON A MEMBER'S PROPERTY.  FOR THE PURPOSES OF THIS 25
+PARAGRAPH, "POLITICAL SIGN" MEANS A SIGN THAT ATTEMPTS TO INFLUENCE THE 26
+OUTCOME OF AN ELECTION, INCLUDING SUPPORTING OR OPPOSING THE RECALL OF A 27
+PUBLIC OFFICER OR SUPPORTING OR OPPOSING THE CIRCULATION OF A PETITION FOR A 28
+BALLOT MEASURE, QUESTION OR PROPOSITION OR THE RECALL OF A PUBLIC OFFICER.  29
+Sec. 2.  Retroactivity 30
+Section 33-1808, Arizona Revised Statutes, as amended by this act, 31
+applies retroactively to from and after July 3, 2004. 32
+
+APPROVED BY THE GOVERNOR JUNE 1, 2004.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 1, 2004.
