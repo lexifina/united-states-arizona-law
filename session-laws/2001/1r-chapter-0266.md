@@ -1,0 +1,568 @@
+# 2001 Ariz. Sess. Laws, 1R, ch. 266 (SB1254): telephone solicitations; seller
+
+House Engrossed Senate Bill
+
+State of Arizona
+Senate
+Forty-fifth Legislature
+First Regular Session
+2001
+
+CHAPTER 266
+
+SENATE BILL 1254
+
+AN ACT
+
+AMENDING SECTIONS 44-1271, 44-1272, 44-1272.01, 44-1273 AND 44-1278, ARIZONA
+REVISED STATUTES; RELATING TO TELEPHONE SOLICITATIONS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1254
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 44-1271, Arizona Revised Statutes, is amended to 2
+read: 3
+44-1271.  Definitions 4
+In this article, unless the context otherwise requires: 5
+1.  "Consumer" means a person who is solicited by a seller or 6
+solicitor. 7
+2.  "Licensed associated person of a securities, commodities or 8
+investments broker" means any associated person registered or licensed by the 9
+national association of securities dealers, a self-regulatory organization as 10
+defined in the securities exchange act of 1934 (15 United States Code section 11
+SECTIONS 78a through 78ll) or an official or agency of this state or of any 12
+other state of the United States. 13
+3.  "Licensed securities commodities or investments broker, dealer or 14
+investment advisor" means a person licensed or registered as a securities 15
+commodities or investments broker, dealer or investment advisor by the 16
+securities and exchange commission, the national association of securities 17
+dealers, a self-regulatory organization as defined in the securities exchange 18
+act of 1934 (15 United States Code section SECTIONS 78a through 78ll) or an 19
+official or agency of this state or of any other state of the United States. 20
+4.  "Manager" means a person who supervises the work of a solicitor. 21
+5.  "Merchandise" means objects, wares, goods, commodities, 22
+intangibles, real estate, securities or services. 23
+6.  "Person" means: 24
+(a)  A natural person or his legal representative. 25
+(b)  A partnership, a limited liability company, a limited liability 26
+partnership or a domestic or foreign corporation. 27
+(c)  A company, trust, business entity or association. 28
+(d)  An agent, employee, salesman, partner, officer, director, member, 29
+stockholder, associate or trustee. 30
+(e)  Any other legal entity or any group associated in fact although 31
+not a legal entity. 32
+7.  "Premium" means any gift, bonus, prize, award or other incentive or 33
+inducement to purchase merchandise. 34
+8.  "Principal" means an owner ,  OR an officer of a corporation or 35
+limited liability company, a general partner of a partnership, a sole 36
+proprietor of a sole proprietorship, a partner of a limited liability 37
+partnership, a trustee of a trust and any other individual who controls, 38
+manages or supervises a telephone sales operation. 39
+9.  "Prize" means anything offered or purportedly offered and given or 40
+purportedly given to a person by chance.  Chance exists if a person is 41
+guaranteed to receive an item and at the time of the offer or purported offer 42
+the seller or solicitor does not identify the specific item that the person 43
+will receive. 44
+10.  "Prize promotion" means a sweepstakes or other game of chance or an 45
+oral or written express or implied representation that a person has won, has 46
+
+S.B. 1254
+
+been selected to receive or may be eligible to receive a prize or purported 1
+prize. 2
+11.  "Recovery service" means any business or other practice in which a 3
+person represents or implies that the person will recover or assist in 4
+recovering for a fee any amount of money that a consumer has provided to a 5
+seller pursuant to a telephone solicitation. 6
+12.  "Seller" means a person who, directly or through a solicitor DOES 7
+ANY OF THE FOLLOWING: , seeks orders for the sale of merchandise by means of 8
+telephone solicitation under any of the following circumstances: 9
+(a)  The person initiates contact by telephone with a consumer and 10
+represents or implies that: 11
+(i)  A consumer who buys merchandise will receive additional 12
+merchandise, the same as or different from the type of merchandise 13
+purchased,  without any additional charge, except for actual postage or 14
+common carrier charges. 15
+(ii)  A consumer will receive or has a chance or opportunity to receive 16
+a premium. 17
+(iii)  The person is offering to sell the services of a recovery 18
+service. 19
+(iv)  The person is offering to make a loan, to arrange or assist in 20
+arranging a loan or to assist in providing information that may lead to 21
+obtaining a loan unless no payment of any kind is m ade until the loan 22
+proceeds are disbursed to the borrower. 23
+(v)  The consumer will receive a credit card if the consumer pays a fee 24
+for the card before receiving the card. 25
+(a)  INITIATES TELEPHONE CALLS TO PROVIDE OR ARRANGE TO PROVIDE GOODS 26
+OR SERVICES TO CONSUMERS IN EXCHANGE FOR PAYMENT. 27
+(b)  The solicitation SOLICITS by telephone is made by the person in 28
+response to inquiries from a consumer generated by a notification or 29
+communication sent or delivered to the consumer that represents or implies 30
+that: 31
+(i)  The consumer has been specially selected in any manner to receive 32
+the notification or communication or the offer contained in the notification 33
+or communication. 34
+(ii)  The consumer will receive a premium if the consumer calls the 35
+person. 36
+(iii)  If the consumer purchases merchandise from the person, the 37
+consumer will also receive additional or other merchandise, the same as or 38
+different from the type of merchandise purchased, without any additional 39
+charge or for a price that the person represents or implies is less than the 40
+regular price of the merchandise. 41
+(iv)  The person is offering for sale the services of a recovery 42
+service. 43
+(v)  The person is offering to make a loan, to arrange or assist in 44
+arranging a loan or to assist in providing information that may lead to 45
+
+S.B. 1254
+
+obtaining a loan unless no payment of any kind is made until the loan 1
+proceeds are disbursed to the borrower. 2
+(vi)  The consumer will receive a credit card if the consumer pays a 3
+fee for the card before receiving the card. 4
+(c)  The solicitation SOLICITS by telephone is made by the person in 5
+response to inquiries generated by advertisements on behalf of the person 6
+that represent or imply that: 7
+(i)  The person is offering to sell the services of a recovery service. 8
+(ii)  The person is offering to make a loan, to arrange or assist in 9
+arranging a loan or to assist in providing information that may lead to 10
+obtaining a loan unless no payment of any kind is made until the loan 11
+proceeds are disbursed to the borrower. 12
+(iii)  The consumer will receive a credit card if the consumer pays a 13
+fee for the card before receiving the card. 14
+13.  "Solicitor" means a person, OTHER THAN A SELLER OR EMPLOYEE OF A 15
+SELLER, who uses a telephone to seek sales of merchandise on behalf of a 16
+seller or uses a telephone to verify sales for a seller. 17
+14.  "Telephone solicitation sale" means a sale of merchandise by a 18
+seller. 19
+Sec. 2.  Section 44-1272, Arizona Revised Statutes, is amended to read: 20
+44-1272.  Telephone seller; registration 21
+A.  A seller shall file a verified registration statement with the 22
+secretary of state before the seller solicits any consumer from a location in 23
+this state or any consumer located in this state.  Each principal of the 24
+seller shall sign the registration statement, have the signature  notarized 25
+and file the statement with the secretary of state along with the annual 26
+registration fee prescribed by section 44-1275.  The registration statement 27
+expires on June 30 of each year and shall be annually renewed by completing a 28
+new registration statement within thirty days before expiration. 29
+B.  Except as provided in subsection D of this section, If,  before the 30
+expiration of a seller's annual registration, there is a change in any of the 31
+information required by subsection C of this section, within ten days of the 32
+change the seller shall file a supplemental statement with the secretary of 33
+state, except that a seller shall only update quarterly any changes in 34
+solicitors hired by the seller. 35
+C.  Each registration statement shall contain all of the following 36
+information: 37
+1.  The true legal name of the seller. 38
+2.  The name under which the seller is doing business or intends to do 39
+business. 40
+3.  The seller's business form and state of organization. 41
+4.  If the seller is a corporation or limited liability company, a copy 42
+of its articles of incorporation and bylaws and amendments to the bylaws.  If 43
+the seller is a partnership or limited liability partnership, a copy of the 44
+partnership agreement.  If the seller is operating under a fictitious 45
+business name, the location where the fictitious name has been registered. 46
+
+S.B. 1254
+
+5.  The complete street address of the physical location of the 1
+principal place of business of the seller, the complete street address of all 2
+other locations from which the seller will be conducting business and all 3
+telephone numbers for telephones at these locations. 4
+6.  For each principal ,  AND manager and solicitor, the true legal 5
+name, residence address, telephone number and date of birth and a clear and 6
+legible copy of the current driver license or valid government issued photo 7
+identification card.  A SELLER IS NOT REQUIRED TO SUBMIT THE INFORMATION 8
+REQUIRED IN THIS SECTION FOR THE SELLER'S EMPLOYEES. 9
+7.  For each manager, the address of the business location for which 10
+the manager is responsible. 11
+8.  FOR EACH SOLICITOR, THE SOLICITOR'S TRUE LEGAL NAME, ITS BUSINESS 12
+ADDRESS AND TELEPHONE NUMBER, AND FOR EACH PRINCIPAL AND MANAGER OF 13
+SOLICITOR, THEIR TRUE LEGAL NAME, RESIDENCE ADDRESS, TELEPHONE NUMBER AND 14
+DATE OF BIRTH AND A CLEAR AND LEGIBLE COPY OF THE CURRENT DRIVER LICENSE OR 15
+VALID GOVERNMENT ISSUED PHOTO IDENTIFICATION CARD.  A SOLICITOR IS NOT 16
+REQUIRED TO SUBMIT THE INFORMATION REQUIRED IN THIS SECTION FOR THE 17
+SOLICITOR'S EMPLOYEES. 18
+8.  9.  The name and address of the seller's agent in this state who is 19
+authorized to receive service of process in this state. 20
+9.  10.  A copy of the bond filed with the state treasurer pursuant to 21
+section 44-1274. 22
+10.  11.  Whether a principal or manager: 23
+(a)  Has been convicted or pleaded no contest to a felony or 24
+misdemeanor involving moral turpitude or a violation of this article. 25
+(b)  Has been held liable in a civil action, either by final judgment 26
+or by entry of a stipulated judgment, if the civil action alleged fraud, 27
+embezzlement, racketeering, fraudulent conversion or misappropriation of 28
+property or a violation of this article or the use of untrue or misleading 29
+representations in an attempt to sell or dispose of real or personal property 30
+or the use of unfair, unlawful or deceptive business practices. 31
+(c)  Is subject to a currently effective injunction or restrictive 32
+order relating to a business activity as a result of an action brought by a 33
+public agency or department, including an action affecting a vocational 34
+license.  The statement shall include the name of the court, the date of the 35
+conviction, the judgment, order or injunction and, if applicable, the name of 36
+the governmental agency that filed the action resulting in the conviction, 37
+judgment, order or injunction. 38
+11.  12.  A copy of any: 39
+(a)  Script, outline or presentation the seller will require or suggest 40
+that a solicitor use, except that if the seller does not require or suggest a 41
+script, outline or presentation, a statement that no such document is 42
+required or suggested. 43
+(b)  Sales information and literature provided by the seller to a 44
+solicitor or described by the seller for use by the solicitor, including 45
+scripts, outlines, presentations, information on how to conduct telephone 46
+
+S.B. 1254
+
+sales, sample instructions, sample closings, product information and contest 1
+or premium award information. 2
+(c)  Sales information and any other literature provided by the seller 3
+to a consumer in connection with any solicitation. 4
+D.  If a seller expressly or impliedly represents OR IMPLIES to any 5
+consumer, directly or through a solicitor, that the consumer is or may be 6
+eligible to receive any premium, the seller shall submit with the 7
+registration statement another statement setting forth for each premium 8
+mentioned: 9
+1.  A description of the premium. 10
+2.  The value or worth of the premium and the basis for the valuation. 11
+3.  All terms and conditions a consumer must satisfy in order to 12
+receive the premium. 13
+4.  The odds of being able to receive the premium, and if the odds are 14
+not calculable in advance, the factors used in calculating the odds. 15
+5.  If the consumer will receive fewer than all of the premiums 16
+described by the seller: 17
+(a)  The manner in which the seller decides which premium the consumer 18
+will receive. 19
+(b)  The odds of being able to receive each premium, and if the odds 20
+are not calculable in advance, the factors used in calculating the odds. 21
+(c)  The name and address of each person who within the past twelve 22
+months has received the premium having the greatest value and the 23
+premium  with the smallest odds of being received. 24
+E.  If the seller expressly or impliedly represents to any consumer, 25
+directly or through a solicitor, that the seller can or may be able to make a 26
+loan, arrange a loan, assist in arranging a loan or assist in providing 27
+information that may lead to obtaining a loan, the seller shall submit with 28
+the registration statement another statement setting forth: 29
+1.  For the previous twenty-four months, the names and addresses of any 30
+person who lent money to: 31
+(a)  Consumers who responded to the solicitations of the seller's 32
+predecessor or the seller's officers or owners or those persons having 33
+present management responsibilities or to companies with which they were 34
+associated. 35
+(b)  The seller's predecessor or the seller's officers or owners or 36
+those persons having present management responsibilities or to those 37
+companies with which they were associated for them to lend to consumers who 38
+responded to solicitations. 39
+2.  For the twelve months after the date of the registration, the names 40
+and addresses of all persons who informed the seller that they may be able to 41
+lend money to consumers solicited by the seller or to the seller for the 42
+seller to lend to consumers who respond to the seller's representations that 43
+the seller can make a loan, arrange a loan, assist in arranging a loan or 44
+assist in providing information that can lead to obtaining a loan. 45
+
+S.B. 1254
+
+3.  Copies of all contracts between the seller and lenders or 1
+prospective lenders who may lend money: 2
+(a)  To the seller to lend to consumers who, in conjunction with the 3
+seller's business, respond to the seller's representations that the seller 4
+can make a loan, arrange a loan, assist in arranging a loan or assist in 5
+providing information that can lead to obtaining a loan. 6
+(b)  Directly to consumers to whom the seller may represent that it can 7
+arrange or assist in providing information that can lead to obtaining a loan. 8
+F.  If any change is made to any script, outline, presentation, sales 9
+information or literature to be used by a seller during any solicitation, the 10
+seller shall submit the new or revised material before it is used. 11
+G.  Compliance with the registration and filing requirements of this 12
+article by a seller does not constitute an approval or endorsement by this 13
+state of the seller's registration documents or conduct.   14
+Sec. 3.  Section 44-1272.01, Arizona Revised Statutes, is amended to 15
+read: 16
+44-1272.01.  Limited registration; penalty; violation; 17
+classification 18
+A.  Any seller who is listed in section 44-1273, subsection B shall 19
+file with the secretary of state a limited registration statement on a form 20
+prescribed by the secretary of state before the seller solicits any consumer 21
+from a location in this state or any consumer located in this state.  22
+B.  If there is a change in any of the information required by 23
+subsection C of this section, within ten days after the change the seller 24
+shall file a supplemental statement with the secretary of state. 25
+C.  Each limited registration statement shall include all of the 26
+following information: 27
+1.  The true legal name of the seller. 28
+2.  All of the names under which the seller is doing business or 29
+intends to do business. 30
+3.  The complete street address of the physical location of the 31
+principal place of business of the seller and the telephone number for the 32
+location. 33
+4.  The name and address of the seller's agent who is authorized to 34
+receive service of process.  Alternatively, the seller may designate the 35
+secretary of state to receive service of process. 36
+5.  The reason the seller is exempt from full registration. 37
+6.  The name and address of the person who files the limited 38
+registration statement. 39
+D.  A seller who files a limited registration statement pursuant to 40
+this section is not required to pay a filing fee and is not required to file 41
+and maintain a bond. 42
+E.  Compliance with the limited registration prescribed in this section 43
+does not constitute an approval or endorsement by this state of the seller's 44
+limited registration or conduct. 45
+
+S.B. 1254
+
+F.  The secretary of state may send by certified mail a notice of 1
+failure to file a limited registration STATEMENT pursuant to this section to 2
+any seller who is listed in section 44-1273, subsection B and who fails to 3
+comply with the limited registration prescribed in this section.  The seller 4
+shall comply with the limited registration prescribed in this section within 5
+thirty days after receiving the notice from the secretary of state and shall 6
+pay a late registration penalty of twenty-five dollars.  If the seller does 7
+not comply with this subsection, the seller is guilty of a class 3 8
+misdemeanor.  9
+Sec. 4.  Section 44-1273, Arizona Revised Statutes, is amended to read: 10
+44-1273.  Limited exemptions 11
+A.  The following sellers are not required to register and, except for 12
+section 44-1278, subsection B, are exempt from this article: 13
+1.  A person acting within the scope of a license issued under 14
+title 20. 15
+2.  A person who is registered with the secretary of state pursuant to 16
+section 44-6552 or who is exempt from registration pursuant to section 17
+44-6553. 18
+3.  A person making telephone solicitations without the intent to 19
+complete and who does not complete the sales presentation during the 20
+telephone solicitation but completes the sales presentation at a later 21
+face-to-face meeting between the solicitor and the consumer provided that the 22
+later face-to-face meeting is not for the purpose of collecting the payment 23
+or delivering any item purchased. 24
+4.  A person who after making a telephone contact with a consumer sends 25
+the consumer descriptive literature and does not require payment before the 26
+consumer's review of the descriptive literature and the person is not 27
+conducting a solicitation involving any of the following: 28
+(a)  The sale of an investment or an opportunity for an investment that 29
+is not registered with any state or federal authority. 30
+(b)  A prize promotion or premium. 31
+(c)  A recovery service. 32
+5.  A person or solicitor for a person who operates a retail business 33
+establishment under the same name as the name used in the solicitation of 34
+sales by telephone, if on a continuing basis all of the following apply: 35
+(a)  Merchandise is displayed and offered for sale or services are 36
+offered for sale and provided at the person's business establishment. 37
+(b)  At least fifty per cent of the person's business involves the 38
+buyer obtaining the merchandise at the person's business establishment. 39
+(c)  The person holds a transaction privilege tax license pursuant to 40
+title 42, chapter 5. 41
+6.  A person or solicitor for a person soliciting another business if 42
+all of the following occur: 43
+(a)  At least fifty per cent of the person's dollar volume consists of 44
+repeat sales to existing businesses. 45
+
+S.B. 1254
+
+(b)  The person does not conduct a prize promotion that requires or 1
+implies that to win a consumer must pay money or purchase merchandise. 2
+(c)  Neither the person nor any of the person's principals has within 3
+twenty years been convicted in any state of a felony or crime of moral 4
+turpitude, breach of trust, fraud, theft, dishonesty or violation of 5
+telephone solicitation laws, been subject to a final judgment in a civil 6
+action involving fraud, deceit or misrepresentation or been subject to an 7
+administrative order involving fraud, deceit, misrepresentation or any 8
+violation of telephone solicitations laws of any agency of this state, 9
+another state, the federal government, a territory of the United States or 10
+another country. 11
+  7.  A person or solicitor on behalf of a person who solicits sales by 12
+periodically publishing and delivering a catalog to consumers if all of the 13
+following apply: 14
+(a)  The catalog contains a written description or illustration of each 15
+item offered for sale and the price of each item offered for sale. 16
+(b)  The catalog includes the business address or home office address 17
+of the person. 18
+(c)  The catalog includes at least twenty-four pages of written 19
+material and illustrations. 20
+(d)  The catalog is distributed in more than one state and has an 21
+annual circulation by mail of at least two hundred fifty thousand. 22
+B.  The following sellers shall file a limited registration statement 23
+pursuant to section 44-1272.01 and, except for section 44-1278, are exempt 24
+from this article: 25
+1.  A person acting within the scope of a license issued under title 6 26
+or 32 or by the corporation commission pursuant to this title, except persons 27
+licensed under title 6, chapter 13. 28
+2.  If soliciting within the scope of the license, any licensed 29
+securities, commodities or investments broker ,  OR dealer or investment 30
+advisor or any licensed associated person of a securities, commodities or 31
+investments broker,  OR dealer or investment advisor. 32
+3.  An issuer or a subsidiary of an issuer that has a class of 33
+securities that is subject to section 12 of the securities exchange act of 34
+1934 (15 United States Code sections 78a through 78ll) and that is either 35
+registered or exempt from registration under paragraph (A), (B), (C), (E), 36
+(F), (G) or (H) or subsection (g) (2) of section 12 of the act.  A subsidiary 37
+of an issuer that qualifies for exemption under this paragraph is not exempt 38
+unless at least sixty per cent of the voting power of the subsidiary's shares 39
+is owned by the qualifying issuer or issuers. 40
+4.  A person certificated or regulated by the corporation commission 41
+pursuant to title 40, chapter 2 or a subsidiary of that person or a federal 42
+communications commission licensed cellular telephone company or radio 43
+telecommunication services provider. 44
+5.  A person making telephone solicitations for a newspaper of general 45
+circulation, a magazine or a licensed or franchised cable television system. 46
+
+S.B. 1254
+
+6.  An issuer or subsidiary of an issuer that is subject to 1
+registration under chapter 12, article 6 or 7 of this title or that is exempt 2
+from registration under section 44-1843, SUBSECTION A, paragraph 1, 2, 3, 4, 3
+5, 7 or 9. 4
+7.  A person making telephone solicitations for the sale or purchase of 5
+books, recordings, videocassettes and similar goods  through a membership 6
+group or club regulated by the federal trade commission or through a 7
+contractual plan or arrangement such as a continuity plan, subscription 8
+arrangement, series arrangement or single purchase under which the seller 9
+ships goods to a consumer who has consented in advance to receive those goods 10
+and the recipient is given the opportunity to review goods for at least seven 11
+days and to receive a full refund for return of undamaged goods. 12
+8.  A person or solicitor for a person when soliciting previous 13
+customers, if all of the following apply: 14
+(a)  The person is not offering to sell or selling a security that is 15
+not registered with any state or federal authority. 16
+(b)  The person makes the solicitation under the same name as the name 17
+used to sell merchandise to the customer previously. 18
+(c)  The person does not operate a recovery service. 19
+(d)  The person does not conduct a prize promotion that requires a 20
+consumer to, or implies that to win a consumer must, pay money or purchase 21
+merchandise. 22
+(e)  The person has not, or any of its principals have not, within 23
+twenty years been convicted in any state of a felony or a crime of moral 24
+turpitude, breach of trust, fraud, theft, dishonesty or A violation of 25
+telephone solicitation laws, been subject to a final judgment in a civil 26
+action involving fraud, deceit or misrepresentation or been subject to an 27
+administrative order involving fraud, deceit, misrepresentation or any 28
+violation of telephone solicitations SOLICITATION laws of any agency of this 29
+state, another state, the federal government, a territory of the United 30
+States or another country. 31
+9.  A person making telephone solicitations exclusively for the purpose 32
+of the sale of telephone answering services to be provided by that person or 33
+that person's employer. 34
+10.  Any bank holding company, bank, financial institution, trust 35
+company, savings and loan association, credit union, mortgage banker or 36
+broker, consumer lender or insurer that is licensed or supervised by an 37
+official or agency of this state, any other state or the United States, 38
+including any parent, subsidiary or affiliate of these institutions. 39
+11.  A person providing telemarketing sales service continuously for at 40
+least five years under the same ownership and control that derives 41
+seventy-five per cent of its gross telemarketing sales revenues from 42
+contracts with persons exempted by this section.  A seller using an exempt 43
+telemarketing sales service is not exempt unless otherwise qualifying for an 44
+exemption under this section. 45
+
+S.B. 1254
+
+C.  On request by the secretary of state, the director of the 1
+department of insurance shall provide a current list in a mutually acceptable 2
+electronic format to the secretary of state of the requested licensees 3
+described in subsection A, paragraph 1 of this section that includes all of 4
+the following information: 5
+1.  The true legal name of the seller. 6
+2.  All of the names under which the seller is doing business or 7
+intends to do business. 8
+3.  The complete street address of the physical location of the 9
+principal place of business of the seller and the telephone number for the 10
+location. 11
+4.  The name and address of the seller's agent who is authorized to 12
+receive service of process IN THIS STATE. 13
+D.  In any civil proceeding alleging a violation of this article, the 14
+burden of proving an exemption or an exception from a definition is on the 15
+person claiming the exemption or exception.  In any criminal proceeding in 16
+which a violation of this article is alleged, the burden of producing 17
+evidence to support a defense based on an exemption or an exception from a 18
+definition is on the person claiming the exemption or exception. 19
+E.  Any person or solicitor exempted in part from this article by this 20
+section shall not make or submit a charge to a consumer's credit card account 21
+or a consumer's checking, savings, share or similar account unless any of the 22
+following apply: 23
+1.  The person provides that the consumer may receive a full refund for 24
+the return of undamaged and unused goods or a cancellation of services by 25
+providing notice to the person within seven days after the date that the 26
+consumer receives the merchandise and the person processes: 27
+(a)  A full refund within thirty days after the date that the person 28
+receives the returned merchandise from the consumer. 29
+(b)  A full refund within thirty days after the purchaser of services 30
+cancels an order for the services or a pro rata refund for any services not 31
+yet performed for the consumer. 32
+2.  The person provides the consumer with a signed copy of a written 33
+contract that includes the person's name, address and business telephone 34
+number and that fully describes the merchandise offered by the person, the 35
+total price to be charged by the person and any terms or conditions affecting 36
+the sale. 37
+3.  The person is an organization that is registered with the secretary 38
+of state pursuant to section 44-6552 or that is exempt from registration 39
+pursuant to section 44-6553.   40
+Sec. 5.  Section 44-1278, Arizona Revised Statutes, is amended to read: 41
+44-1278.  Unlawful practice; powers of attorney general; 42
+cumulative remedies 43
+A.  It is an unlawful practice pursuant to section 44-1522 for a seller 44
+OR SOLICITOR OR ANYONE ACTING ON THEIR BEHALF to make or authorize to any 45
+
+S.B. 1254
+
+consumer any reference to the seller's OR SOLICITOR'S compliance with this 1
+article other than on inquiry by the consumer. 2
+B.  It is an unlawful practice pursuant to section 44-1522 for any 3
+seller or solicitor OR ANYONE ACTING ON THEIR BEHALF who conducts a telephone 4
+solicitation in this state to do any of the following: 5
+1.  Use telephone equipment that blocks the caller identification 6
+function on the telephone or telephone equipment of the telephone number 7
+dialed so that the telephone number of the caller is not displayed on the 8
+telephone or telephone equipment that is capable of displaying the telephone 9
+number of the caller. 10
+2.  Initiate an outbound telephone call to a person if that person has 11
+previously stated a desire not to receive outbound telephone calls made by or 12
+on behalf of the seller whose goods or services are being offered.  A seller 13
+or solicitor is not liable under this paragraph or paragraph 3 if all of the 14
+following apply: 15
+(a)  The seller or solicitor has established and implemented written 16
+procedures to comply with this paragraph. 17
+(b)  The seller or solicitor has trained the seller's or solicitor's 18
+personnel according to the written procedures prescribed in subdivision (a) 19
+of this paragraph. 20
+(c)  The seller or the solicitor acting on behalf of the 21
+seller  establishes and maintains a no call list comprised of all persons who 22
+request not to be contacted and keeps all do not call requests for at least 23
+ten years. 24
+(d)  The initial outbound call or any subsequent outbound call made by 25
+the seller or solicitor is the result of an error. 26
+3.  Intentionally make or cause to be made any unsolicited telephone 27
+sales call to any mobile or telephone paging device. 28
+4.  Make a telephone call to any residential telephone using an 29
+artificial or prerecorded voice to deliver a message unless the call is 30
+initiated for emergency purposes or the call is made with the prior express 31
+consent of the called party. 32
+5.  Use any automatic terminal equipment that uses a random or 33
+sequential number generator unless the equipment excludes calls to the 34
+following telephone numbers: 35
+(a)  Emergency telephone numbers, including 911, of any hospital, 36
+medical physician, health care facility, poison control center, fire 37
+protection facility or law enforcement agency. 38
+(b)  Any guest room or patient room of a hospital, health care 39
+facility, elderly care home or similar establishment. 40
+(c)  A paging service, a cellular telephone service, a specialized 41
+mobile radio service or any service for which the called party is charged for 42
+the call. 43
+(d)  The telephone numbers maintained on a no call list established 44
+pursuant to paragraph 2 of this subsection. 45
+
+S.B. 1254
+
+6.  INITIATE AN OUTBOUND CALL EXCEPT AS PROVIDED IN 47 CODE OF FEDERAL 1
+REGULATIONS, SECTION 64.1200 OR 16 CODE OF FEDERAL REGULATIONS SECTION 310.4. 2
+C.  Failure to comply with this article is an unlawful practice 3
+pursuant to section 44-1522.  The attorney general may investigate and take 4
+appropriate action as prescribed by chapter 10, article 7 of this title. 5
+D.  The provisions of this article are in addition to all other causes 6
+of action, remedies and penalties available to this state. 7
+E.  The attorney general may bring an action in federal court in 8
+accordance with 15 United States Code sections 6101 through 6108.  9
+
+APPROVED BY THE GOVERNOR APRIL 30, 2001.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 30, 2001.
