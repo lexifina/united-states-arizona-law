@@ -1,0 +1,271 @@
+# 2000 Ariz. Sess. Laws, 2R, ch. 373 (SB1353): DNA testing; felony offenders
+
+Conference Engrossed
+
+State of Arizona
+Senate
+Forty-fourth Legislature
+Second Regular Session
+2000
+
+CHAPTER 373
+
+SENATE BILL 1353
+
+AN ACT
+
+AMENDING TITLE 13, CHAPTER 38, ARTICLE 29, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 13-4240; AMENDING SECTIONS 13-4438 AND 31-281, ARIZONA REVISED
+STATUTES; MAKING AN APPROPRIATION; RELATING TO DEOXYRIBONUCLEIC ACID TESTING.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1353
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 13, chapter 38, article 29, Arizona Revised Statutes, 2
+is amended by adding section 13-4240, to read: 3
+13-4240.  Post-conviction deoxyribonucleic acid testing 4
+A.  AT ANY TIME, A PERSON WHO WAS CONVICTED OF AND SENTENCED FOR A 5
+FELONY OFFENSE AND WHO MEETS THE REQUIREMENTS OF THIS SECTION MAY REQUEST THE 6
+FORENSIC DEOXYRIBONUCLEIC ACID TESTING OF ANY EVIDENCE THAT IS IN THE 7
+POSSESSION OR CONTROL OF THE COURT OR THE STATE, THAT IS RELATED TO THE 8
+INVESTIGATION OR PROSECUTION THAT RESULTED IN THE JUDGMENT OF CONVICTION, AND 9
+THAT MAY CONTAIN BIOLOGICAL EVIDENCE. 10
+B.  AFTER NOTICE TO THE PROSECUTOR AND AN OPPORTUNITY TO RESPOND, THE 11
+COURT SHALL ORDER DEOXYRIBONUCLEIC ACID TESTING IF THE COURT FINDS THAT ALL 12
+OF THE FOLLOWING APPLY: 13
+1.  A REASONABLE PROBABILITY EXISTS THAT THE PETITIONER WOULD NOT HAVE 14
+BEEN PROSECUTED OR CONVICTED IF EXCULPATORY RESULTS HAD BEEN OBTAINED THROUGH 15
+DEOXYRIBONUCLEIC ACID TESTING. 16
+2.  THE EVIDENCE IS STILL IN EXISTENCE AND IS IN A CONDITION THAT 17
+ALLOWS DEOXYRIBONUCLEIC ACID TESTING TO BE CONDUCTED. 18
+3. THE EVIDENCE WAS NOT PREVIOUSLY SUBJECTED TO DEOXYRIBONUCLEIC ACID 19
+TESTING OR WAS NOT SUBJECTED TO THE TESTING THAT IS NOW REQUESTED AND THAT 20
+MAY RESOLVE AN ISSUE NOT PREVIOUSLY RESOLVED BY THE PREVIOUS TESTING. 21
+C.  AFTER NOTICE TO THE PROSECUTOR AND AN OPPORTUNITY TO RESPOND, THE 22
+COURT MAY ORDER DEOXYRIBONUCLEIC ACID TESTING IF THE COURT FINDS THAT ALL OF 23
+THE FOLLOWING APPLY: 24
+1.  A REASONABLE PROBABILITY EXISTS THAT EITHER: 25
+(a)  THE PETITIONER’S VERDICT OR SENTENCE WOULD HAVE BEEN MORE 26
+FAVORABLE IF THE RESULTS OF DEOXYRIBONUCLEIC ACID TESTING HAD BEEN AVAILABLE 27
+AT THE TRIAL LEADING TO THE JUDGMENT OF CONVICTION. 28
+(b)  DEOXYRIBONUCLEIC ACID TESTING WILL PRODUCE EXCULPATORY EVIDENCE. 29
+2.  THE EVIDENCE IS STILL IN EXISTENCE AND IS IN A CONDITION THAT 30
+ALLOWS DEOXYRIBONUCLEIC ACID TESTING TO BE CONDUCTED. 31
+3.  THE EVIDENCE WAS NOT PREVIOUSLY SUBJECTED TO DEOXYRIBONUCLEIC ACID 32
+TESTING OR WAS NOT SUBJECTED TO THE TESTING THAT IS NOW REQUESTED AND THAT 33
+MAY RESOLVE AN ISSUE NOT PREVIOUSLY RESOLVED BY THE PREVIOUS TESTING. 34
+D.  IF THE COURT ORDERS TESTING PURSUANT TO SUBSECTION B, THE COURT 35
+SHALL ORDER THE METHOD AND RESPONSIBILITY FOR PAYMENT, IF NECESSARY.  IF THE 36
+COURT ORDERS TESTING PURSUANT TO SUBSECTION C, THE COURT MAY REQUIRE THE 37
+PETITIONER TO PAY THE COSTS OF TESTING. 38
+E.  THE COURT MAY APPOINT COUNSEL FOR AN INDIGENT PETITIONER AT ANY 39
+TIME DURING ANY PROCEEDINGS UNDER THIS SECTION. 40
+F.  IF THE COURT ORDERS TESTING PURSUANT TO THIS SECTION, THE COURT 41
+SHALL SELECT A LABORATORY THAT MEETS THE STANDARDS OF THE DEOXYRIBONUCLEIC 42
+ACID ADVISORY BOARD TO CONDUCT THE TESTING. 43
+G.  IF THE PROSECUTOR OR DEFENSE COUNSEL HAS PREVIOUSLY SUBJECTED 44
+EVIDENCE TO DEOXYRIBONUCLEIC ACID TESTING, THE COURT MAY ORDER THE PROSECUTOR 45
+
+S.B. 1353
+
+OR DEFENSE COUNSEL TO PROVIDE ALL THE PARTIES AND THE COURT WITH ACCESS TO 1
+THE LABORATORY REPORTS THAT WERE PREPARED IN CONNECTION WITH THE TESTING, 2
+INCLUDING UNDERLYING DATA AND LABORATORY NOTES.  IF THE COURT ORDERS 3
+DEOXYRIBONUCLEIC ACID TESTING PURSUANT TO THIS SECTION, THE COURT SHALL ORDER 4
+THE PRODUCTION OF ANY LABORATORY REPORTS THAT ARE PREPARED IN CONNECTION WITH 5
+THE TESTING AND MAY ORDER THE PRODUCTION OF ANY UNDERLYING DATA AND 6
+LABORATORY NOTES. 7
+H.  IF A PETITION IS FILED PURSUANT TO THIS SECTION, THE COURT SHALL 8
+ORDER THE STATE TO PRESERVE DURING THE PENDENCY OF THE PROCEEDING ALL 9
+EVIDENCE IN THE STATE’S POSSESSION OR CONTROL THAT COULD BE SUBJECTED TO 10
+DEOXYRIBONUCLEIC ACID TESTING.  THE STATE SHALL PREPARE AN INVENTORY OF THE 11
+EVIDENCE AND SHALL SUBMIT A COPY OF THE INVENTORY TO THE DEFENSE AND THE 12
+COURT.  IF EVIDENCE IS INTENTIONALLY DESTROYED AFTER THE COURT ORDERS ITS 13
+PRESERVATION, THE COURT MAY IMPOSE APPROPRIATE SANCTIONS, INCLUDING CRIMINAL 14
+CONTEMPT, FOR A KNOWING VIOLATION. 15
+I.  THE COURT MAY MAKE ANY OTHER ORDERS THAT THE COURT DEEMS 16
+APPROPRIATE, INCLUDING DESIGNATING ANY OF THE FOLLOWING: 17
+1.  THE TYPE OF DEOXYRIBONUCLEIC ACID ANALYSIS TO BE USED. 18
+2.  THE PROCEDURES TO BE FOLLOWED DURING THE TESTING. 19
+3.  THE PRESERVATION OF SOME OF THE SAMPLE FOR REPLICATING THE TESTING. 20
+4.  ELIMINATION SAMPLES FROM THIRD PARTIES. 21
+J.  IF THE RESULTS OF THE POST-CONVICTION DEOXYRIBONUCLEIC ACID TESTING 22
+ARE NOT FAVORABLE TO THE PETITIONER, THE COURT SHALL DISMISS THE PETITION. 23
+THE COURT MAY MAKE FURTHER ORDERS AS IT DEEMS APPROPRIATE, INCLUDING ANY OF 24
+THE FOLLOWING: 25
+1.  NOTIFYING THE BOARD OF EXECUTIVE CLEMENCY OR A PROBATION 26
+DEPARTMENT. 27
+2.  REQUESTING THAT THE PETITIONER’S SAMPLE BE ADDED TO THE FEDERAL 28
+COMBINED DNA INDEX SYSTEM OFFENDER DATABASE. 29
+3.  PROVIDING NOTIFICATION TO THE VICTIM OR FAMILY OF THE VICTIM. 30
+K.  NOTWITHSTANDING ANY OTHER PROVISION OF LAW THAT WOULD BAR A HEARING 31
+AS UNTIMELY, IF THE RESULTS OF THE POST-CONVICTION DEOXYRIBONUCLEIC ACID 32
+TESTING ARE FAVORABLE TO THE PETITIONER, THE COURT SHALL ORDER A HEARING AND 33
+MAKE ANY FURTHER ORDERS THAT ARE REQUIRED PURSUANT TO THIS ARTICLE OR THE 34
+ARIZONA RULES OF CRIMINAL PROCEDURE. 35
+Sec. 2.  Section 13-4438, Arizona Revised Statutes, is amended to read: 36
+13-4438.  Deoxyribonucleic acid testing; exception 37
+A.  Except as provided in subsection E of this section, Before a person 38
+who IS RELEASED AND WITHIN THIRTY DAYS AFTER THE ARRIVAL OF A PERSON WHO IS 39
+ACCEPTED UNDER THE INTERSTATE COMPACT FOR THE SUPERVISION OF PAROLEES AND 40
+PROBATIONERS, THE STATE DEPARTMENT OF CORRECTIONS SHALL SECURE A BLOOD SAMPLE 41
+SUFFICIENT FOR DEOXYRIBONUCLEIC ACID TESTING AND EXTRACTION FROM THE PERSON 42
+IF THE PERSON was convicted of or adjudicated delinquent for a sexual AN 43
+offense LISTED IN THIS SECTION or an attempt to commit a sexual offense as 44
+provided in section 13 -1403, 13-1404, 13-1405, 13-1406, 13-1410, 13-1411, 45
+
+S.B. 1353
+
+13-1412, 13-1417 or 13-3608 or who was convicted of or adjudicated delinquent 1
+for a violation of section 13-3821, 13-3822 or 13-3824 AN OFFENSE LISTED IN 2
+THIS SECTION and who was sentenced to a term of imprisonment. is released and 3
+within thirty days after the arrival of a person who is accepted under the 4
+interstate compact for the supervision o f parolees and probationers, the 5
+state department of corrections shall secure a blood sample sufficient for 6
+deoxyribonucleic acid testing and extraction.   The state department of 7
+corrections shall transmit the sample to the department of public safety.  A 8
+person who is accepted for interstate parole supervision by this state shall 9
+pay for the costs of the testing. 10
+B.  Except as provided in subsection E of this section, Before a person 11
+who IS RELEASED, THE COUNTY JAIL DETENTION FACILITY SHALL SECURE A BLOOD 12
+SAMPLE SUFFICIENT FOR DEOXYRIBONUCLEIC ACID TESTING AND EXTRACTION FROM THE 13
+PERSON IF THE PERSON was convicted OF or adjudicated delinquent of a sexual 14
+FOR AN offense LISTED IN THIS SECTION or an attempt to commit a sexual 15
+offense as provided in section 13-1403, 13-1404, 13-1405, 13-1406, 13-1410, 16
+13-1411, 13-1412, 13-1417 or 13-3608 or who was convicted of or adjudicated 17
+delinquent for a violation of section 13-3821, 13-3822 or 13-3824 AN OFFENSE 18
+LISTED IN THIS SECTION and who was sentenced to a term of incarceration in a 19
+county jail detention facility or a county juvenile detention facility is 20
+released, the county jail detention facility shall secure a blood sample 21
+sufficient for deoxyribonucleic acid testing and extraction.  The county jail 22
+detention facility shall transmit the sample to the department of public 23
+safety. 24
+C.  Except as provided in subsection E of this section, Within fifteen 25
+days after a person is convicted or adjudicated delinquent of a sexual, A 26
+COUNTY PROBATION DEPARTMENT SHALL SECURE A BLOOD SAMPLE SUFFICIENT FOR 27
+DEOXYRIBONUCLEIC ACID TESTING AND EXTRACTION FROM THE PERSON IF THE PERSON IS 28
+CONVICTED OF OR ADJUDICATED DELINQUENT FOR AN offense LISTED IN THIS SECTION 29
+or an attempt to commit a sexual offense as provided in section 13 -1403, 30
+13-1404, 13-1405, 13-1406, 13-1410, 13-1411, 13-1412, 13-1417 or 13-3608 or 31
+is convicted of or adjudicated delinquent for a violation of section 13-3821, 32
+13-3822 or 13-3824 AN OFFENSE LISTED IN THIS SECTION and is sentenced to OR 33
+PLACED ON a term of probation. and within thirty days after the arrival of a 34
+person who is accepted under the interstate compact for the supervision of 35
+parolees and probationers, a county probation department shall secure a blood 36
+sample sufficient for deoxyribonucleic acid testing a nd extraction.  The 37
+county probation department shall transmit the sample to the department of 38
+public safety.  A person who is accepted for interstate probation supervision 39
+by this state shall pay for the costs of the testing. 40
+D.  WITHIN THIRTY DAYS AFTER THE ARRIVAL OF A PERSON WHO IS ACCEPTED 41
+UNDER THE INTERSTATE COMPACT FOR THE SUPERVISION OF PAROLEES AND 42
+PROBATIONERS, A COUNTY PROBATION DEPARTMENT SHALL SECURE A BLOOD SAMPLE 43
+SUFFICIENT FOR DEOXYRIBONUCLEIC ACID TESTING AND EXTRACTION FROM THE PERSON 44
+IF THE PERSON WAS CONVICTED OF AN OFFENSE LISTED IN THIS SECTION OR  AN 45
+
+S.B. 1353
+
+ATTEMPT TO COMMIT AN OFFENSE LISTED IN THIS SECTION AND WAS SENTENCED TO A 1
+TERM OF PROBATION.  THE COUNTY PROBATION DEPARTMENT SHALL TRANSMIT THE SAMPLE 2
+TO THE DEPARTMENT OF PUBLIC SAFETY.  A PERSON WHO IS ACCEPTED FOR INTERSTATE 3
+PROBATION SUPERVISION BY THIS STATE SHALL PAY THE COST OF TESTING. 4
+D.  E.  Except as provided in subsection E of this section, Before THE 5
+release of a person who COMMITTED YOUTH AS DEFINED IN SECTION 41-2801, THE 6
+DEPARTMENT OF JUVENILE CORRECTIONS SHALL SECURE A BLOOD SAMPLE SUFFICIENT FOR 7
+DEOXYRIBONUCLEIC ACID TESTING AND EXTRACTION FROM THE YOUTH IF THE YOUTH was 8
+adjudicated delinquent of a sexual FOR AN offense LISTED IN THIS SECTION or 9
+an attempt to commit  a se xual offense as provided in section 13 -1403, 10
+13-1404, 13-1405, 13-1406, 13-1410, 13-1411, 13-1412, 13-1417 or 13-3608 or 11
+who was adjudicated delinquent for a violation of section 13-3821, 13-3822 or 12
+13-3824 AN OFFENSE LISTED IN THIS SECTION and who was committed to a secure 13
+care facility, the department of juvenile corrections shall secure a blood 14
+sample sufficient for deoxyribonucleic acid testing and extraction .  The 15
+department of juvenile corrections shall transmit the sample to the 16
+department of public safety. 17
+F.  IF A JUVENILE IS ACCEPTED BY THE ARIZONA DEPARTMENT OF JUVENILE 18
+CORRECTIONS PURSUANT TO THE INTERSTATE COMPACT ON JUVENILES AND IS 19
+ADJUDICATED FOR AN OFFENSE LISTED IN THIS SECTION, THE COMPACT ADMINISTRATOR 20
+SHALL REQUEST THAT THE SENDING STATE IMPOSE AS A CONDITION OF SUPERVISION 21
+THAT THE JUVENILE SUBMIT A BLOOD SAMPLE SUFFICIENT FOR DEOXYRIBONUCLEIC ACID 22
+TESTING WITHIN THIRTY DAYS OF ARRIVAL IN THIS STATE.  IF THE SENDING STATE 23
+DOES NOT IMPOSE THAT CONDITION, THE DEPARTMENT OF JUVENILE CORRECTIONS SHALL 24
+REQUEST A BLOOD SAMPLE SUFFICIENT FOR DEOXYRIBONUCLEIC ACID TESTING WITHIN 25
+THIRTY DAYS OF THE JUVENILE'S ARRIVAL IN THIS STATE.  THE DEPARTMENT OF 26
+JUVENILE CORRECTIONS SHALL TRANSMIT THE SAMPLE TO THE DEPARTMENT OF PUBLIC 27
+SAFETY. 28
+E.  G.  A blood sample shall not be secured pursuant to subsection  29
+NOTWITHSTANDING SUBSECTIONS A, B, C or  THROUGH F  of this section , THE 30
+DEPARTMENT OF PUBLIC SAFETY SHALL NOT SECURE A BLOOD SAMPLE if the scientific 31
+criminal analysis section of the department of public safety has previously 32
+made a deoxyribonucleic acid analysis of the person's blood pursuant to this 33
+section and maintains a report of the results. 34
+F.  H.  The department of public safety shall DO ALL OF THE FOLLOWING: 35
+1.  Conduct OR OVERSEE THROUGH MUTUAL AGREEMENT an analysis of the 36
+samples that it receives. and shall  37
+2.  Make and maintain a report of the results of each deoxyribonucleic 38
+acid analysis. 39
+3.  MAINTAIN BLOOD SAMPLES FOR AT LEAST THIRTY-FIVE YEARS. 40
+I.  THIS SECTION APPLIES TO PERSONS WHO ARE CONVICTED OF OR ADJUDICATED 41
+DELINQUENT FOR THE FOLLOWING OFFENSES: 42
+1.  A VIOLATION OF OR AN ATTEMPT TO VIOLATE SECTION 13-1403, 13-1404, 43
+13-1405, 13-1406, 13-1410, 13-1411, 13-1412, 13-1417, 13-3608, 13-3821, 44
+13-3822 OR 13-3824. 45
+
+S.B. 1353
+
+2.  BEGINNING ON JANUARY 1, 2001, A VIOLATION OF OR AN ATTEMPT TO 1
+VIOLATE TITLE 13, CHAPTER 11, SECTION 13-1507 OR SECTION 13-1508. 2
+3.  BEGINNING ON JANUARY 1, 2002, ANY OFFENSE INVOLVING THE DISCHARGE, 3
+USE OR THREATENING EXHIBITION OF A DEADLY WEAPON OR DANGEROUS INSTRUMENT OR 4
+THE INTENTIONAL OR KNOWING INFLICTION OF SERIOUS PHYSICAL INJURY AS PROVIDED 5
+IN SECTION 13-604. 6
+Sec. 3.  Section 31-281, Arizona Revised Statutes, is amended to read: 7
+31-281.  Deoxyribonucleic acid identification; testing 8
+A.  A person WHO IS convicted of or adjudicated delinquent for a sexual 9
+offense or attempt to commit a sexual offense as provided in section 13-1403, 10
+13-1404, 13-1405, 13-1406, 13-1410, 13-1411, 13-1412, 13-1417 or 13-3608 or 11
+convicted of or adjudicated delinquent for a violation of section 13 -3821, 12
+13-3822 or 13-3824 ANY OFFENSE LISTED IN SECTION 13-4438, SUBSECTION I and 13
+any person who is accepted under the interstate compact for the supervision 14
+of parolees and probationers and WHO has arrived in this state shall submit 15
+to deoxyribonucleic acid testing for law enforcement identification purposes. 16
+THE DEPARTMENT OF PUBLIC SAFETY SHALL MAINTAIN BOTH OF THE FOLLOWING: 17
+1.  Reports of the tests shall be mainta ined  by the department of 18
+public safety. 19
+2.  BLOOD SAMPLES FOR AT LEAST THIRTY-FIVE YEARS. 20
+B.  A person who is tested pursuant to subsection A of this section and 21
+who has sufficient financial ability shall pay for the costs of the testing. 22
+The cost to the person shall not exceed five hundred dollars.  All monies 23
+received pursuant to this subsection shall be transmitted to the state 24
+treasurer for deposit in the Arizona deoxyribonucleic acid identification 25
+system fund established by section 41-2419. 26
+C.  IF A JUVENILE IS ADJUDICATED DELINQUENT AND IS TESTED PURSUANT TO 27
+SUBSECTION A OF THIS SECTION, THE results of any tests secured pursuant to 28
+this section from a person adjudicated delinquent THE TEST may be used for 29
+any law enforcement identification purpose, including adult prosecutions. 30
+Sec. 4.  Appropriations; purpose 31
+A.  The sum of $127,000 is appropriated from the general fund in fiscal 32
+year 2000-2001 to the department of public safety for equipment purchases, 33
+personal services, employee related expenses and other operating expenses in 34
+order to implement, conduct and maintain deoxyribunucleic acid testing. 35
+B.  The sum of $40,000 is appropriated from the Arizona 36
+deoxyribonucleic acid identification system fund established in section 37
+41-2419, Arizona Revised Statutes, in fiscal year 2000-2001 to the department 38
+of public safety for equipment purchases, personal services, employee related 39
+expenses and other operating expenses in order to implement, conduct and 40
+maintain deoxyribunucleic acid testing. 41
+C.  The sum of $60,000 is appropriated from the general fund in fiscal 42
+year 2000-2001 to the department of public safety for equipment purchases, 43
+personal services, employee related expenses and other operating expenses in 44
+order to implement, conduct and maintain deoxyribunucleic acid testing. 45
+
+S.B. 1353
+
+D.  The appropriations made in subsections A, B and C of this section 1
+are exempt from the provisions of section 35-190, Arizona Revised Statutes, 2
+relating to lapsing of appropriations. 3
+
+APPROVED BY THE GOVERNOR APRIL 24, 2000.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 25, 2000.
