@@ -1,0 +1,38 @@
+# 2000 Ariz. Sess. Laws, 2R, ch. 67 (HB2485): admission tickets; fraud
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-fourth Legislature
+Second Regular Session
+2000
+
+CHAPTER 67
+
+HOUSE BILL 2485
+
+AN ACT
+
+AMENDING TITLE 13, CHAPTER 20, ARIZONA REVISED STATUTES, BY ADDING SECTION
+13-2008; RELATING TO FORGERY.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2485
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 13, chapter 20, Arizona Revised Statutes, is amended 2
+by adding section 13-2008, to read: 3
+13-2008.  Admission tickets; fraudulent creation or possession; 4
+classification 5
+A.  IT IS UNLAWFUL FOR A PERSON, WITH INTENT TO DEFRAUD, TO FORGE, 6
+ALTER OR POSSESS ANY TICKET, TOKEN OR PAPER THAT IS DESIGNED FOR ADMISSION TO 7
+OR FOR THE RENDERING OF SERVICES BY ANY SPORTS, AMUSEMENT, CONCERT OR OTHER 8
+FACILITY THAT OFFERS SERVICES TO THE GENERAL PUBLIC. 9
+B.  A PERSON WHO VIOLATES THIS SECTION IS GUILTY OF A CLASS 1 10
+MISDEMEANOR. 11
+
+APPROVED BY THE GOVERNOR MARCH 28, 2000.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MARCH 28, 2000.
