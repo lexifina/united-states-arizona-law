@@ -1,0 +1,105 @@
+# 2002 Ariz. Sess. Laws, 2R, ch. 238 (HB2186): income tax credit review
+
+Conference Engrossed
+
+State of Arizona
+House of Representatives
+Forty-fifth Legislature
+Second Regular Session
+2002
+
+CHAPTER 238
+
+HOUSE BILL 2186
+
+AN ACT
+
+AMENDING TITLE 43, CHAPTER 2, ARIZONA REVISED STATUTES, BY ADDING ARTICLE 2;
+RELATING TO INCOME TAX CREDIT REVIEW.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2186
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 43, chapter 2, Arizona Revised Statutes, is amended 2
+by adding article 2, to read: 3
+ARTICLE 2.  INCOME TAX CREDIT REVIEW  4
+43-221.  Joint legislative income tax credit review committee 5
+A.  THE JOINT LEGISLATIVE INCOME TAX CREDIT REVIEW COMMITTEE IS 6
+ESTABLISHED CONSISTING OF THE FOLLOWING MEMBERS: 7
+1.  FIVE MEMBERS OF THE HOUSE OF REPRESENTATIVES WAYS AND MEANS 8
+COMMITTEE APPOINTED BY THE SPEAKER OF THE HOUSE OF REPRESENTATIVES.  NOT MORE 9
+THAN THREE APPOINTEES SHALL BE OF THE SAME POLITICAL PARTY. 10
+2.  FIVE MEMBERS OF THE SENATE FINANCE COMMITTEE APPOINTED BY THE 11
+PRESIDENT OF THE SENATE.  NOT MORE THAN THREE APPOINTEES SHALL BE OF THE SAME 12
+POLITICAL PARTY. 13
+B.  THE COMMITTEE SHALL DETERMINE THE ORIGINAL PURPOSE OF EXISTING TAX 14
+CREDITS AND ESTABLISH A STANDARD FOR EVALUATING AND MEASURING THE SUCCESS OR 15
+FAILURE OF THE TAX CREDITS.  THE STANDARD FOR EVALUATING TAX CREDITS MAY 16
+INCLUDE: 17
+1.  THE HISTORY, RATIONALE AND ESTIMATED REVENUE IMPACT OF THE CREDIT. 18
+2.  WHETHER THE CREDIT HAS PROVIDED A BENEFIT TO THIS STATE INCLUDING, 19
+FOR CORPORATE TAX CREDITS, MEASURABLE ECONOMIC DEVELOPMENT, NEW INVESTMENTS, 20
+CREATION OF NEW JOBS OR RETENTION OF EXISTING JOBS IN THIS STATE. 21
+3.  WHETHER THE CREDIT IS UNNECESSARILY COMPLEX IN THE APPLICATION, 22
+ADMINISTRATION AND APPROVAL PROCESS. 23
+C.  THE COMMITTEE SHALL REVIEW THE INDIVIDUAL AND CORPORATE INCOME TAX 24
+CREDITS PURSUANT TO THE SCHEDULE PRESCRIBED IN SECTION 43-222.  THE COMMITTEE 25
+SHALL USE THE JOINT LEGISLATIVE BUDGET COMMITTEE STAFF AND MAY USE THE STAFF 26
+OF THE DEPARTMENT OF REVENUE AND LEGISLATIVE COUNCIL FOR ASSISTANCE. 27
+D.  AFTER COMPLETING THE REVIEW PROCESS, THE COMMITTEE SHALL DETERMINE 28
+WHETHER THE CREDIT SHOULD BE AMENDED OR REPEALED.  THE COMMITTEE SHALL REPORT 29
+ITS FINDINGS AND RECOMMENDATIONS TO THE PRESIDENT OF THE SENATE, THE SPEAKER 30
+OF THE HOUSE OF REPRESENTATIVES AND THE GOVERNOR BY DECEMBER 15 OF THE YEAR 31
+THAT THE COMMITTEE REVIEWS THE CREDIT.  32
+43-222.  Income tax credit review schedule 33
+EACH YEAR THE JOINT LEGISLATIVE INCOME TAX CREDIT REVIEW COMMITTEE 34
+SHALL REVIEW THE FOLLOWING INCOME TAX CREDITS:  35
+1.  IN 2002, SECTIONS 43-1076, 43-1077, 43-1078, 43-1079, 43-1080, 36
+43-1165, 43-1166, 43-1167 AND 43-1169. 37
+2.  IN 2003, SECTIONS 43-1074.01, 43-1081, 43-1085, 43-1168, 43-1170, 38
+43-1173 AND 43-1178. 39
+3.  IN 2004, SECTIONS 43-1081.01, 43-1083, 43-1084 AND 43-1170.01. 40
+4.  IN 2005, SECTIONS 43-1087, 43-1088, 43-1090.01, 43-1175 AND 41
+43-1177. 42
+5.  IN 2006, SECTIONS 43-1073, 43-1089, 43-1089.01, 43-1089.02, 43
+43-1090, 43-1176 AND 43-1181.  44
+43-223.  Requirements for new income tax credits established by 45
+the legislature  46
+
+H.B. 2186
+
+ANY NEW INDIVIDUAL OR CORPORATE INCOME TAX CREDIT THAT IS ENACTED BY 1
+THE LEGISLATURE SHALL INCLUDE IN ITS ENABLING LEGISLATION: 2
+1.  A SPECIFIC REVIEW YEAR FOR THE JOINT LEGISLATIVE INCOME TAX CREDIT 3
+REVIEW COMMITTEE TO REVIEW THE CREDIT.  THE SPECIFIC REVIEW YEAR SHALL BE THE 4
+FIFTH FULL CALENDAR YEAR FOLLOWING THE DATE THE CREDIT IS ENACTED. 5
+2.  A PURPOSE CLAUSE THAT EXPLAINS THE RATIONALE AND OBJECTIVE OF THE 6
+TAX CREDIT.  7
+Sec. 2.  Purpose 8
+A.  The legislature finds that there has been an increase in the number 9
+of individual and corporate income tax credits in this state and that the tax 10
+credits have been enacted without sufficient legislative oversight. 11
+Furthermore, the legislature finds that income tax credits should be 12
+continually reviewed and revised in response to the developing needs of the 13
+public and taxpayers.  In addition, the legislature finds that income tax 14
+credits are perpetuated without periodic and systematic reappraisal of their 15
+actual achievements as compared to their original objectives.  The 16
+legislature concludes that by establishing a system for study, review or 17
+continuation of such income tax credits, it will be in a better position to 18
+evaluate the need for the continued existence of current and future income 19
+tax credits of this state. 20
+B.  It is the intention of the legislature to establish an orderly 21
+schedule for the review of individual and corporate income tax credits.  The 22
+legislative review will enable the legislature to have the benefit of 23
+recommendations for the continuation or termination of income tax credits. 24
+Sec. 3.  New tax credits 25
+The legislature shall not enact any new income tax credits until the 26
+joint legislative income tax credit review committee has filed its first 27
+report pursuant to section 43-221 and section 43-222, paragraph 1, Arizona 28
+Revised Statutes, as added by this act. 29
+
+APPROVED BY THE GOVERNOR MAY 20, 2002.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 20, 2002.
