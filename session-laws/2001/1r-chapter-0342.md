@@ -1,0 +1,35 @@
+# 2001 Ariz. Sess. Laws, 1R, ch. 342 (HB2626): appropriation; emergency medical technicians
+
+Senate Engrossed House Bill
+
+State of Arizona
+House of Representatives
+Forty-fifth Legislature
+First Regular Session
+2001
+
+CHAPTER 342
+
+HOUSE BILL 2626
+
+AN ACT
+
+AMENDING TITLE 36, CHAPTER 4, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 36-412; RELATING TO NURSING CARE INSTITUTIONS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2626
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 36, chapter 4, article 1, Arizona Revised Statutes, 2
+is amended by adding section 36-412, to read: 3
+36-412.  Nursing care institutions; employment 4
+THE DEPARTMENT SHALL NOT ADOPT ANY RULE THAT PROHIBITS AN ADMINISTRATOR 5
+OF A NURSING CARE INSTITUTION FROM EMPLOYING A PERSON WHO IS SIXTEEN YEARS OF 6
+AGE OR OLDER, WHO PROVIDES DIRECT CARE TO RESIDENTS AND WHO OTHERWISE MEETS 7
+THE REQUIREMENTS OF SECTION 32-1645.  8
+
+APPROVED BY THE GOVERNOR MAY 4, 2001.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 4, 2001.
