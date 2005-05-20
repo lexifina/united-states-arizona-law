@@ -1,0 +1,42 @@
+# 2005 Ariz. Sess. Laws, 1R, ch. 285 (HB2592): illegal aliens; work centers; prohibition
+
+Conference Engrossed
+
+State of Arizona
+House of Representatives
+Forty-seventh Legislature
+First Regular Session
+2005
+
+CHAPTER 285
+
+HOUSE BILL 2592
+
+AN ACT
+
+AMENDING TITLE 9, CHAPTER 4, ARTICLE 8, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 9-500.24; AMENDING TITLE 11, CHAPTER 2, ARTICLE 4, ARIZONA REVISED
+STATUTES, BY ADDING SECTION 11-269.08; RELATING TO MUNICIPAL AND COUNTY
+POWERS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2592
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 9, chapter 4, article 8, Arizona Revised Statutes, is 2
+amended by adding section 9-500.24, to read: 3
+9-500.24.  Work centers; aliens; prohibition 4
+A CITY OR TOWN SHALL NOT CONSTRUCT OR MAINTAIN A WORK CENTER IF ANY 5
+PART OF THE CENTER IS TO FACILITATE THE KNOWING EMPLOYMENT OF AN ALIEN WHO IS 6
+NOT ENTITLED TO LAWFUL RESIDENCE IN THE UNITED STATES.  7
+Sec. 2.  Title 11, chapter 2, article 4, Arizona Revised Statutes, is 8
+amended by adding section 11-269.08, to read: 9
+11-269.08.  Work centers; aliens; prohibition 10
+A COUNTY SHALL NOT CONSTRUCT OR MAINTAIN A WORK CENTER IF ANY PART OF 11
+THE CENTER IS TO FACILITATE THE KNOWING EMPLOYMENT OF AN ALIEN WHO IS NOT 12
+ENTITLED TO LAWFUL RESIDENCE IN THE UNITED STATES.   13
+
+APPROVED BY THE GOVERNOR MAY 20, 2005.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 20, 2005.
