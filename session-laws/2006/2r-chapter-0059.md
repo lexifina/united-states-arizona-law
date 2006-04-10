@@ -1,0 +1,56 @@
+# 2006 Ariz. Sess. Laws, 2R, ch. 59 (HB2043): Arizona power authority; continuation
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-seventh Legislature
+Second Regular Session
+2006
+
+CHAPTER 59
+
+HOUSE BILL 2043
+
+AN ACT
+
+REPEALING SECTION 41-3006.04, ARIZONA REVISED STATUTES; AMENDING TITLE 41,
+CHAPTER 27, ARTICLE 2, ARIZONA REVISED STATUTES, BY ADDING SECTION
+41-3016.01; RELATING TO THE ARIZONA POWER AUTHORITY.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2043
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Repeal 2
+Section 41-3006.04, Arizona Revised Statutes, is repealed. 3
+Sec. 2.  Title 41, chapter 27, article 2, Arizona Revised Statutes, is 4
+amended by adding section 41-3016.01, to read: 5
+41-3016.01.  Arizona power authority; conditional termination 6
+July 1, 2016 7
+A.  THE ARIZONA POWER AUTHORITY TERMINATES ON JULY 1, 2016, AND TITLE 8
+30, CHAPTER 1, ARTICLE 1 IS REPEALED ON JANUARY 1, 2017, IF THE AUTHORITY: 9
+1.  HAS NO OUTSTANDING CONTRACTUAL OBLIGATIONS WITH THE UNITED STATES 10
+OR ANY UNITED STATES AGENCY. 11
+2.  HAS NO OUTSTANDING DEBTS OR OBLIGATIONS THAT WERE ISSUED TO FINANCE 12
+THE COST OF THE HOOVER POWER PLANT MODIFICATIONS PROJECT OR THE HOOVER POWER 13
+PLANT UPRATING PROJECT. 14
+3.  HAS OTHERWISE PROVIDED FOR PAYING OR RETIRING THESE DEBTS OR 15
+OBLIGATIONS. 16
+B.  IF ANY CONTRACTUAL DEBT OR OBLIGATION LISTED IN SUBSECTION A EXISTS 17
+AND NO SATISFACTORY PROVISION HAS BEEN MADE TO PAY OR RETIRE THE DEBT OR 18
+OBLIGATION, THE AUTHORITY, AND TITLE 30, CHAPTER 1, ARTICLE 1, SHALL CONTINUE 19
+IN EXISTENCE UNTIL THE DEBT OR OBLIGATION IS FULLY SATISFIED.  20
+Sec. 3.  Purpose  21
+Pursuant to section 41-2955, subsection B, Arizona Revised Statutes, 22
+the legislature continues the Arizona power authority to bargain for, take 23
+and receive electrical or other forms of energy and make these forms of 24
+energy available for the benefit of this state. 25
+Sec. 4.  Retroactivity 26
+Sections 1 and 2 of this act are effective retroactively to July 1, 27
+2006. 28
+
+APPROVED BY THE GOVERNOR APRIL 10, 2006.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 10, 2006.
