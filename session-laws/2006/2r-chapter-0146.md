@@ -1,0 +1,119 @@
+# 2006 Ariz. Sess. Laws, 2R, ch. 146 (SB1039): voyeurism; surreptitious viewing
+
+House Engrossed Senate Bill
+
+State of Arizona
+Senate
+Forty-seventh Legislature
+Second Regular Session
+2006
+
+CHAPTER 146
+
+SENATE BILL 1039
+
+AN ACT
+
+AMENDING TITLE 13, CHAPTER 14, ARIZONA REVISED STATUTES, BY ADDING SECTION
+13-1424; AMENDING SECTION 13-3019, ARIZONA REVISED STATUTES; RELATING TO
+SURREPTITIOUS PHOTOGRAPHING, VIDEOTAPING, FILMING, DIGITALLY RECORDING OR
+VIEWING.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1039
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 13, chapter 14, Arizona Revised Statutes, is amended 2
+by adding section 13-1424, to read: 3
+13-1424.  Voyeurism; classification 4
+A.  IT IS UNLAWFUL TO KNOWINGLY INVADE THE PRIVACY OF ANOTHER PERSON 5
+WITHOUT THE KNOWLEDGE OF THE OTHER PERSON FOR THE PURPOSE OF SEXUAL 6
+STIMULATION. 7
+B.  IT IS UNLAWFUL FOR A PERSON TO DISCLOSE, DISPLAY, DISTRIBUTE OR 8
+PUBLISH A PHOTOGRAPH, VIDEOTAPE, FILM OR DIGITAL RECORDING THAT IS MADE IN 9
+VIOLATION OF SUBSECTION A OF THIS SECTION WITHOUT THE CONSENT OR KNOWLEDGE OF 10
+THE PERSON DEPICTED. 11
+C.  FOR THE PURPOSES OF THIS SECTION, A PERSON'S PRIVACY IS INVADED IF 12
+BOTH OF THE FOLLOWING APPLY: 13
+1.  THE PERSON HAS A REASONABLE EXPECTATION THAT THE PERSON WILL NOT BE 14
+PHOTOGRAPHED, VIDEOTAPED, FILMED, DIGITALLY RECORDED OR OTHERWISE VIEWED OR 15
+RECORDED. 16
+2.  THE PERSON IS PHOTOGRAPHED, VIDEOTAPED, FILMED, DIGITALLY RECORDED 17
+OR OTHERWISE VIEWED, WITH OR WITHOUT A DEVICE, EITHER: 18
+(a)  WHILE THE PERSON IS IN A STATE OF UNDRESS OR PARTIAL DRESS. 19
+(b)  WHILE THE PERSON IS ENGAGED IN SEXUAL INTERCOURSE OR SEXUAL 20
+CONTACT. 21
+(c)  WHILE THE PERSON IS URINATING OR DEFECATING. 22
+(d)  IN A MANNER THAT DIRECTLY OR INDIRECTLY CAPTURES OR ALLOWS THE 23
+VIEWING OF THE PERSON'S GENITALIA, BUTTOCK OR FEMALE BREAST, WHETHER CLOTHED 24
+OR UNCLOTHED, THAT IS NOT OTHERWISE VISIBLE TO THE PUBLIC. 25
+D.  THIS SECTION DOES NOT APPLY TO ANY OF THE FOLLOWING: 26
+1.  PHOTOGRAPHING, VIDEOTAPING, FILMING OR DIGITALLY RECORDING FOR 27
+SECURITY PURPOSES IF NOTICE OF THE USE OF THE PHOTOGRAPHING, VIDEOTAPING, 28
+FILMING OR DIGITAL RECORDING EQUIPMENT IS CLEARLY POSTED IN THE LOCATION AND 29
+THE LOCATION IS ONE IN WHICH THE PERSON HAS A REASONABLE EXPECTATION OF 30
+PRIVACY. 31
+2.  PHOTOGRAPHING, VIDEOTAPING, FILMING OR DIGITALLY RECORDING BY 32
+CORRECTIONAL OFFICIALS FOR SECURITY REASONS OR IN CONNECTION WITH THE 33
+INVESTIGATION OF ALLEGED MISCONDUCT OF PERSONS ON THE PREMISES OF A JAIL OR 34
+PRISON. 35
+3.  PHOTOGRAPHING, VIDEOTAPING, FILMING OR DIGITALLY RECORDING BY LAW 36
+ENFORCEMENT OFFICERS PURSUANT TO AN INVESTIGATION, WHICH IS OTHERWISE LAWFUL. 37
+4.  THE USE OF A CHILD MONITORING DEVICE AS DEFINED IN SECTION 13-3001. 38
+E.  A VIOLATION OF SUBSECTION A OR B OF THIS SECTION IS A CLASS 5 39
+FELONY, EXCEPT THAT A VIOLATION OF SUBSECTION B OF THIS SECTION IS A CLASS 4 40
+FELONY IF THE PERSON DEPICTED IS RECOGNIZABLE.  41
+
+S.B. 1039
+
+Sec. 2.  Section 13-3019, Arizona Revised Statutes, is amended to read: 1
+13-3019.  Surreptitious photographing, videotaping, filming or 2
+digitally recording or viewing; exemptions; 3
+classification; definitions 4
+A.  It is unlawful for any person to knowingly photograph, videotape, 5
+film, digitally record or by any other means use a device to secretly view or 6
+record, WITH OR WITHOUT A DEVICE,  another person without that person's 7
+consent under both EITHER of the following circumstances: 8
+1.  In a restroom, bathroom, locker room, bedroom or other location 9
+where the person has a reasonable expectation of privacy.   10
+2.  While AND the person is urinating, defecating, dressing, 11
+undressing, nude or involved in sexual intercourse or sexual contact. 12
+2.  IN A MANNER THAT DIRECTLY OR INDIRECTLY CAPTURES OR ALLOWS THE 13
+VIEWING OF THE PERSON'S GENITALIA, BUTTOCK OR FEMALE BREAST, WHETHER CLOTHED 14
+OR UNCLOTHED, THAT IS NOT OTHERWISE VISIBLE TO THE PUBLIC. 15
+B.  It is unlawful to disclose, display, distribute or publish a 16
+photograph, videotape, film or digital recording made in violation of 17
+subsection A of this section without the consent OR KNOWLEDGE of the person 18
+depicted. 19
+C.  This section does not apply to: 20
+1.  Photographing, videotaping, filming or digitally recording for 21
+security purposes where IF notice of the use of photographing, videotaping, 22
+filming or digital recording equipment is clearly posted in the location AND 23
+THE LOCATION IS ONE IN WHICH THE PERSON HAS A REASONABLE EXPECTATION OF 24
+PRIVACY. 25
+2.  Photographing, videotaping, filming or digitally recording by 26
+correctional officials for security reasons or in connection with the 27
+investigation of alleged misconduct of persons on the premises of a jail or 28
+prison. 29
+3.  Photographing, videotaping, filming or digitally recording by law 30
+enforcement officers pursuant to an investigation, which is otherwise lawful. 31
+4.  The use of a child monitoring device as defined in section 13-3001. 32
+D.  A violation of subsection A or B of this section is a class 5 33
+felony. 34
+E.  NOTWITHSTANDING SUBSECTION D OF THIS SECTION, A VIOLATION OF 35
+SUBSECTION A OR B OF THIS SECTION THAT DOES NOT INVOLVE THE USE OF A DEVICE 36
+IS A CLASS 6 FELONY, EXCEPT THAT A SECOND OR SUBSEQUENT VIOLATION OF 37
+SUBSECTION A OR B OF THIS SECTION THAT DOES NOT INVOLVE THE USE OF A DEVICE 38
+IS A CLASS 5 FELONY. 39
+F.  NOTWITHSTANDING SUBSECTION D OF THIS SECTION, A VIOLATION OF 40
+SUBSECTION B OF THIS SECTION IS A CLASS 4 FELONY IF THE PERSON DEPICTED IS 41
+RECOGNIZABLE. 42
+E.  G.  For the purposes of this section, "sexual contact" and "sexual 43
+intercourse" have the same meanings prescribed in section 13-1401.  44
+
+S.B. 1039
+
+APPROVED BY THE GOVERNOR APRIL 17, 2006.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 17, 2006.
