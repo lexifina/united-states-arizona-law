@@ -1,0 +1,157 @@
+# 2006 Ariz. Sess. Laws, 2R, ch. 185 (SB1402): sales representative contracts
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Forty-seventh Legislature
+Second Regular Session
+2006
+
+CHAPTER 185
+
+SENATE BILL 1402
+
+AN ACT
+
+AMENDING SECTIONS 44-1798, 44-1798.01 AND 44-1798.02, ARIZONA REVISED
+STATUTES; REPEALING SECTION 44-1798.03, ARIZONA REVISED STATUTES; AMENDING
+TITLE 44, CHAPTER 11, ARTICLE 15, ARIZONA REVISED STATUTES, BY ADDING A NEW
+SECTION 44-1798.03 AND SECTIONS 44-1798.04 AND 44-1798.05; RELATING TO SALES
+REPRESENTATIVE CONTRACTS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1402
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 44-1798, Arizona Revised Statutes, is amended to 2
+read: 3
+44-1798.  Definitions; exemption 4
+In this article, unless the context otherwise requires: 5
+1.  "Commission" means: 6
+(a)  Compensation accruing to a sales representative for payment by a 7
+principal, which was earned through the last day on which services were 8
+performed by the sales representative, the rate of which is expressed as a 9
+percentage of the dollar amount of orders or sales. 10
+(b)  ANY OTHER METHOD OF COMPENSATION AGREED TO BETWEEN A SALES 11
+REPRESENTATIVE AND A PRINCIPAL, INCLUDING FEES FOR SERVICES AND RETAINERS. 12
+2.  "Principal" means a person who does not have a permanent or fixed 13
+place of business in this state and who does all of the following: 14
+(a)  Engages in the business of manufacturing, producing, importing , 15
+SELLING or distributing a product.  OR SERVICE. 16
+(b)  Uses sales representatives to solicit orders for the product  OR 17
+SERVICE. 18
+(c)  Compensates the sales representative in whole or part by 19
+commission. 20
+3.  "Sales representative": 21
+(a)  Means a person who contracts DOES BOTH OF THE FOLLOWING: 22
+(i)  ESTABLISHES A BUSINESS RELATIONSHIP with a principal to solicit 23
+wholesale orders from retailers rather than consumers and who is ORDERS FOR 24
+PRODUCTS OR SERVICES. 25
+(ii)  IS compensated, IN WHOLE OR IN PART, by commission only. 26
+(b)  Sales representative does not include  IS NOT AN EMPLOYEE OR a 27
+person who places orders or purchases for his ON THE PERSON'S own account or 28
+for resale or a person who is an employee of a principal. 29
+4.  "Termination" means the end of services performed by THE BUSINESS 30
+RELATIONSHIP BETWEEN the sales representative for the principal, including 31
+any action that concludes the relationship of the parties AND THE PRINCIPAL, 32
+WHETHER BY AGREEMENT, BY EXPIRATION OF TIME OR BY EXERCISE OF A RIGHT OF 33
+TERMINATION BY EITHER PARTY.  34
+Sec. 2.  Section 44-1798.01, Arizona Revised Statutes, is amended to 35
+read: 36
+44-1798.01.  Sales representative contract 37
+A.  At the request of either party, The sales representative and the 38
+principal shall enter into a written contract.  THE CONTRACT SHALL SET FORTH 39
+THE METHOD BY WHICH THE SALES REPRESENTATIVE'S COMMISSION IS TO BE COMPUTED 40
+AND PAID. 41
+
+S.B. 1402
+
+B.  The principal shall provide each sales representative with a signed 1
+copy of the contract.  The principal shall obtain a signed receipt for the 2
+contract from each sales representative.  3
+Sec. 3.  Section 44-1798.02, Arizona Revised Statutes, is amended to 4
+read: 5
+44-1798.02.  Termination of sales representative contract; 6
+payment of earned commissions 7
+A.  If an agreement of services is terminated for any reason BOTH OF 8
+THE FOLLOWING APPLY: ,  9
+1.  All the commissions and wages earned and unpaid  DUE through the 10
+time of termination are due SHALL BE PAID TO THE SALES REPRESENTATIVE within 11
+a period of not to exceed thirty days after termination. 12
+2.  ALL THE COMMISSIONS THAT BECOME DUE AFTER THE EFFECTIVE DATE OF 13
+TERMINATION SHALL BE PAID TO THE SALES REPRESENTATIVE WITHIN FOURTEEN DAYS 14
+AFTER THEY BECOME DUE. 15
+B.  THE PRINCIPAL SHALL PAY THE SALES REPRESENTATIVE ALL COMMISSIONS 16
+DUE WHILE THE BUSINESS RELATIONSHIP IS IN EFFECT IN ACCORDANCE WITH THE 17
+AGREEMENT BETWEEN THE PARTIES. 18
+B.  C.  A principal who fails to comply with subsection SUBSECTIONS A 19
+AND B of this section is liable to the sales representative for damages 20
+sustained by IN THE AMOUNT OF THREE TIMES THE SUM OF THE UNPAID COMMISSIONS 21
+OWED TO the sales representative and the cost of suit, including reasonable 22
+attorney fees. 23
+C.  This section does not invalidate or restrict any other right or 24
+remedy available to a sales representative or preclude a sales representative 25
+from seeking to recover in one action on all claims against a principal.  26
+D.  THE PREVAILING PARTY IN AN ACTION BROUGHT UNDER THIS SECTION IS 27
+ENTITLED TO THE COST OF THE SUIT, INCLUDING REASONABLE ATTORNEY FEES. 28
+E.  COMMISSIONS SHALL BE PAID AT THE USUAL PLACE OF PAYMENT UNLESS THE 29
+SALES REPRESENTATIVE REQUESTS THAT THE COMMISSIONS BE SENT BY REGISTERED 30
+MAIL.  IF, IN ACCORDANCE WITH A REQUEST BY THE SALES REPRESENTATIVE, THE 31
+SALES REPRESENTATIVE'S COMMISSIONS ARE SENT BY MAIL, THE COMMISSIONS ARE 32
+DEEMED TO HAVE BEEN PAID AS OF THE DATE OF THE REGISTERED POSTMARK ON THE 33
+ENVELOPE. 34
+F.  UNLESS PAYMENT IS MADE PURSUANT TO A BINDING AND FINAL WRITTEN 35
+SETTLEMENT AGREEMENT AND RELEASE, THE ACCEPTANCE BY A SALES REPRESENTATIVE OF 36
+A COMMISSION PAYMENT FROM THE PRINCIPAL DOES NOT CONSTITUTE A RELEASE AS TO 37
+THE BALANCE OF ANY COMMISSIONS CLAIMED DUE.  A FULL RELEASE OF ALL COMMISSION 38
+CLAIMS THAT IS REQUIRED BY A PRINCIPAL AS A CONDITION TO A PARTIAL COMMISSION 39
+PAYMENT IS NULL AND VOID.  40
+Sec. 4.  Repeal 41
+Section 44-1798.03, Arizona Revised Statutes, is repealed. 42
+
+S.B. 1402
+
+Sec. 5.  Title 44, chapter 11, article 15, Arizona Revised Statutes, is 1
+amended by adding a new section 44-1798.03 and sections 44-1798.04 and 2
+44-1798.05, to read: 3
+44-1798.03.  Revocable offers of commission 4
+IF A PRINCIPAL MAKES A REVOCABLE OFFER OF A COMMISSION TO A SALES 5
+REPRESENTATIVE, THE SALES REPRESENTATIVE IS ENTITLED TO THE COMMISSION AGREED 6
+ON IF ALL OF THE FOLLOWING APPLY: 7
+1.  THE PRINCIPAL REVOKES THE OFFER OF COMMISSION AND THE SALES 8
+REPRESENTATIVE ESTABLISHES THAT THE REVOCATION WAS FOR A PURPOSE OF AVOIDING 9
+PAYMENT OF THE COMMISSION. 10
+2.  THE REVOCATION OCCURS AFTER THE PRINCIPAL HAS OBTAINED AN ORDER FOR 11
+THE PRINCIPAL'S PRODUCT OR SERVICE THROUGH THE EFFORTS OF THE SALES 12
+REPRESENTATIVE. 13
+3.  THE PRINCIPAL'S PRODUCT OR SERVICE THAT IS THE SUBJECT OF THE ORDER 14
+IS PROVIDED TO AND PAID FOR BY A CUSTOMER.  15
+44-1798.04.  Jurisdiction; no waiver; election of remedies 16
+A PRINCIPAL WHO ESTABLISHES A BUSINESS RELATIONSHIP WITH A SALES 17
+REPRESENTATIVE TO SOLICIT ORDERS FOR PRODUCTS OR SERVICES IN THIS STATE IS 18
+DOING BUSINESS IN THIS STATE FOR PURPOSES OF JURISDICTION.  A PROVISION IN A 19
+CONTRACT BETWEEN A SALES REPRESENTATIVE AND A PRINCIPAL THAT PURPORTS TO 20
+WAIVE A PROVISION OF THIS ARTICLE BY AN EXPRESS WAIVER OR A CONTRACT SUBJECT 21
+TO THE LAWS OF ANOTHER STATE IS VOID.  THIS SECTION DOES NOT INVALIDATE OR 22
+RESTRICT ANY OTHER RIGHT OR REMEDY AVAILABLE TO A SALES REPRESENTATIVE OR 23
+PRECLUDE A SALES REPRESENTATIVE FROM SEEKING TO RECOVER IN ONE ACTION ON ALL 24
+CLAIMS AGAINST A PRINCIPAL.  25
+44-1798.05.  Applicability 26
+THIS ARTICLE DOES NOT APPLY TO ANY OF THE FOLLOWING:  27
+1.  AN INDIVIDUAL OR BUSINESS ENTITY ENGAGED IN PROVIDING INSURANCE 28
+PURSUANT TO TITLE 20. 29
+2.  A BANK, TRUST COMPANY, SAVINGS AND LOAN ASSOCIATION, CREDIT UNION, 30
+CONSUMER LENDER OR FINANCIAL INSTITUTION ORGANIZED, CHARTERED OR HOLDING A 31
+LICENSE OR AUTHORIZATION CERTIFICATE UNDER THE LAW OF THIS STATE, ANY OTHER 32
+STATE, THE UNITED STATES OR THE PARENT, SUBSIDIARY OR AFFILIATE OF SUCH 33
+ENTITY.  34
+3.  A PERSON WHO HOLDS A REAL ESTATE SALESPERSON’S LICENSE PURSUANT TO 35
+TITLE 32, CHAPTER 20 AND WHO HAS A CLAIM FOR PAYMENT OF A REAL ESTATE 36
+COMMISSION OR COMPENSATION AGAINST THE REAL ESTATE BROKER WITH WHOM SUCH REAL 37
+ESTATE SALESPERSON IS AFFILIATED.  38
+
+APPROVED BY THE GOVERNOR APRIL 21, 2006.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 21, 2006.
