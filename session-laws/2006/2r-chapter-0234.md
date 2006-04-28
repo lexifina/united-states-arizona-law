@@ -1,0 +1,138 @@
+# 2006 Ariz. Sess. Laws, 2R, ch. 234 (HB2440): clean up of victims' rights
+
+Senate Engrossed House Bill
+
+State of Arizona
+House of Representatives
+Forty-seventh Legislature
+Second Regular Session
+2006
+
+CHAPTER 234
+
+HOUSE BILL 2440
+
+AN ACT
+
+AMENDING TITLE 12, CHAPTER 6, ARIZONA REVISED STATUTES, BY ADDING ARTICLE 15;
+RELATING TO LAWSUITS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2440
+
+Be it enacted by the Legislature of the State of Arizona:  1
+Section 1.  Title 12, chapter 6, Arizona Revised Statutes, is amended 2
+by adding article 15, to read: 3
+ARTICLE 15.  PUBLIC PARTICIPATION IN GOVERNMENT 4
+12-751.  Definitions 5
+IN THIS ARTICLE, UNLESS THE CONTEXT OTHERWISE REQUIRES: 6
+1.  "EXERCISE OF THE RIGHT OF PETITION" MEANS ANY WRITTEN OR ORAL 7
+STATEMENT THAT FALLS WITHIN THE CONSTITUTIONAL PROTECTION OF FREE SPEECH AND 8
+THAT IS MADE AS PART OF AN INITIATIVE, REFERENDUM OR RECALL EFFORT OR THAT IS 9
+ALL OF THE FOLLOWING: 10
+(a)  MADE BEFORE OR SUBMITTED TO A LEGISLATIVE OR EXECUTIVE BODY OR ANY 11
+OTHER GOVERNMENTAL PROCEEDING. 12
+(b)  MADE IN CONNECTION WITH AN ISSUE THAT IS UNDER CONSIDERATION OR 13
+REVIEW BY A LEGISLATIVE OR EXECUTIVE BODY OR ANY OTHER GOVERNMENTAL 14
+PROCEEDING. 15
+(c)  MADE FOR THE PURPOSE OF INFLUENCING A GOVERNMENTAL ACTION, 16
+DECISION OR RESULT. 17
+2.  "GOVERNMENTAL PROCEEDING" MEANS ANY PROCEEDING, OTHER THAN A 18
+JUDICIAL PROCEEDING, BY AN OFFICER, OFFICIAL OR BODY OF THIS STATE AND ANY 19
+POLITICAL SUBDIVISION OF THIS STATE, INCLUDING BOARDS AND COMMISSIONS, OR BY 20
+AN OFFICER, OFFICIAL OR BODY OF THE FEDERAL GOVERNMENT. 21
+3.  "LEGAL ACTION" MEANS ANY ACTION, CLAIM, CROSS-CLAIM OR COUNTERCLAIM 22
+FOR DAMAGES THAT IS BASED ON THE DEFENDANT'S EXERCISE OF THE RIGHT OF 23
+PETITION.  24
+12-752.  Strategic lawsuits against public participation; motion 25
+to dismiss 26
+A.  IN ANY LEGAL ACTION THAT INVOLVES A PARTY'S EXERCISE OF THE RIGHT 27
+OF PETITION, THE DEFENDING PARTY MAY FILE A MOTION TO DISMISS THE ACTION 28
+UNDER THIS SECTION.  WHEN POSSIBLE, THE COURT SHALL GIVE CALENDAR PREFERENCE 29
+TO AN ACTION THAT IS BROUGHT UNDER THIS SUBSECTION AND SHALL CONDUCT AN 30
+EXPEDITED HEARING AFTER THE MOTION IS FILED WITH THE COURT AND NOTICE OF THE 31
+MOTION HAS BEEN SERVED AS PROVIDED BY COURT RULE. 32
+B.  THE COURT SHALL GRANT THE MOTION UNLESS THE PARTY AGAINST WHOM THE 33
+MOTION IS MADE SHOWS THAT THE MOVING PARTY'S EXERCISE OF THE RIGHT OF 34
+PETITION DID NOT CONTAIN ANY REASONABLE FACTUAL SUPPORT OR ANY ARGUABLE BASIS 35
+IN LAW AND THAT THE MOVING PARTY'S ACTS CAUSED ACTUAL COMPENSABLE INJURY TO 36
+THE RESPONDING PARTY.  IN MAKING ITS DETERMINATION, THE COURT SHALL CONSIDER 37
+THE PLEADINGS AND SUPPORTING AND OPPOSING AFFIDAVITS STATING FACTS ON WHICH 38
+THE LIABILITY OR DEFENSE IS BASED.  AT THE REQUEST OF THE MOVING PARTY, THE 39
+COURT SHALL MAKE FINDINGS WHETHER THE LAWSUIT WAS BROUGHT TO DETER OR PREVENT 40
+THE MOVING PARTY FROM EXERCISING CONSTITUTIONAL RIGHTS AND IS THEREBY BROUGHT 41
+FOR AN IMPROPER PURPOSE, INCLUDING TO HARASS OR TO CAUSE UNNECESSARY DELAY OR 42
+NEEDLESS INCREASE IN THE COST OF LITIGATION.  IF THE COURT FINDS THAT THE 43
+LAWSUIT WAS BROUGHT TO DETER OR PREVENT THE EXERCISE OF CONSTITUTIONAL RIGHTS 44
+OR OTHERWISE BROUGHT FOR AN IMPROPER PURPOSE, THE MOVING PARTY IS ENCOURAGED 45
+TO PURSUE ADDITIONAL SANCTIONS AS PROVIDED BY COURT RULE. 46
+
+H.B. 2440
+
+C.  THE MOTION TO DISMISS MAY BE FILED WITHIN NINETY DAYS AFTER THE 1
+SERVICE OF THE COMPLAINT OR, IN THE COURT'S DISCRETION, AT ANY LATER TIME ON 2
+TERMS THAT THE COURT DEEMS PROPER. 3
+D.  IF THE COURT GRANTS THE MOTION TO DISMISS, THE COURT SHALL AWARD 4
+THE MOVING PARTY COSTS AND REASONABLE ATTORNEY FEES, INCLUDING THOSE INCURRED 5
+FOR THE MOTION.  IF THE COURT FINDS THAT A MOTION TO DISMISS IS FRIVOLOUS OR 6
+SOLELY INTENDED TO DELAY, THE COURT SHALL AWARD COSTS AND REASONABLE ATTORNEY 7
+FEES TO THE PREVAILING PARTY ON THE MOTION.  FOR THE PURPOSES OF THIS 8
+SUBSECTION, "COSTS" MEANS ALL COSTS THAT ARE REASONABLY INCURRED IN 9
+CONNECTION WITH A MOTION TO DISMISS PURSUANT TO THIS SECTION AND INCLUDES 10
+FILING FEES, RECORD PREPARATION AND DOCUMENT COPYING FEES, DOCUMENTED TIME 11
+AWAY FROM EMPLOYMENT TO CONFER WITH COUNSEL OR ATTEND CASE RELATED 12
+PROCEEDINGS, EXPERT WITNESS FEES, TRAVEL EXPENSES AND ANY OTHER COSTS THAT 13
+THE COURT DEEMS APPROPRIATE. 14
+E.  THIS ARTICLE DOES NOT: 15
+1.  AFFECT, LIMIT OR PRECLUDE THE RIGHT OF THE MOVING PARTY TO ANY 16
+REMEDY OTHERWISE AUTHORIZED BY LAW. 17
+2.  APPLY TO AN ENFORCEMENT ACTION THAT IS BROUGHT IN THE NAME OF THIS 18
+STATE OR A POLITICAL SUBDIVISION OF THIS STATE. 19
+3.  CREATE ANY PRIVILEGES OR IMMUNITIES OR OTHERWISE AFFECT, LIMIT OR 20
+PRECLUDE ANY PRIVILEGES OR IMMUNITIES AUTHORIZED BY LAW. 21
+4.  LIMIT OR PRECLUDE A LEGISLATIVE OR EXECUTIVE BODY OR A PUBLIC 22
+AGENCY FROM ENFORCING THE RULES OF PROCEDURE AND RULES OF ORDER OF THE BODY 23
+OR AGENCY.  24
+Sec. 2.  Legislative findings and declarations 25
+A.  It is the policy of this state that the rights of citizens and 26
+organizations under the constitutions of the United States and this state to 27
+be involved and participate freely in the process of government shall be 28
+encouraged and safeguarded with great diligence.  The information, reports, 29
+opinions, claims, arguments and other expressions that are provided by 30
+citizens and organizations are vital to effective law enforcement, the 31
+operation of government, the making of public policy and decisions and the 32
+continuation of representative democracy.  The laws, courts and other 33
+agencies of this state and its political subdivisions shall provide the 34
+utmost protection for the free exercise of these petition, speech and 35
+association rights. 36
+B.  The legislature finds that civil actions have been filed against 37
+citizens and organizations of this state as the result of the valid exercise 38
+of their constitutional rights of petition, speech and association.  The 39
+threat of strategic lawsuits against public participation, personal liability 40
+and burdensome litigation costs significantly chill and diminish citizen 41
+participation in government, voluntary public service and the exercise of 42
+these important constitutional rights.  The threat of strategic lawsuits 43
+against public participation further deprives government bodies of the free 44
+flow of ideas, information and opinions that are essential to carrying out 45
+their functions.  This abuse of the judicial process can and has been used as 46
+
+H.B. 2440
+
+a means of intimidating, harassing or punishing citizens and organizations 1
+for involving themselves in public affairs. 2
+C.  It is in the public interest and it is the purpose of this article 3
+to strike a balance between the rights of persons to file lawsuits for injury 4
+and the constitutional rights of persons of petition, speech and association, 5
+to protect and encourage public participation in government to the maximum 6
+extent allowed by law, to establish an efficient process for identification 7
+and adjudication of strategic lawsuits against public participation and to 8
+provide for costs and attorney fees. 9
+Sec. 3.  Emergency 10
+This act is an emergency measure that is necessary to preserve the 11
+public peace, health or safety and is operative immediately as provided by 12
+law. 13
+
+APPROVED BY THE GOVERNOR APRIL 28, 2006.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 28, 2006.
