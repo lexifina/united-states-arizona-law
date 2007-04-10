@@ -1,0 +1,36 @@
+# 2007 Ariz. Sess. Laws, 1R, ch. 8 (HB2091): parcel splits; annexations; taxing districts
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-eighth Legislature
+First Regular Session
+2007
+
+CHAPTER 8
+
+HOUSE BILL 2091
+
+AN ACT
+
+AMENDING TITLE 48, CHAPTER 1, ARTICLE 11, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 48-272; RELATING TO REAL PROPERTY PARCEL BOUNDARIES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2091
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 48, chapter 1, article 11, Arizona Revised Statutes, 2
+is amended by adding section 48-272, to read: 3
+48-272.  Special district boundary requirements; parcel splits 4
+prohibited 5
+A SPECIAL TAXING DISTRICT ORGANIZED PURSUANT TO THIS TITLE THAT IS 6
+SUBMITTING PROPOSED DISTRICT BOUNDARIES AFTER NOVEMBER 1, 2007 SHALL INCLUDE 7
+ONLY ENTIRE PARCELS OF REAL PROPERTY WITHIN ITS PROPOSED BOUNDARIES AS 8
+DETERMINED BY THE COUNTY ASSESSOR AND SHALL NOT SPLIT PARCELS.  9
+
+APPROVED BY THE GOVERNOR APRIL 10, 2007.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 11, 2007.
