@@ -1,0 +1,180 @@
+# 2008 Ariz. Sess. Laws, 2R, ch. 241 (HB2615): solar energy systems; permits
+
+Senate Engrossed House Bill
+
+State of Arizona
+House of Representatives
+Forty-eighth Legislature
+Second Regular Session
+2008
+
+CHAPTER 241
+
+HOUSE BILL 2615
+
+AN ACT
+
+AMENDING TITLE 9, CHAPTER 4, ARTICLE 6.4, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 9-468; AMENDING TITLE 11, CHAPTER 2, ARTICLE 9, ARIZONA REVISED
+STATUTES, BY ADDING SECTION 11-323; RELATING TO SOLAR CONSTRUCTION.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2615
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 9, chapter 4, article 6.4, Arizona Revised Statutes, 2
+is amended by adding section 9-468, to read: 3
+9-468.  Solar construction permits; standards 4
+A.  MUNICIPALITIES SHALL ADOPT THE FOLLOWING STANDARDS FOR ISSUING 5
+PERMITS FOR THE USE OF CERTAIN SOLAR ENERGY DEVICES: 6
+1.  FOR CONSTRUCTION WITH SOLAR PHOTOVOLTAIC SYSTEMS THAT ARE INTENDED 7
+TO CONNECT TO A UTILITY SYSTEM, THE FOLLOWING APPLY: 8
+(a)  THE LOCATION OF THE PHOTOVOLTAIC SYSTEM INSTALLATION SHALL BE 9
+INDICATED ON THE CONSTRUCTION PLANS, INCLUDING THE ROOF PLAN AND ELEVATION. 10
+(b)  PHOTOVOLTAIC PANEL MOUNTING DETAILS SHALL BE INCLUDED IN THE 11
+INSTALLATION PLANS. 12
+(c)  THE ELECTRICAL DIAGRAMS SHALL INCLUDE ONE-LINE AND THREE-LINE 13
+DIAGRAMS. 14
+(d)  FOR DIRECT CURRENT TO ALTERNATING CURRENT CONVERSIONS, THE CUT 15
+SHEET AND LISTINGS FOR INVERTERS SHALL BE INCLUDED IN THE PLANS. 16
+(e)  A MUNICIPALITY SHALL NOT REQUIRE A STAMP FROM A PROFESSIONAL 17
+ENGINEER FOR A SOLAR PHOTOVOLTAIC SYSTEM UNLESS AN ENGINEERING STAMP IS 18
+DEEMED NECESSARY.  IF AN ENGINEERING STAMP IS DEEMED NECESSARY, THE 19
+MUNICIPALITY SHALL PROVIDE THE PERMITTEE A WRITTEN EXPLANATION OF WHY THE 20
+ENGINEERING STAMP IS NECESSARY. 21
+2.  FOR SOLAR WATER HEATING SYSTEMS, THE FOLLOWING APPLY: 22
+(a)  THE LOCATION OF THE SOLAR PANEL SYSTEM SHALL BE INDICATED ON THE 23
+CONSTRUCTION PLANS, INCLUDING THE ROOF PLAN AND ELEVATION, AND SHALL INCLUDE 24
+MOUNTING DETAILS FOR PANEL INSTALLATION. 25
+(b)  CONSTRUCTION PLAN NOTES SHALL INCLUDE A REQUIREMENT THAT SOLAR 26
+WATER HEATING EQUIPMENT BE INSTALLED IN COMPLIANCE WITH APPLICABLE PLUMBING 27
+CODES AND AS PRESCRIBED BY A SOLAR RATING AND CERTIFICATION CORPORATION AND 28
+ANY GUIDELINES ADOPTED BY THIS STATE. 29
+(c)  A MUNICIPALITY SHALL NOT REQUIRE A STAMP FROM A PROFESSIONAL 30
+ENGINEER FOR A SINGLE FAMILY SOLAR WATER HEATING SYSTEM UNLESS AN ENGINEERING 31
+STAMP IS DEEMED NECESSARY.  IF AN ENGINEERING STAMP IS DEEMED NECESSARY, THE 32
+MUNICIPALITY SHALL PROVIDE THE PERMITTEE A WRITTEN EXPLANATION OF WHY THE 33
+ENGINEERING STAMP IS NECESSARY. 34
+B.  ANY BUILDING OR PERMIT FEE OR CHARGE ASSESSED BY A CITY OR TOWN FOR 35
+A BUILDING PERMIT FOR SOLAR CONSTRUCTION MUST BE ATTRIBUTABLE TO AND DEFRAY 36
+OR COVER THE EXPENSE OF THE SERVICE FOR WHICH THE FEE OR CHARGE IS ASSESSED. 37
+A FEE OR CHARGE SHALL NOT EXCEED THE ACTUAL COST OF ISSUING A PERMIT, AND A 38
+WRITTEN, ITEMIZED LIST OF THE INDIVIDUAL COSTS ASSOCIATED WITH THE PERMIT FEE 39
+SHALL BE PROVIDED AT THE REQUEST OF THE PERMITEE. 40
+C.  BEFORE ADOPTION OF A FEE FOR SERVICE OR AN ADDITIONAL OR SEPARATE 41
+CHARGE PURSUANT TO THIS SECTION, A CITY OR TOWN SHALL HOLD A PUBLIC HEARING 42
+ON THE ISSUE WITH AT LEAST FIFTEEN DAYS PUBLISHED NOTICE. 43
+
+H.B. 2615
+
+D.  THE METHOD BY WHICH A CITY OR TOWN ARRIVES AT AN ASSESSED PERMIT OR 1
+PLAN FEE MUST BE PUBLISHED AND MADE AVAILABLE TO THE PUBLIC.  2
+Sec. 2.  Title 11, chapter 2, article 9, Arizona Revised Statutes, is 3
+amended by adding section 11-323, to read: 4
+11-323.  Solar construction permits; standards 5
+A.  COUNTIES SHALL ADOPT THE FOLLOWING STANDARDS FOR ISSUING PERMITS 6
+FOR THE USE OF CERTAIN SOLAR ENERGY DEVICES: 7
+1.  FOR CONSTRUCTION WITH SOLAR PHOTOVOLTAIC SYSTEMS THAT ARE INTENDED 8
+TO CONNECT TO A UTILITY SYSTEM, THE FOLLOWING APPLY: 9
+(a)  THE LOCATION OF THE PHOTOVOLTAIC SYSTEM INSTALLATION SHALL BE 10
+INDICATED ON THE CONSTRUCTION PLANS, INCLUDING THE ROOF PLAN AND ELEVATION. 11
+(b)  PHOTOVOLTAIC PANEL MOUNTING DETAILS SHALL BE INCLUDED IN THE 12
+INSTALLATION PLANS. 13
+(c)  THE ELECTRICAL DIAGRAMS SHALL INCLUDE ONE-LINE AND THREE-LINE 14
+DIAGRAMS. 15
+(d)  FOR DIRECT CURRENT TO ALTERNATING CURRENT CONVERSIONS, THE CUT 16
+SHEET AND LISTINGS FOR INVERTERS SHALL BE INCLUDED IN THE PLANS. 17
+(e)  A COUNTY SHALL NOT REQUIRE A STAMP FROM A PROFESSIONAL ENGINEER 18
+FOR A SOLAR PHOTOVOLTAIC SYSTEM UNLESS AN ENGINEERING STAMP IS DEEMED 19
+NECESSARY.  IF AN ENGINEERING STAMP IS DEEMED NECESSARY, THE COUNTY SHALL 20
+PROVIDE THE PERMITTEE A WRITTEN EXPLANATION OF WHY THE ENGINEERING STAMP IS 21
+NECESSARY. 22
+2.  FOR SOLAR WATER HEATING SYSTEMS, THE FOLLOWING APPLY: 23
+(a)  THE LOCATION OF THE SOLAR PANEL SYSTEM SHALL BE INDICATED ON THE 24
+CONSTRUCTION PLANS, INCLUDING THE ROOF PLAN AND ELEVATION, AND SHALL INCLUDE 25
+MOUNTING DETAILS FOR PANEL INSTALLATION. 26
+(b)  CONSTRUCTION PLAN NOTES SHALL INCLUDE A REQUIREMENT THAT SOLAR 27
+WATER HEATING EQUIPMENT BE INSTALLED IN COMPLIANCE WITH APPLICABLE PLUMBING 28
+CODES AND AS PRESCRIBED BY A SOLAR RATING AND CERTIFICATION CORPORATION AND 29
+ANY GUIDELINES ADOPTED BY THIS STATE. 30
+(c)  A COUNTY SHALL NOT REQUIRE A STAMP FROM A PROFESSIONAL ENGINEER 31
+FOR A SINGLE FAMILY SOLAR WATER HEATING SYSTEM UNLESS AN ENGINEERING STAMP IS 32
+DEEMED NECESSARY.  IF AN ENGINEERING STAMP IS DEEMED NECESSARY, THE COUNTY 33
+SHALL PROVIDE THE PERMITTEE A WRITTEN EXPLANATION OF WHY THE ENGINEERING 34
+STAMP IS NECESSARY. 35
+B.  ANY BUILDING OR PERMIT FEE OR CHARGE ASSESSED BY A COUNTY FOR A 36
+BUILDING PERMIT FOR SOLAR CONSTRUCTION MUST BE ATTRIBUTABLE TO AND DEFRAY OR 37
+COVER THE EXPENSE OF THE SERVICE FOR WHICH THE FEE OR CHARGE IS ASSESSED.  A 38
+FEE OR CHARGE SHALL NOT EXCEED THE ACTUAL COST OF ISSUING A PERMIT, AND A 39
+WRITTEN, ITEMIZED LIST OF THE INDIVIDUAL COSTS ASSOCIATED WITH THE PERMIT FEE 40
+SHALL BE PROVIDED AT THE REQUEST OF THE PERMITEE. 41
+C.  BEFORE ADOPTION OF A FEE FOR SERVICE OR AN ADDITIONAL OR SEPARATE 42
+CHARGE PURSUANT TO THIS SECTION, A COUNTY SHALL HOLD A PUBLIC HEARING ON THE 43
+ISSUE WITH AT LEAST FIFTEEN DAYS PUBLISHED NOTICE. 44
+D.  THE METHOD BY WHICH A COUNTY ARRIVES AT AN ASSESSED PERMIT OR PLAN 45
+FEE MUST BE PUBLISHED AND MADE AVAILABLE TO THE PUBLIC.  46
+
+H.B. 2615
+
+Sec. 3.  Local government solar equipment permit process 1
+improvement study committee; purpose; membership; 2
+report 3
+A.  The local government solar equipment permit process improvement 4
+study committee is established consisting of the following members: 5
+1.  Three members of the house of representatives who are appointed by 6
+the speaker of the house of representatives, not more than two of whom are 7
+members of the same political party.  The speaker of the house of 8
+representatives shall designate one of these members to serve as 9
+cochairperson of the committee.  10
+2.  Three members of the senate who are appointed by the president of 11
+the senate, not more than two of whom are members of the same political 12
+party.  The president of the senate shall designate one of these members to 13
+serve as cochairperson of the committee.  14
+3.  Three members representing Arizona cities and towns who are 15
+appointed by the speaker of the house of representatives as follows:  16
+(a)  One member representing a city with a population of five hundred 17
+thousand or more persons. 18
+(b)  One member representing a city with a population of forty thousand 19
+or more but less than five hundred thousand persons. 20
+(c)  One member representing a city or town with a population less than 21
+forty thousand persons. 22
+4.  Three members representing Arizona counties who are appointed by 23
+the president of the senate as follows: 24
+(a)  One member representing a county with a population of one million 25
+or more persons.  26
+(b)  One member representing a county with a population of one hundred 27
+thousand or more but less than one million persons. 28
+(c)  One member representing a county with a population of less than 29
+one hundred thousand persons. 30
+5.  Two members representing the utility industry, one who is appointed 31
+by the president of the senate and one who is appointed by the speaker of the 32
+house of representatives.  33
+6.  Two members representing the solar energy industry, one who is 34
+appointed by the president of the senate and one who is appointed by the 35
+speaker of the house of representatives.  36
+7.  Two members representing the homebuilding industry, one who is 37
+appointed by the president of the senate and one who is appointed by the 38
+speaker of the house of representatives. 39
+B.  The committee shall collect information on and consider the 40
+following issues:  41
+1.  Best practices regarding local government permitting standards and 42
+permitting fees associated with solar energy features.  43
+2.  Removing barriers in the permitting and inspection process to 44
+successful development and use of solar energy.  45
+
+H.B. 2615
+
+C.  The committee shall submit a final report of its findings and 1
+recommendations to the governor, the president of the senate and the speaker 2
+of the house of representatives on or before December 31, 2009 and shall 3
+provide a copy of this report to the secretary of state and the director of 4
+the Arizona state library, archives and public records.  5
+Sec. 4.  Delayed repeal; study committee 6
+Section 3 of this act, relating to the local government solar equipment 7
+permit process improvement study committee, is repealed from and after 8
+September 30, 2010. 9
+
+APPROVED BY THE GOVERNOR MAY 23, 2008.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 23, 2008.
