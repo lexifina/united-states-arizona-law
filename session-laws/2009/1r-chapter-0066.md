@@ -1,0 +1,148 @@
+# 2009 Ariz. Sess. Laws, 1R, ch. 66 (SB1265): UCC; lost cashier's checks
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Forty-ninth Legislature
+First Regular Session
+2009
+
+CHAPTER 66
+
+SENATE BILL 1265
+
+AN ACT
+
+AMENDING SECTIONS 9-249 AND 11-634, ARIZONA REVISED STATUTES; AMENDING TITLE
+47, CHAPTER 3, ARTICLE 3, ARIZONA REVISED STATUTES, BY ADDING SECTION
+47-3312; RELATING TO NEGOTIABLE INSTRUMENTS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1265
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 9-249, Arizona Revised Statutes, is amended to 2
+read: 3
+9-249.  Warrants, substitute checks and vouchers; presentment; 4
+payment; registry; definitions 5
+A.  The treasurer of a city or town shall not pay any warrant, 6
+substitute check or voucher unless presented for payment by the person in 7
+whose favor it is drawn or the person's assignee, executor or 8
+administrator.  When a warrant, substitute check or voucher on the treasurer 9
+is properly presented for payment, the treasurer shall pay it and write or 10
+stamp on the face of it "paid" and the date of payment and shall sign it.  AN 11
+ELECTRONIC IMAGE OF THE ORIGINAL WARRANT PROVIDED BY OR MADE AVAILABLE BY THE 12
+SERVICING BANK IN A FORMAT APPROVED BY THE TREASURER OF A CITY OR TOWN SHALL 13
+BE DEEMED PROPERLY PRESENTED . If the treasurer cannot pay the warrant, 14
+substitute check or voucher for want of funds, the treasurer shall write or 15
+stamp on the face of it "not paid for want of funds" and the date of 16
+presentation and shall sign it, and, from that date until paid, the warrant, 17
+substitute check or voucher shall bear interest at a rate to be determined by 18
+the council, but in no case to exceed six per cent per year.  The city or 19
+town and the servicing bank shall agree upon the method of delivery of the 20
+warrant, substitute check or voucher. 21
+B.  The treasurer shall keep a registry of warrants, substitute checks 22
+and vouchers presented for payment. 23
+C.  For the purposes of this section ARTICLE: 24
+1.  "Substitute check" means a paper reproduction of an original 25
+warrant created from an electronic image of the original warrant that: 26
+(a)  Contains an image of the front and back of the original check. 27
+(b)  Bears a magnetic ink character recognition line containing all of 28
+the information in the magnetic ink character recognition line of the 29
+original check. 30
+(c)  Conforms in paper stock, dimension and otherwise with generally 31
+applicable industry standards for substitute checks. 32
+(d)  Is suitable for automated processing in the same manner as the 33
+original warrant. 34
+2.  "Warrant" means an original warrant or an electronic image of an 35
+original warrant from which a substitute check may be created.  36
+Sec. 2.  Section 11-634, Arizona Revised Statutes, is amended to read: 37
+11-634.  Payment of warrants and substitute checks; definitions  38
+A.  When the board of supervisors, the county superintendent of schools 39
+or a special district presents a warrant or substitute check for payment, the 40
+county treasurer shall pay it and make a charge against the appropriate 41
+account.  AN ELECTRONIC IMAGE OF THE ORIGINAL WARRANT PROVIDED BY OR MADE 42
+AVAILABLE BY THE SERVICING BANK IN A FORMAT APPROVED BY THE COUNTY TREASURER 43
+SHALL BE DEEMED PROPERLY PRESENTED. 44
+B.  For the purposes of this section, "substitute check" and "warrant" 45
+have the same meanings prescribed in section 9-249. 46
+
+S.B. 1265
+
+Sec. 3.  Title 47, chapter 3, article 3, Arizona Revised Statutes, is 1
+amended by adding section 47-3312, to read: 2
+47-3312.  Lost, destroyed or stolen cashier's check, teller's 3
+check or certified check 4
+A.   IN THIS SECTION: 5
+1.  "CHECK" MEANS A CASHIER'S CHECK, TELLER'S CHECK OR CERTIFIED CHECK. 6
+2.  "CLAIMANT" MEANS A PERSON WHO CLAIMS THE RIGHT TO RECEIVE THE 7
+AMOUNT OF A CASHIER'S CHECK, TELLER'S CHECK OR CERTIFIED CHECK THAT WAS LOST, 8
+DESTROYED OR STOLEN. 9
+3.  "DECLARATION OF LOSS" MEANS A WRITTEN STATEMENT, MADE UNDER PENALTY 10
+OF PERJURY, TO THE EFFECT THAT ALL OF THE FOLLOWING: 11
+(a)  THE DECLARER LOST POSSESSION OF A CHECK. 12
+(b)  THE DECLARER IS THE DRAWER OR PAYEE OF THE CHECK, IN THE CASE OF A 13
+CERTIFIED CHECK, OR THE REMITTER OR PAYEE OF THE CHECK, IN THE CASE OF A 14
+CASHIER'S CHECK OR TELLER'S CHECK. 15
+(c)  THE LOSS OF POSSESSION WAS NOT THE RESULT OF A TRANSFER BY THE 16
+DECLARER OR A LAWFUL SEIZURE. 17
+(d)  THE DECLARER CANNOT REASONABLY OBTAIN POSSESSION OF THE CHECK 18
+BECAUSE THE CHECK WAS DESTROYED, ITS WHEREABOUTS CANNOT BE DETERMINED OR IT 19
+IS IN THE WRONGFUL POSSESSION OF AN UNKNOWN PERSON OR A PERSON THAT CANNOT BE 20
+FOUND OR IS NOT AMENABLE TO SERVICE OF PROCESS. 21
+4.  "OBLIGATED BANK" MEANS THE ISSUER OF A CASHIER'S CHECK OR TELLER'S 22
+CHECK OR THE ACCEPTOR OF A CERTIFIED CHECK. 23
+B.  A CLAIMANT MAY ASSERT A CLAIM TO THE AMOUNT OF A CHECK BY A 24
+COMMUNICATION TO THE OBLIGATED BANK DESCRIBING THE CHECK WITH REASONABLE 25
+CERTAINTY AND REQUESTING PAYMENT OF THE AMOUNT OF THE CHECK, IF ALL OF THE 26
+FOLLOWING: 27
+1.  THE CLAIMANT IS THE DRAWER OR PAYEE OF A CERTIFIED CHECK OR THE 28
+REMITTER OR PAYEE OF A CASHIER'S CHECK OR TELLER'S CHECK. 29
+2.  THE COMMUNICATION CONTAINS OR IS ACCOMPANIED BY A DECLARATION OF 30
+LOSS OF THE CLAIMANT WITH RESPECT TO THE CHECK. 31
+3.  THE COMMUNICATION IS RECEIVED AT A TIME AND IN A MANNER AFFORDING 32
+THE BANK A REASONABLE TIME TO ACT ON IT BEFORE THE CHECK IS PAID. 33
+4.  THE CLAIMANT PROVIDES REASONABLE IDENTIFICATION IF REQUESTED BY THE 34
+OBLIGATED BANK. 35
+C.  DELIVERY OF A DECLARATION OF LOSS IS A WARRANTY OF THE TRUTH OF THE 36
+STATEMENTS MADE IN THE DECLARATION.  IF A CLAIM IS ASSERTED IN COMPLIANCE 37
+WITH SUBSECTION B OF THIS SECTION, THE FOLLOWING RULES APPLY: 38
+1.  THE CLAIM BECOMES ENFORCEABLE AT THE LATER OF EITHER OF THE 39
+FOLLOWING: 40
+(a)  THE TIME THE CLAIM IS ASSERTED. 41
+(b)  THE NINETIETH DAY FOLLOWING THE DATE OF THE CHECK, IN THE CASE OF 42
+A CASHIER'S CHECK OR TELLER'S CHECK, OR THE NINETIETH DAY FOLLOWING THE DATE 43
+OF THE ACCEPTANCE, IN THE CASE OF A CERTIFIED CHECK. 44
+2.  UNTIL THE CLAIM BECOMES ENFORCEABLE, IT HAS NO LEGAL EFFECT AND THE 45
+OBLIGATED BANK MAY PAY THE CHECK OR, IN THE CASE OF A TELLER'S CHECK, MAY 46
+
+S.B. 1265
+
+PERMIT THE DRAWEE TO PAY THE CHECK.  PAYMENT TO A PERSON ENTITLED TO ENFORCE 1
+THE CHECK DISCHARGES ALL LIABILITY OF THE OBLIGATED BANK WITH RESPECT TO THE 2
+CHECK. 3
+3.  IF THE CLAIM BECOMES ENFORCEABLE BEFORE THE CHECK IS PRESENTED FOR 4
+PAYMENT, THE OBLIGATED BANK IS NOT OBLIGED TO PAY THE CHECK. 5
+4.  WHEN THE CLAIM BECOMES ENFORCEABLE, THE OBLIGATED BANK BECOMES 6
+OBLIGED TO PAY THE AMOUNT OF THE CHECK TO THE CLAIMANT IF PAYMENT OF THE 7
+CHECK HAS NOT BEEN MADE TO A PERSON ENTITLED TO ENFORCE THE CHECK.  SUBJECT 8
+TO SECTION 47-4302, SUBSECTION A, PARAGRAPH 1, PAYMENT TO THE CLAIMANT 9
+DISCHARGES ALL LIABILITY OF THE OBLIGATED BANK WITH RESPECT TO THE CHECK. 10
+D.  IF THE OBLIGATED BANK PAYS THE AMOUNT OF A CHECK TO A CLAIMANT 11
+UNDER SUBSECTION C, PARAGRAPH 4 OF THIS SECTION AND THE CHECK IS PRESENTED 12
+FOR PAYMENT BY A PERSON HAVING RIGHTS OF A HOLDER IN DUE COURSE, THE CLAIMANT 13
+IS OBLIGED TO EITHER: 14
+1.  REFUND THE PAYMENT TO THE OBLIGATED BANK IF THE CHECK IS PAID. 15
+2.  PAY THE AMOUNT OF THE CHECK TO THE PERSON HAVING RIGHTS OF A HOLDER 16
+IN DUE COURSE IF THE CHECK IS DISHONORED. 17
+E.  IF A CLAIMANT HAS THE RIGHT TO ASSERT A CLAIM UNDER SUBSECTION B OF 18
+THIS SECTION AND IS ALSO A PERSON ENTITLED TO ENFORCE A CASHIER'S CHECK, 19
+TELLER'S CHECK OR CERTIFIED CHECK WHICH IS LOST, DESTROYED OR STOLEN, THE 20
+CLAIMANT MAY ASSERT RIGHTS WITH RESPECT TO THE CHECK EITHER UNDER THIS 21
+SECTION OR SECTION 47-3309.  22
+
+APPROVED BY THE GOVERNOR JULY 10, 2009.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE JULY 10, 2009.
