@@ -1,0 +1,35 @@
+# 2010 Ariz. Sess. Laws, 2R, ch. 134 (HB2334): costs; superior court; document preparation
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Forty-ninth Legislature
+Second Regular Session
+2010
+
+CHAPTER 134
+
+HOUSE BILL 2334
+
+AN ACT
+
+AMENDING TITLE 12, CHAPTER 3, ARTICLE 5, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 12-341.02; RELATING TO COURTS AND CIVIL PROCEEDINGS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2334
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 12, chapter 3, article 5, Arizona Revised Statutes, 2
+is amended by adding section 12-341.02, to read: 3
+12-341.02.  Recovery of legal document preparation fees 4
+THE COURT MAY AWARD TO THE PREVAILING PARTY THE COST OF DOCUMENT 5
+PREPARATION IF PREPARED BY A LEGAL DOCUMENT PREPARER WHO IS CERTIFIED BY THE 6
+SUPREME COURT.  THE PARTY SEEKING RECOVERY WILL FILE A SWORN AFFIDAVIT OF 7
+COSTS WITH THE COURT.  8
+
+APPROVED BY THE GOVERNOR APRIL 23, 2010.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 26, 2010.
