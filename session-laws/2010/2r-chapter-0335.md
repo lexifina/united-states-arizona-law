@@ -1,0 +1,69 @@
+# 2010 Ariz. Sess. Laws, 2R, ch. 335 (SB1308): high school instruction; dating violence
+
+House Engrossed Senate Bill
+
+State of Arizona
+Senate
+Forty-ninth Legislature
+Second Regular Session
+2010
+
+CHAPTER 335
+
+SENATE BILL 1308
+
+AN ACT
+
+AMENDING TITLE 15, CHAPTER 3, ARTICLE 3, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 15-342.02; AMENDING TITLE 15, CHAPTER 7, ARTICLE 1, ARIZONA REVISED
+STATUTES, BY ADDING SECTION 15-712.01; RELATING TO SCHOOL CURRICULUM.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1308
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 15, chapter 3, article 3, Arizona Revised Statutes, 2
+is amended by adding section 15-342.02, to read: 3
+15-342.02.  Dating abuse policies 4
+A SCHOOL DISTRICT GOVERNING BOARD MAY PRESCRIBE AND ENFORCE POLICIES 5
+AND PROCEDURES TO ADDRESS INCIDENTS OF DATING ABUSE INVOLVING STUDENTS AT 6
+SCHOOL THAT MAY BE BASED ON A MODEL DATING ABUSE POLICY.  7
+Sec. 2.  Title 15, chapter 7, article 1, Arizona Revised Statutes, is 8
+amended by adding section 15-712.01, to read: 9
+15-712.01.  Instruction on dating abuse; definitions 10
+A.  A SCHOOL DISTRICT THAT PROVIDES INSTRUCTION IN GRADES SEVEN THROUGH 11
+TWELVE MAY INCORPORATE DATING ABUSE INFORMATION THAT IS AGE-APPROPRIATE INTO 12
+THE SCHOOL DISTRICT'S EXISTING HEALTH CURRICULUM FOR PUPILS IN GRADES SEVEN 13
+THROUGH TWELVE THAT INCLUDES THE FOLLOWING COMPONENTS: 14
+1.  A DEFINITION OF DATING ABUSE. 15
+2.  THE RECOGNITION OF DATING ABUSE WARNING SIGNS. 16
+3.  THE CHARACTERISTICS OF HEALTHY RELATIONSHIPS.  17
+B.  ON WRITTEN REQUEST TO THE PRINCIPAL OF THE SCHOOL WHERE A CHILD IS 18
+ENROLLED, THE PARENT OR GUARDIAN OF A PUPIL WHO IS UNDER EIGHTEEN YEARS OF 19
+AGE SHALL BE PERMITTED TO REVIEW THE DATING ABUSE INFORMATION INSTRUCTIONAL 20
+MATERIALS WITHIN A REASONABLE TIME AFTER SUBMITTING THE WRITTEN REQUEST. 21
+C.  FOR THE PURPOSES OF THIS SECTION: 22
+1.  "DATING ABUSE" MEANS A PATTERN OF BEHAVIOR IN WHICH ONE PERSON USES 23
+OR THREATENS TO USE PHYSICAL, SEXUAL, VERBAL OR EMOTIONAL ABUSE TO CONTROL 24
+THE PERSON'S DATING PARTNER. 25
+2.  "DATING PARTNER" MEANS ANY PERSON WHO IS INVOLVED IN AN INTIMATE 26
+ASSOCIATION WITH ANOTHER PERSON THAT IS PRIMARILY CHARACTERIZED BY THE 27
+EXPECTATION OF AFFECTIONATE INVOLVEMENT AND THAT INCLUDES CASUAL, SERIOUS AND 28
+LONG-TERM DATING PARTNERS.  29
+Sec. 3.  Review, consideration and adoption of dating abuse 30
+curriculum and policies; exemption   31
+A.  On or before June 30, 2011, each school district governing board 32
+shall conduct a public meeting to review and consider the adoption of dating 33
+abuse curriculum and policies.  A local domestic violence organization must 34
+be notified of the meeting at least two weeks in advance.  The governing 35
+board may modify the curriculum if the governing board determines that 36
+modifications are necessary to accommodate the needs and circumstances of the 37
+school district. 38
+B.  A school district that has adopted a dating abuse policy before the 39
+effective date of this act is exempt from the requirements of subsection A of 40
+this section. 41
+
+APPROVED BY THE GOVERNOR MAY 11, 2010.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 12, 2010.
