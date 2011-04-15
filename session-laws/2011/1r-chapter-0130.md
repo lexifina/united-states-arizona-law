@@ -1,0 +1,92 @@
+# 2011 Ariz. Sess. Laws, 1R, ch. 130 (HB2462): JLBC; annual report; debt
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fiftieth Legislature
+First Regular Session
+2011
+
+CHAPTER 130
+
+HOUSE BILL 2462
+
+AN ACT
+
+AMENDING TITLE 41, CHAPTER 7, ARTICLE 10, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 41-1277; AMENDING SECTIONS 41-4601 AND 41-4604, ARIZONA REVISED
+STATUTES; RELATING TO ANNUAL DEBT REPORTING.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2462
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 41, chapter 7, article 10, Arizona Revised Statutes, 2
+is amended by adding section 41-1277, to read: 3
+41-1277.  Joint legislative budget committee; annual report; 4
+debt; definitions 5
+A.  ON OR BEFORE JANUARY 31 OF EACH YEAR, THE JOINT LEGISLATIVE BUDGET 6
+COMMITTEE STAFF SHALL PRESENT TO THE APPROPRIATIONS COMMITTEES OF THE SENATE 7
+AND THE HOUSE OF REPRESENTATIVES A REPORT ON STATE DEBT AND OBLIGATIONS, 8
+INCLUDING: 9
+1.  OUTSTANDING GENERAL OBLIGATION BONDS. 10
+2.  LONG-TERM NOTES AND OBLIGATIONS. 11
+3.  CERTIFICATES OF PARTICIPATION AND OTHER OBLIGATIONS PURSUANT TO ANY 12
+LEASE-PURCHASE AGREEMENTS. 13
+4.  REVENUE BONDS. 14
+5.  DEFERRED ROLLOVER PAYMENT OBLIGATIONS. 15
+B.  THE REPORT SHALL CONTAIN, FOR THE MOST RECENT FISCAL YEAR: 16
+1.  THE STATEWIDE AGGREGATE LEVEL OF OUTSTANDING PRINCIPAL AND THE 17
+PRINCIPAL AND INTEREST PAYMENTS, BY TYPE OF DEBT OR OBLIGATION.  THE REPORT 18
+SHALL BE BASED ON DATA AVAILABLE FROM THE SEARCHABLE DATABASE REQUIRED BY 19
+SECTION 41-4604. 20
+2.  ITEMIZATION, BY BUDGET UNIT, OF THE ORIGINAL DUE DATE OF EACH 21
+DEFERRED PAYMENT FOR DEFERRED ROLLOVER PAYMENT OBLIGATIONS, THE AMOUNT OF 22
+INTEREST PAID TO DATE DUE TO THE DEFERRAL AND THE AMOUNT OF YEARLY INTEREST 23
+TO BE PAID IN THE MOST RECENT AND THE NEXT FISCAL YEAR DUE TO THE DEFERRAL. 24
+3.  INFORMATION ON PER CAPITA STATE DEBT AND OBLIGATIONS. 25
+4.  INFORMATION ON THE TEN YEAR HISTORY OF STATE DEBT AND OBLIGATIONS 26
+BASED ON AVAILABLE DATA. 27
+C.  THE REPORT AND A LINK TO THE SEARCHABLE DATABASE REQUIRED BY 28
+SECTION 41-4604 SHALL BE POSTED ON THE JOINT LEGISLATIVE BUDGET COMMITTEE'S 29
+WEBSITE, AND A COPY OF THE REPORT SHALL BE PROVIDED TO ANY MEMBER OF THE 30
+PUBLIC WHO MAKES A REQUEST. 31
+D.  FOR THE PURPOSES OF THIS SECTION: 32
+1.  "DEFERRED ROLLOVER PAYMENT OBLIGATION" MEANS AN OBLIGATION TO MAKE 33
+A PAYMENT IN A FISCAL YEAR THAT WAS DUE IN AND DEFERRED FROM A PREVIOUS 34
+FISCAL YEAR. 35
+2.  "STATE DEBT AND OBLIGATIONS" MEANS DEBT AND OBLIGATIONS WHOSE 36
+PRINCIPAL OR INTEREST IS PAID WITH STATE FUNDS.  37
+Sec. 2.  Section 41-4601, Arizona Revised Statutes, is amended to read: 38
+41-4601.  Definitions 39
+In this chapter, unless the context otherwise requires: 40
+1.  "Agency website" means a website that is connected to the internet 41
+and that is owned, operated or funded by a local government. 42
+2.  "Local government" means: 43
+(a)  A county, city or town with a population of more than twenty-five 44
+hundred persons. 45
+
+H.B. 2462
+
+(b)  Any community college district and school district having a 1
+student count of more than six hundred pupils. 2
+(c)  A state university. 3
+3.  "STATE GOVERNMENT" MEANS ANY DEPARTMENT, COMMISSION, BOARD, 4
+INSTITUTION OR OTHER AGENCY OF THE STATE ORGANIZATION RECEIVING, EXPENDING OR 5
+DISBURSING STATE FUNDS OR INCURRING OBLIGATIONS AGAINST THE STATE.  6
+Sec. 3.  Section 41-4604, Arizona Revised Statutes, is amended to read: 7
+41-4604.  Debt reporting by state and local government 8
+A.  STATE GOVERNMENT AND  all local governments shall report to the 9
+department of revenue all incurred debt, including date of issue, purpose, 10
+original amount, current balance, interest paid to date and PRINCIPAL AND 11
+interest paid in the latest full fiscal year according to a schedule 12
+determined by the department of revenue. 13
+B.  The department of revenue shall maintain an online accessible and 14
+searchable database and, subject to approval by the joint legislative budget 15
+committee, may require additional information not listed in this section. 16
+
+APPROVED BY THE GOVERNOR APRIL 15, 2011.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 15, 2011.
