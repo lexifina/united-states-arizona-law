@@ -1,0 +1,38 @@
+# 2011 Ariz. Sess. Laws, 1R, ch. 288 (HB2575): vehicle; sale; disclosure of lien
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fiftieth Legislature
+First Regular Session
+2011
+
+CHAPTER 288
+
+HOUSE BILL 2575
+
+AN ACT
+
+AMENDING TITLE 13, CHAPTER 37, ARIZONA REVISED STATUTES, BY ADDING SECTION
+13-3708; RELATING TO UNLAWFUL MOTOR VEHICLE TRANSFERS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2575
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 13, chapter 37, Arizona Revised Statutes, is amended 2
+by adding section 13-3708, to read: 3
+13-3708.  Sale or transfer of motor vehicle; lien disclosure; 4
+classification 5
+A.  A PERSON SHALL NOT KNOWINGLY SELL OR TRANSFER THE PERSON'S 6
+OWNERSHIP IN A MOTOR VEHICLE WITHOUT DISCLOSING TO THE PURCHASER OR 7
+TRANSFEREE THAT THE MOTOR VEHICLE IS SUBJECT TO A RESTITUTION LIEN PURSUANT 8
+TO SECTION 13-806. 9
+B.  A PERSON WHO VIOLATES THIS SECTION IS GUILTY OF A CLASS 1 10
+MISDEMEANOR.  11
+
+APPROVED BY THE GOVERNOR APRIL 27, 2011.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 27, 2011.
