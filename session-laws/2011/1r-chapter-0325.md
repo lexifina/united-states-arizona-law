@@ -1,0 +1,38 @@
+# 2011 Ariz. Sess. Laws, 1R, ch. 325 (SB1465): valid identification; consular cards; prohibition
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fiftieth Legislature
+First Regular Session
+2011
+
+CHAPTER 325
+
+SENATE BILL 1465
+
+AN ACT
+
+AMENDING TITLE 41, ARIZONA REVISED STATUTES, BY ADDING CHAPTER 48; RELATING
+TO VALID IDENTIFICATION.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1465
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 41, Arizona Revised Statutes, is amended by adding 2
+chapter 48, to read: 3
+CHAPTER 48 4
+VALID IDENTIFICATION 5
+ARTICLE 1.  GENERAL PROVISIONS 6
+41-4801.  Valid identification; consular identification cards; 7
+prohibition 8
+THIS STATE OR ANY POLITICAL SUBDIVISION OF THIS STATE SHALL NOT ACCEPT 9
+A CONSULAR IDENTIFICATION CARD THAT IS ISSUED BY A FOREIGN GOVERNMENT AS A 10
+VALID FORM OF IDENTIFICATION.  11
+
+APPROVED BY THE GOVERNOR APRIL 28, 2011.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 29, 2011.
