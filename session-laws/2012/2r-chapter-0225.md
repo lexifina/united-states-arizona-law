@@ -1,0 +1,37 @@
+# 2012 Ariz. Sess. Laws, 2R, ch. 225 (HB2457): possession of weapons while hunting
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fiftieth Legislature
+Second Regular Session
+2012
+
+CHAPTER 225
+
+HOUSE BILL 2457
+
+AN ACT
+
+AMENDING TITLE 17, CHAPTER 3, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 17-305; RELATING TO GAME AND FISH.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2457
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 17, chapter 3, article 1, Arizona Revised Statutes, 2
+is amended by adding section 17-305, to read: 3
+17-305.  Possession of other weapons while hunting; violation; 4
+classification 5
+A.  THE POSSESSION OF LEGAL WEAPONS, DEVICES, AMMUNITION OR MAGAZINES, 6
+WHICH ARE NOT AUTHORIZED TO TAKE WILDLIFE, IS NOT PROHIBITED WHILE HUNTING IF 7
+THE WEAPON OR DEVICE IS NOT USED TO TAKE WILDLIFE. 8
+B.  TAKING WILDLIFE BY USING A WEAPON, DEVICE, AMMUNITION OR MAGAZINE 9
+THAT IS NOT AUTHORIZED TO TAKE WILDLIFE IS A CLASS 1 MISDEMEANOR.  10
+
+APPROVED BY THE GOVERNOR APRIL 10, 2012.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 11, 2012.
