@@ -1,0 +1,84 @@
+# 2014 Ariz. Sess. Laws, 2R, ch. 264 (HB2403): state parks; disabled veteran's pass..
+
+Senate Engrossed House Bill
+
+State of Arizona
+House of Representatives
+Fifty-first Legislature
+Second Regular Session
+2014
+
+CHAPTER 264
+
+HOUSE BILL 2403
+
+AN ACT
+
+AMENDING TITLE 42, CHAPTER 13, ARIZONA REVISED STATUTES, BY ADDING ARTICLE
+11; AMENDING SECTION 42-14155, ARIZONA REVISED STATUTES; RELATING TO
+RENEWABLE ENERGY.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2403
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 42, chapter 13, Arizona Revised Statutes, is amended 2
+by adding article 11, to read: 3
+ARTICLE 11.  VALUATION OF ABANDONED LEASED PROPERTY 4
+42-13501.  Limit on valuation of real property with abandoned 5
+renewable energy equipment 6
+A.  THE ASSESSED VALUE OF A LEASED PORTION OF REAL PROPERTY THAT 7
+QUALIFIES UNDER SUBSECTION B OF THIS SECTION IS THE GREATER OF THE TOTAL 8
+LEASE PAYMENTS COLLECTED BY THE REAL PROPERTY OWNER DURING THE TAX YEAR OR 9
+THE ASSESSED VALUE OF THE LEASED PROPERTY IF IT WERE CLASSIFIED AS CLASS TWO 10
+PROPERTY. 11
+B.  THE REAL PROPERTY MUST MEET ALL OF THE FOLLOWING CONDITIONS: 12
+1.  THE REAL PROPERTY IS BEING LEASED BY THE REAL PROPERTY OWNER TO A 13
+LESSEE THAT MAINTAINS RENEWABLE ENERGY EQUIPMENT ON THE LEASED REAL PROPERTY. 14
+2.  THE REAL PROPERTY OWNER OR ANY AFFILIATE OF THE OWNER HAS NO 15
+OWNERSHIP INTEREST IN THE LESSEE OR ANY OF ITS AFFILIATES. 16
+3.  THE LESSEE IS IN DEFAULT ON THE LEASE, IS NOT MAKING LEASE PAYMENTS 17
+UNDER THE LEASE AND HAS ABANDONED ITS RENEWABLE ENERGY EQUIPMENT ON THE 18
+LEASED REAL PROPERTY. 19
+4.  THE LEASED REAL PROPERTY WAS CLASSIFIED AS CLASS TWO AGRICULTURAL 20
+PROPERTY FOR THE TAX YEAR BEFORE THE LEASE TERM COMMENCED. 21
+5.  THE TOTAL LEASE PAYMENTS COLLECTED BY THE REAL PROPERTY OWNER UNDER 22
+THE LEASE IN DEFAULT ARE LESS THAN THE ASSESSED VALUE OF THE LEASED REAL 23
+PROPERTY UNDER CLASS ONE.  24
+Sec. 2.  Section 42-14155, Arizona Revised Statutes, is amended to 25
+read: 26
+42-14155.  Valuation of renewable energy equipment; definitions 27
+A.  Through December 31, 2040, the department shall determine the 28
+valuation FULL CASH VALUE of taxable renewable energy equipment in the manner 29
+prescribed by this section. 30
+B.  The FULL CASH value of renewable energy equipment is twenty per 31
+cent of the depreciated cost of the equipment. DEPRECIATED COST SHALL BE 32
+DETERMINED BY DEDUCTING DEPRECIATION FROM TAXABLE ORIGINAL COST. 33
+C.  For the purposes of this section, : 34
+1.  "DEPRECIATION" MEANS STRAIGHT-LINE DEPRECIATION OVER THE USEFUL 35
+LIFE, AS ADOPTED BY THE DEPARTMENT, OF THE ITEM OF PROPERTY. DEPRECIATION 36
+SHALL NOT EXCEED NINETY PER CENT OF THE ADJUSTED ORIGINAL COST. 37
+2.  "ORIGINAL COST" MEANS THE ACTUAL COST, WITHOUT TRENDING, OF 38
+ACQUIRING OR CONSTRUCTING PROPERTY, INCLUDING ADDITIONS, RETIREMENTS, 39
+ADJUSTMENTS AND TRANSFERS. 40
+3.  "Renewable energy equipment" means electric generation facilities, 41
+electric transmission, electric distribution, gas distribution or combination 42
+gas and electric transmission and distribution and transmission and 43
+distribution cooperative property that is located in this state, that is used 44
+or useful for the generation, storage, transmission or distribution of 45
+electric power, energy or fuel derived from solar, wind or other nonpetroleum 46
+
+H.B. 2403
+
+renewable sources not intended for self-consumption, including materials and 1
+supplies and construction work in progress, but excluding licensed vehicles 2
+and property valued under sections 42-14154 and 42-14156. 3
+4.  "TAXABLE ORIGINAL COST" MEANS ORIGINAL COST, AS DEFINED IN THIS 4
+SECTION, REDUCED BY THE VALUE OF ANY INVESTMENT TAX CREDITS, PRODUCTION TAX 5
+CREDITS OR CASH GRANTS IN LIEU OF INVESTMENT TAX CREDITS APPLICABLE TO THE 6
+TAXABLE RENEWABLE ENERGY EQUIPMENT.  7
+
+APPROVED BY THE GOVERNOR APRIL 30, 2014.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 30, 2014.
