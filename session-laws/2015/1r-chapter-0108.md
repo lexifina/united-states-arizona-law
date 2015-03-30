@@ -1,0 +1,36 @@
+# 2015 Ariz. Sess. Laws, 1R, ch. 108 (HB2302): ADE; state and federal monies
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fifty-second Legislature
+First Regular Session
+2015
+
+CHAPTER 108
+
+HOUSE BILL 2302
+
+AN ACT
+
+AMENDING TITLE 15, CHAPTER 2, ARTICLE 2, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 15-249.05; RELATING TO THE DEPARTMENT OF EDUCATION.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2302
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 15, chapter 2, article 2, Arizona Revised Statutes, 2
+is amended by adding section 15-249.05, to read: 3
+15-249.05.  Federal monies; state and local monies; separate 4
+accounting 5
+MONIES THE DEPARTMENT RECEIVES FROM THE FEDERAL GOVERNMENT OR FROM 6
+FEDERAL PROGRAMS MAY NOT BE COMMINGLED WITH STATE AND LOCAL MONIES AND SHALL 7
+BE ACCOUNTED FOR WITHIN THE DEPARTMENT IN SEPARATE ACCOUNTS FROM STATE AND 8
+LOCAL MONIES.  9
+
+APPROVED BY THE GOVERNOR MARCH 30, 2015.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MARCH 31, 2015.
