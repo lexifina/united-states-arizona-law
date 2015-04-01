@@ -1,0 +1,217 @@
+# 2015 Ariz. Sess. Laws, 1R, ch. 172 (SB1466): livestock loss board; compensation fund
+
+House Engrossed Senate Bill
+
+State of Arizona
+Senate
+Fifty-second Legislature
+First Regular Session
+2015
+
+CHAPTER 172
+
+SENATE BILL 1466
+
+AN ACT
+
+AMENDING SECTIONS 17-306 AND 17-309, ARIZONA REVISED STATUTES; AMENDING TITLE
+17, CHAPTER 4, ARIZONA REVISED STATUTES, BY ADDING ARTICLE 6; RELATING TO
+GAME AND FISH.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1466
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 17-306, Arizona Revised Statutes, is amended to 2
+read: 3
+17-306.  Importation, transportation, release or possession of 4
+live wildlife; violations; classification 5
+A.  No person shall import or transport into the THIS state or sell, 6
+trade or release within the THIS state or have in his THE PERSON'S possession 7
+any live wildlife except as authorized by the commission or as defined in 8
+title 3, chapter 16.  9
+B.  IT IS UNLAWFUL FOR A PERSON TO KNOWINGLY AND WITHOUT LAWFUL 10
+AUTHORITY UNDER STATE OR FEDERAL LAW IMPORT AND TRANSPORT INTO THIS STATE AND 11
+RELEASE WITHIN THIS STATE A SPECIES OF WILDLIFE THAT IS LISTED AS A 12
+THREATENED, ENDANGERED OR CANDIDATE SPECIES UNDER THE ENDANGERED SPECIES ACT 13
+OF 1973 (P.L. 93-205; 87 STAT. 884; 16 UNITED STATES CODE SECTIONS 1531 14
+THROUGH 1544). 15
+C.  A PERSON WHO VIOLATES SUBSECTION B OF THIS SECTION IS GUILTY OF A 16
+CLASS 6 FELONY. 17
+D.  A PERSON WHO VIOLATES SUBSECTION B OF THIS SECTION WITH THE INTENT 18
+TO DISRUPT OR INTERFERE WITH THE DEVELOPMENT OR USE OF PUBLIC NATURAL 19
+RESOURCES TO ESTABLISH THE PRESENCE OF THE SPECIES IN AN AREA NOT CURRENTLY 20
+KNOWN TO BE OCCUPIED BY THAT SPECIES IS GUILTY OF A CLASS 4 FELONY.  21
+Sec. 2.  Section 17-309, Arizona Revised Statutes, is amended to read: 22
+17-309.  Violations; classification 23
+A.  Unless otherwise prescribed by this title, it is unlawful for a 24
+person to: 25
+1.  Violate any provision of this title or any rule adopted pursuant to 26
+this title. 27
+2.  Take, possess, transport, RELEASE, buy, sell or offer or expose for 28
+sale wildlife except as expressly permitted by this title. 29
+3.  Destroy, injure or molest livestock, growing crops, personal 30
+property, notices or signboards, or other improvements while hunting, 31
+trapping or fishing. 32
+4.  Discharge a firearm while taking wildlife within one-fourth mile of 33
+an occupied farmhouse or other residence, cabin, lodge or building without 34
+permission of the owner or resident. 35
+5.  Take a game bird, game mammal or game fish and knowingly permit an 36
+edible portion thereof to go to waste, except as provided in section 17-302. 37
+6.  Take big game, except bear or mountain lion, with the aid of dogs. 38
+7.  Make more than one use of a shipping permit or coupon issued by the 39
+commission. 40
+8.  Obtain a license or take wildlife during the period for which the 41
+person's license has been revoked or suspended or the person has been denied 42
+a license. 43
+
+S.B. 1466
+
+9.  Litter hunting and fishing areas while taking wildlife. 1
+10.  Take wildlife during the closed season. 2
+11.  Take wildlife in an area closed to the taking of that wildlife. 3
+12.  Take wildlife with an unlawful device. 4
+13.  Take wildlife by an unlawful method. 5
+14.  Take wildlife in excess of the bag limit. 6
+15.  Possess wildlife in excess of the possession limit. 7
+16.  Possess or transport any wildlife or parts of the wildlife that was 8
+unlawfully taken. 9
+17.  Possess or transport the carcass of big game without a valid tag 10
+being attached. 11
+18.  Use the edible parts of any game mammal or any part of any game 12
+bird or nongame bird as bait. 13
+19.  Possess or transport the carcass or parts of a carcass of any 14
+wildlife that cannot be identified as to species and legality. 15
+20.  Take game animals, game birds and game fish with an explosive 16
+compound, poison or any other deleterious substances. 17
+21.  Import into this state or export from this state the carcass or 18
+parts of a carcass of any wildlife unlawfully taken or possessed. 19
+B.  Unless a different or other penalty or punishment is specifically 20
+prescribed, a person who violates any provision of this title, or who 21
+violates or fails to comply with a lawful order or rule of the commission, is 22
+guilty of a class 2 misdemeanor. 23
+C.  A person who knowingly takes any big game during a closed season or 24
+who knowingly possesses, transports or buys any big game that was unlawfully 25
+taken during a closed season is guilty of a class 1 misdemeanor. 26
+D.  A person is guilty of a class 6 felony who knowingly: 27
+1.  Barters, sells or offers for sale any big game or parts of big game 28
+taken unlawfully. 29
+2.  Barters, sells or offers for sale any wildlife or parts of wildlife 30
+unlawfully taken during a closed season. 31
+3.  Barters, sells or offers for sale any wildlife or parts of wildlife 32
+imported or purchased in violation of this title or a lawful rule of the 33
+commission. 34
+4.  Assists another person for monetary gain with the unlawful taking 35
+of big game. 36
+5.  Takes or possesses wildlife while under permanent revocation under 37
+section 17-340, subsection B, paragraph 3. 38
+E.  A peace officer who knowingly fails to enforce a lawful rule of the 39
+commission or this title is guilty of a class 2 misdemeanor.  40
+
+S.B. 1466
+
+Sec. 3.  Title 17, chapter 4, Arizona Revised Statutes, is amended by 1
+adding article 6, to read: 2
+ARTICLE 6.  LIVESTOCK LOSS BOARD 3
+17-491.  Livestock loss board; members; terms; compensation; 4
+annual report; board termination 5
+A.  THE LIVESTOCK LOSS BOARD IS ESTABLISHED TO ADDRESS THE DEPREDATION 6
+OF WOLVES ON LIVESTOCK OPERATIONS.  THE LIVESTOCK LOSS BOARD CONSISTS OF THE 7
+FOLLOWING MEMBERS: 8
+1.  THE DIRECTOR OF THE ARIZONA DEPARTMENT OF AGRICULTURE OR THE 9
+DIRECTOR'S DESIGNEE. 10
+2.  THE DIRECTOR OF THE ARIZONA GAME AND FISH DEPARTMENT OR THE 11
+DIRECTOR'S DESIGNEE. 12
+3.  THREE MEMBERS WHO REPRESENT THE LIVESTOCK INDUSTRY, WHO HAVE 13
+KNOWLEDGE AND EXPERIENCE WITH WILDLIFE IMPACTS AND MANAGEMENT AND WHO ARE 14
+APPOINTED BY THE GOVERNOR PURSUANT TO SECTION 38-211. 15
+4.  TWO MEMBERS WHO REPRESENT WILDLIFE CONSERVATION OR WILDLIFE 16
+MANAGEMENT, WHO HAVE KNOWLEDGE AND EXPERIENCE WITH LIVESTOCK PRODUCTION OR 17
+MANAGEMENT AND WHO ARE APPOINTED BY THE GOVERNOR PURSUANT TO SECTION 38-211. 18
+5.  ONE MEMBER WHO IS A LIVESTOCK AUCTION MARKET OWNER AND WHO IS 19
+APPOINTED BY THE SPEAKER OF THE HOUSE OF REPRESENTATIVES.  20
+6.  ONE MEMBER WHO IS A FACULTY MEMBER AT A UNIVERSITY UNDER THE 21
+JURISDICTION OF THE ARIZONA BOARD OF REGENTS, WHO HAS EXPERTISE IN 22
+AGRICULTURAL AND LIFE SCIENCES AND WHO IS APPOINTED BY THE PRESIDENT OF THE 23
+SENATE. 24
+B.  THE INITIAL MEMBERS OF THE LIVESTOCK LOSS BOARD WHO ARE APPOINTED 25
+PURSUANT TO SUBSECTION A, PARAGRAPHS 3, 4, 5 AND 6 OF THIS SECTION SHALL 26
+ASSIGN THEMSELVES BY LOT TO TERMS OF TWO AND FOUR YEARS IN OFFICE.  ALL 27
+SUBSEQUENT MEMBERS SERVE FOUR-YEAR TERMS OF OFFICE.  THE CHAIRPERSON SHALL 28
+NOTIFY THE GOVERNOR'S OFFICE, THE PRESIDENT OF THE SENATE AND THE SPEAKER OF 29
+THE HOUSE OF REPRESENTATIVES OF THESE APPOINTMENTS. 30
+C.  A MAJORITY OF THE MEMBERS CONSTITUTE A QUORUM. 31
+D.  THE LIVESTOCK LOSS BOARD SHALL ANNUALLY ELECT A CHAIRPERSON FROM 32
+ITS MEMBERS. 33
+E.  MEMBERS OF THE LIVESTOCK LOSS BOARD ARE NOT ELIGIBLE TO RECEIVE 34
+COMPENSATION BUT ARE ELIGIBLE FOR REIMBURSEMENT OF EXPENSES PURSUANT TO TITLE 35
+38, CHAPTER 4, ARTICLE 2.  36
+F.  THE LIVESTOCK LOSS BOARD SHALL SUBMIT TO THE GOVERNOR, THE 37
+PRESIDENT OF THE SENATE AND THE SPEAKER OF THE HOUSE OF REPRESENTATIVES ON OR 38
+BEFORE DECEMBER 31 OF EACH YEAR A REPORT OF THE NUMBER OF APPLICATIONS FOR 39
+COMPENSATION, THE TOTAL AMOUNT OF MONIES PROVIDED TO LANDOWNERS, LESSEES AND 40
+LIVESTOCK OPERATORS THAT YEAR AND ANY RECOMMENDATIONS.  THE LIVESTOCK LOSS 41
+BOARD SHALL PROVIDE A COPY OF THIS REPORT TO THE SECRETARY OF STATE. 42
+G.  THE BOARD ESTABLISHED BY THIS SECTION ENDS ON JULY 1, 2023 PURSUANT 43
+TO SECTION 41-3103.  44
+
+S.B. 1466
+
+17-492.  Powers and duties 1
+A.  THE LIVESTOCK LOSS BOARD SHALL: 2
+1.  ESTABLISH AND IMPLEMENT PROCEDURES TO COMPENSATE LANDOWNERS, 3
+LESSEES OR LIVESTOCK OPERATORS FOR WOLF DEPREDATION ON LIVESTOCK.  4
+2.  ESTABLISH REQUIREMENTS FOR LANDOWNERS, LESSEES AND LIVESTOCK 5
+OPERATORS TO REPORT AND DEMONSTRATE WOLF DEPREDATION ON LIVESTOCK.  6
+3.  ESTABLISH ELIGIBILITY AND APPLICATION REQUIREMENTS TO RECEIVE 7
+COMPENSATION FOR WOLF DEPREDATION ON LIVESTOCK. 8
+4.  DETERMINE THE COMPENSATION RATE FOR EACH LIVESTOCK ANIMAL 9
+DEPREDATED BY WOLVES. 10
+5.  RESEARCH AND DEVELOP MEASURES TO PREVENT WOLF DEPREDATION ON 11
+LIVESTOCK.  12
+6.  ESTABLISH PROCEDURES FOR LANDOWNERS, LESSEES OR LIVESTOCK OPERATORS 13
+TO APPEAL DECISIONS OF THE LIVESTOCK LOSS BOARD. 14
+B.  THE LIVESTOCK LOSS BOARD MAY: 15
+1.  COMPENSATE LANDOWNERS, LESSEES OR LIVESTOCK OPERATORS FOR WOLF 16
+DEPREDATION ON LIVESTOCK. 17
+2.  IMPLEMENT A PAY-FOR-PRESENCE PROGRAM THAT PROVIDES COMPENSATION FOR 18
+THE LANDOWNERS, LESSEES AND LIVESTOCK OPERATORS WHO ALLOW WOLVES TO BE 19
+PRESENT ON PRIVATE PROPERTY OWNED OR LEASED BY THE LANDOWNER, LESSEE OR 20
+LIVESTOCK OPERATOR AND ACCEPT POTENTIAL WOLF DEPREDATION ON LIVESTOCK.  A 21
+PAY-FOR-PRESENCE PROGRAM MAY NOT PROVIDE COMPENSATION FOR THE PRESENCE OF 22
+WOLVES ON PUBLIC LANDS. 23
+3.  COORDINATE WITH THE DEPARTMENT IN AN INVESTIGATION OF WOLF 24
+DEPREDATION ON LIVESTOCK AND ANY CORRECTIVE MEASURES TAKEN PURSUANT TO 25
+SECTION 17-239.  26
+4.  COORDINATE WITH STATE AND FEDERAL WILDLIFE AGENCIES TO VERIFY WOLF 27
+DEPREDATION ON LIVESTOCK. 28
+5.  COLLABORATE WITH FEDERAL FARM SERVICES AGENCIES IN THIS STATE TO 29
+PROMOTE LIVESTOCK COMPENSATION PROGRAMS. 30
+6.  ADOPT RULES PURSUANT TO TITLE 41, CHAPTER 6 AS NECESSARY TO 31
+ADMINISTER AND ENFORCE THIS SECTION.  32
+17-493.  Livestock compensation fund; exemption 33
+A.  THE LIVESTOCK COMPENSATION FUND IS ESTABLISHED CONSISTING OF 34
+FEDERAL MONIES, LEGISLATIVE APPROPRIATIONS FROM THE STATE GENERAL FUND, 35
+PUBLIC AND PRIVATE GRANTS AND PRIVATE DONATIONS RECEIVED FOR THE PURPOSE OF 36
+COMPENSATING LANDOWNERS, LESSEES AND LIVESTOCK OPERATORS FOR WOLF DEPREDATION 37
+ON LIVESTOCK.  MONIES IN THE LIVESTOCK COMPENSATION FUND MAY ALSO BE USED TO 38
+COMPENSATE LANDOWNERS, LESSEES AND LIVESTOCK OPERATORS FOR PARTICIPATION IN A 39
+PAY-FOR-PRESENCE PROGRAM IMPLEMENTED BY THE LIVESTOCK LOSS BOARD PURSUANT TO 40
+SECTION 17-492.  41
+
+S.B. 1466
+
+B.  THE LIVESTOCK LOSS BOARD SHALL ADMINISTER THE LIVESTOCK 1
+COMPENSATION FUND.  MONIES IN THE FUND ARE CONTINUOUSLY APPROPRIATED.  THE 2
+LIVESTOCK LOSS BOARD MAY ACCEPT AND SPEND FEDERAL MONIES, PUBLIC AND PRIVATE 3
+GRANTS, GIFTS, CONTRIBUTIONS AND DEVISES TO ASSIST IN CARRYING OUT THE 4
+PURPOSES OF THIS ARTICLE.  THESE MONIES DO NOT REVERT TO THE STATE GENERAL 5
+FUND AT THE END OF A FISCAL YEAR.  MONIES IN THE FUND SHALL BE USED TO 6
+SUPPLEMENT, NOT SUPPLANT, MONIES OTHERWISE APPROPRIATED TO THE DEPARTMENT. 7
+C.  MONIES IN THE LIVESTOCK COMPENSATION FUND ARE EXEMPT FROM THE 8
+PROVISIONS OF SECTION 35-190 RELATING TO LAPSING OF APPROPRIATIONS.  9
+
+APPROVED BY THE GOVERNOR APRIL 1, 2015.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 2, 2015.
