@@ -1,0 +1,36 @@
+# 2015 Ariz. Sess. Laws, 1R, ch. 180 (SB1373): criminal justice information; access
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fifty-second Legislature
+First Regular Session
+2015
+
+CHAPTER 180
+
+SENATE BILL 1373
+
+AN ACT
+
+AMENDING TITLE 41, CHAPTER 12, ARTICLE 2, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 41-1729; RELATING TO CRIMINAL JUSTICE INFORMATION.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1373
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 41, chapter 12, article 2, Arizona Revised Statutes, 2
+is amended by adding section 41-1729, to read: 3
+41-1729.  Law enforcement agencies; access to criminal justice 4
+information 5
+THE DEPARTMENT SHALL PROVIDE A LAW ENFORCEMENT AGENCY WITH ACCESS TO 6
+THE CASE INFORMATION THAT IT RECEIVES FROM THE SUPREME COURT PURSUANT TO 7
+SECTIONS 13-609, 14-5304 AND 36-540 FOR THE PURPOSE OF ENFORCING A COURT 8
+ORDER, ASSISTING IN AN INVESTIGATION OR RETURNING PROPERTY.  9
+
+APPROVED BY THE GOVERNOR APRIL 1, 2015.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 2, 2015.
