@@ -1,0 +1,885 @@
+# 2015 Ariz. Sess. Laws, 1R, ch. 162 (SB1312): fire districts; operations; revisions
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fifty-second Legislature
+First Regular Session
+2015
+
+CHAPTER 162
+
+SENATE BILL 1312
+
+AN ACT
+
+AMENDING SECTIONS 48-253, 48-805, 48-805.02, 48-807, 48-820, 48-821 AND
+48-822, ARIZONA REVISED STATUTES; AMENDING TITLE 48, CHAPTER 5, ARTICLE 1,
+ARIZONA REVISED STATUTES, BY ADDING SECTION 48-823; RELATING TO FIRE
+DISTRICTS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1312
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 48-253, Arizona Revised Statutes, is amended to 2
+read: 3
+48-253.  District audits and financial reviews 4
+A.  Each district that is organized under this title, that is not 5
+exempt under subsection G or H of this section and that is required to make 6
+an annual report under this article shall have its reports audited in 7
+accordance with generally accepted government auditing standards and the 8
+following: 9
+1.  Audits required by this section shall be performed annually for 10
+districts whose budgets are one million dollars or more.  Districts whose 11
+budgets are one hundred thousand dollars or more but less than one million 12
+dollars shall have a financial review performed annually.  Districts whose 13
+budgets are more than fifty thousand dollars and less than one hundred 14
+thousand dollars shall have a financial review performed at least biennially. 15
+Districts whose budgets are fifty thousand dollars or less shall have a 16
+financial review performed at the request of the county board of supervisors 17
+or on receipt of a request for a financial review that is signed by at least 18
+ten residents of that district.  A district shall not be required to perform 19
+a financial review more than once per fiscal year. 20
+2.  A district may select an outside auditor who is a certified public 21
+accountant or a representative AN AGENT OF A CERTIFIED PUBLIC ACCOUNTANT who 22
+is selected by the board of supervisors and who is trained as an auditor. 23
+3.  A district may advertise and use competitive bidding practices to 24
+select an agent to perform the audits or financial reviews required by this 25
+section. 26
+B.  Each district that submits a financial statement for the preceding 27
+fiscal year that has been attested to by an independent certified public 28
+accountant pursuant to section 48-251 is deemed to have complied with this 29
+section by submitting a copy of the financial statement to the county 30
+treasurer. 31
+C.  Each district shall submit a copy of the completed audit or 32
+financial review to the county treasurer and the board of supervisors within 33
+two hundred forty days after the close of the district's fiscal year or 34
+within one hundred eighty days after a request for a financial review is 35
+received by the district pursuant to subsection A, paragraph 1 of this 36
+section. 37
+D.  If a district fails to submit an audit or financial review as 38
+required by this section, any taxpayer residing in the district, the board of 39
+supervisors or the county treasurer may petition the superior court in a 40
+county where the district is organized to show cause why the audit or 41
+financial review has not been submitted.  On a failure to show cause the 42
+court shall order the district to submit the audit or financial review within 43
+ten days after the judgment is entered.  Except for a district organized 44
+pursuant to chapter 5, article 3 of this title, on complaint made to the 45
+county attorney, the county attorney may investigate any claimed failure to 46
+
+S.B. 1312
+
+comply with this section, report publicly on the investigation's findings and 1
+take any enforcement action deemed appropriate by the county attorney. 2
+E.  If the court enters a judgment against the district under this 3
+section, the court may award the taxpayer, board of supervisors or county 4
+treasurer reasonable attorney fees and costs associated with bringing the 5
+action. 6
+F.  For districts organized under chapter 19 of this title, a district 7
+with an annual budget of at least five million dollars shall have an audit 8
+performed annually and a district with an annual budget of at least one 9
+million dollars but less than five million dollars shall have an audit 10
+performed every five years and a financial review performed each year an 11
+audit is not performed.  A district with an annual budget of at least one 12
+hundred thousand dollars but less than one million dollars shall have an 13
+audit performed every ten years and a financial review performed each year an 14
+audit is not performed. 15
+G.  For districts organized under chapter 5 of this title and except 16
+for districts organized under chapter 5, article 3 of this title, a district 17
+that receives five hundred thousand dollars or more in total revenues shall 18
+perform an annual audit.  For the purposes of this subsection, revenues 19
+include monies generated by tax levies, monies received through 20
+appropriations, grants and other federal and state sources and monies 21
+received from services or other private sources, including ambulance and 22
+similar services.  If a district's total budgeted revenues in a fiscal year 23
+are less than five hundred thousand dollars and the district receives total 24
+actual revenues in a fiscal year of five hundred thousand dollars or more, 25
+the district shall have an audit performed for that preceding fiscal year as 26
+if the audit had originally been required by this section.  Districts whose 27
+total annual revenues are one hundred thousand dollars or more but less than 28
+five hundred thousand dollars shall have a financial review performed 29
+annually.  Districts whose total annual revenues are more than fifty thousand 30
+dollars and less than one hundred thousand dollars shall have a financial 31
+review performed at least biennially.  Districts whose total annual revenues 32
+are fifty thousand dollars or less shall have a financial review performed at 33
+the request of the county board of supervisors or on receipt of a request for 34
+a financial review that is signed by at least ten residents of that 35
+district.  A district shall not be required to perform a financial review 36
+more than once per fiscal year.  All financial reviews AND AUDITS prescribed 37
+by this section must be conducted according to generally accepted government 38
+auditing standards. 39
+H.  Districts organized under chapters 4, 6, 17, 22, 27 and 28 of this 40
+title are exempt from the requirements of this section.  41
+Sec. 2.  Section 48-805, Arizona Revised Statutes, is amended to read: 42
+48-805.  Fire district; powers and duties 43
+A.  A fire district, through its board, shall: 44
+1.  Hold public meetings at least once each calendar month unless a 45
+board consists of three members and the fire district levies less than five 46
+
+S.B. 1312
+
+hundred thousand dollars annually then the board shall meet in July and at 1
+least every two months thereafter.  A board for a district organized pursuant 2
+to article 3 of this chapter shall hold public meetings at least every two 3
+months. 4
+2.  Determine the compensation payable to district personnel. 5
+3.  Require probationary employees in a paid sworn firefighter 6
+position, a reserve firefighter position or a volunteer firefighter position 7
+to submit a full set of fingerprints to the fire district.  The fire district 8
+shall submit the fingerprints to the department of public safety for the 9
+purpose of obtaining a state and federal criminal records check pursuant to 10
+section 41-1750 and Public Law 92-544.  The department of public safety may 11
+exchange this fingerprint data with the federal bureau of investigation. 12
+B.  A fire district, through its board, may: 13
+1.  Employ any personnel and provide services deemed necessary for fire 14
+protection, for preservation of life and for carrying out its other powers 15
+and duties, including providing ambulance transportation services when 16
+authorized to do so pursuant to title 36, chapter 21.1, article 2, but a 17
+member of a district board shall not be an employee of the district.  The 18
+merger of two or more fire districts pursuant to section 48-820 or the 19
+consolidation with one or more fire districts pursuant to section 48-822 20
+shall not expand the boundaries of an existing certificate of necessity 21
+unless authorized pursuant to title 36, chapter 21.1, article 2. 22
+2.  Construct, purchase, lease, lease-purchase or otherwise acquire the 23
+following or any interest therein and, in connection with the construction or 24
+other acquisition, purchase, lease, lease-purchase or grant a lien on any or 25
+all of its present or future property, including: 26
+(a)  Apparatus, water and rescue equipment, including ambulances and 27
+equipment related to any of the foregoing. 28
+(b)  Land, buildings, equipment and furnishings to house equipment and 29
+personnel necessary or appropriate to carry out its purposes. 30
+3.  Finance the acquisition of property as provided in this section and 31
+costs incurred in connection with the issuance of bonds as provided in 32
+section 48-806.  Bonds shall not be issued without the consent of a majority 33
+of the electors of the district voting at an election held for that purpose. 34
+For the purposes of an election held under this paragraph, all persons who 35
+are eligible to vote in fire district elections under section 48-802 are 36
+eligible to vote. 37
+4.  Enforce the fire code adopted by the district, if any, and assist 38
+the state fire marshal in the enforcement of fire protection standards of 39
+this state within the fire district including enforcement of a nationally 40
+recognized fire code if expressly authorized by the state fire marshal. 41
+5.  After the approval of the qualified electors of the fire district 42
+voting at a regular district election or at a special election called for 43
+that purpose by the district board, as appropriate, or at any election held 44
+in the county that encompasses the fire district, adopt the __________ fire 45
+code, which is a nationally recognized fire code approved by the state fire 46
+
+S.B. 1312
+
+marshal.  The words appearing on the ballots shall be "should __________ fire 1
+district adopt the ___________ fire code, which is a nationally recognized 2
+fire code approved by the state fire marshal--yes", "should _____________ 3
+fire district adopt the ____________ fire code, which is a nationally 4
+recognized fire code approved by the state fire marshal--no".  The code shall 5
+be enforced by the county attorney in the same manner as any other law or 6
+ordinance of the county.  Any inspection or enforcement costs are the 7
+responsibility of the fire district involved.  The district shall keep the 8
+code on file which shall be open to public inspection for a period of thirty 9
+days before any election for the purpose of adopting a fire code.  Copies of 10
+the order of election shall be posted in three public places in the district 11
+at least twenty days before the date of the election, and if a newspaper is 12
+published in the county having a general circulation in the district, the 13
+order shall be published in the newspaper at least once a week during each of 14
+the three calendar weeks preceding the calendar week of the election. 15
+6.  Amend or revise the adopted fire code, including replacement of the 16
+adopted fire code with an alternative nationally recognized fire code, with 17
+the approval of the state fire marshal and after a hearing held pursuant to 18
+posted and published notice as prescribed by section 48-805.02, subsection A. 19
+The district shall keep three copies of the adopted code, amendments and 20
+revisions on file for public inspection. 21
+7.  Enter into an agreement procuring the services of an organized 22
+private fire protection company or a fire department of a neighboring city, 23
+town, district or settlement without impairing the fire district's powers. 24
+8.  Contract with a city or town for fire protection services for all 25
+or part of the city or town area until the city or town elects to provide 26
+regular fire department services to the area. 27
+9.  Retain a certified public accountant to perform an annual audit of 28
+district books. 29
+10.  Retain private legal counsel. 30
+11.  Accept gifts, contributions, bequests and grants and comply with 31
+any requirements of those gifts, contributions, bequests and grants that are 32
+not inconsistent with this article. 33
+12.  Appropriate and expend annually monies as are necessary for the 34
+purpose of fire districts belonging to and paying dues in the Arizona fire 35
+district association and other professional affiliations or entities. 36
+13.  Adopt resolutions establishing fee schedules both within and 37
+outside of the jurisdictional boundaries of the district for providing fire 38
+protection services and services for the preservation of life, including 39
+emergency fire and emergency medical services, plan reviews, standby charges, 40
+fire cause determination, users' fees or facilities benefit assessments or 41
+any other fee schedule that may be required. 42
+14.  With the approval of two of the three members of a three-member 43
+board, four of the five members of a five-member board or five of the seven 44
+members of a seven-member board, change the district's name and on so doing 45
+shall give written notice to the board of supervisors of the change.  The 46
+
+S.B. 1312
+
+governing board of a fire district may place a question on the general 1
+election ballot as to whether the fire district shall change its name. 2
+15.  Require all employees to submit a full set of fingerprints as 3
+prescribed by subsection A, paragraph 3 of this section. 4
+16.  Enter into intergovernmental agreements or contracts as follows: 5
+(a)  Enter into an intergovernmental agreement with another political 6
+subdivision for technical or administrative services or to provide fire 7
+services to the property owned by the political subdivision, including 8
+property that is outside the district boundary.  9
+(b)  Enter into a contract with individuals to provide technical or 10
+administrative services.  11
+(c)  Enter into a contract with individuals to provide fire protection 12
+services or emergency medical services, or both, to the extent not regulated 13
+by title 36, chapter 21.1 to property owned by the individual located outside 14
+the district boundaries if the individual's property is not located in a 15
+county island as defined in section 11-251.12 and at least one of the 16
+following apply:  17
+(i)  The existing fire service provider where the individual's property 18
+is located has issued a notice to the individual that the provider plans to 19
+discontinue service. 20
+(ii)  Fire service is not available to the individual's property. 21
+(iii)  Fire service is offered pursuant to a contract or subscription 22
+and the individual has not obtained service for a period of twenty-four 23
+months before the date of the contract with the district. 24
+(d)  Enter into a contract with individuals to provide fire services to 25
+property owned by the individual located outside the district boundaries, 26
+where the individual's property is located in a county island as defined in 27
+section 11-251.12, if both of the following apply:  28
+(i)  The existing fire service provider where the individual's property 29
+is located has issued a notice to the residents of the county island and the 30
+individual that the provider plans to discontinue or substantially reduce 31
+service. 32
+(ii)  The district offers contracts to all residents and property 33
+owners of the county island who will be affected by the discontinuance or 34
+substantial reduction in service by the current fire service provider. 35
+(e)  For the purposes of subdivision (a), (b), (c) or (d) of this 36
+paragraph, a district may contract with any public or private fire service 37
+provider to provide some or all of the contractual services the district is 38
+contracting to deliver.  39
+(f)  Any contract entered into pursuant to subdivisions (b), (c) and 40
+(d) of this paragraph shall include a provision setting forth the cost of 41
+service and performance criteria. 42
+17.  SELL OR OTHERWISE DISPOSE OF ANY REAL PROPERTY, FACILITIES OR 43
+EQUIPMENT IF THE DISTRICT BOARD DETERMINES THE REAL PROPERTY, FACILITIES OR 44
+EQUIPMENT TO BE SURPLUS. 45
+
+S.B. 1312
+
+C.  A fire district may not administratively add or annex additional 1
+property or delete property or otherwise modify its boundaries except in a 2
+merger or consolidation pursuant to this chapter or in a boundary change made 3
+pursuant to section 48-262.  This subsection does not apply to a district 4
+organized pursuant to article 3 of this chapter. 5
+D.  The chairman and clerk of the district board or their respective 6
+designees, as applicable, shall draw warrants on the county treasurer for 7
+money required to operate the district in accordance with the budget and, as 8
+so drawn, the warrants shall be sufficient to authorize the county treasurer 9
+to pay from the fire district fund. 10
+E.  For any fire district that designates one or more board members to 11
+have access to the financial books and records of the district, those board 12
+members are authorized by law to have full access to those financial books 13
+and records. 14
+F.  The district board may assess and levy a secondary property tax 15
+pursuant to this article to pay for the costs of fire protection services or 16
+emergency medical services except for services regulated pursuant to title 17
+36, chapter 21.1. 18
+G.  The county attorney may advise and represent the district if in the 19
+county attorney's judgment the advice and representation are appropriate and 20
+not in conflict with the county attorney's duties under section 11-532.  If 21
+the county attorney is unable to advise and represent the district due to a 22
+conflict of interest, the district may retain private legal counsel or may 23
+request the attorney general to represent it, or both.  24
+Sec. 3.  Section 48-805.02, Arizona Revised Statutes, is amended to 25
+read: 26
+48-805.02.  Fire district annual budget; levy; requirements 27
+A.  A fire district shall prepare an annual budget that contains 28
+detailed estimated expenditures for each fiscal year and that clearly shows 29
+salaries payable to employees of the district.  The budget summary shall be 30
+posted in three public places and a complete copy of the budget shall be 31
+published on the district's official website for twenty days before a public 32
+hearing at a meeting called by the board to adopt the budget.  Copies of the 33
+budget shall also be available to members of the public on written request to 34
+the district.  Following the public hearing, the district board shall adopt a 35
+budget.  A complete copy of the adopted budget shall be posted in a prominent 36
+location on the district's official website within seven business days after 37
+final adoption and shall be retained on the website for at least sixty 38
+months.  For any fire district that does not maintain an official website, 39
+the fire district may comply with this subsection by posting on a website of 40
+an association of fire districts in this state. 41
+B.  Not more than ten days after the organization of a fire district 42
+and not later than August 1 of each year thereafter, the chairman of the 43
+district board shall submit to the county board of supervisors a budget 44
+estimate that contains certifications by item and that specifies the amount 45
+
+S.B. 1312
+
+of money required for the maintenance and operation of the district for the 1
+ensuing year. 2
+C.  Based on the budget submitted by the district, the board of 3
+supervisors shall levy the tax as prescribed in section 48-807, subsection E. 4
+D.  Every budget adopted by a fire district shall include the 5
+following: 6
+1.  A certification by the chairman and clerk of the district board as 7
+to both of the following: 8
+(a)  That the district has not incurred any debt or liability in excess 9
+of taxes levied and to be collected and the money actually available and 10
+unencumbered at that time in the district general fund, except for those 11
+liabilities as prescribed in section 48-805, subsection B, paragraph 2 and 12
+sections 48-806 and 48-807. 13
+(b)  That the district complies with subsection F of this section. 14
+2.  For each of the items listed in the budget summary approved 15
+pursuant to subsection A of this section, the district shall estimate the 16
+revenue or expense for the next two fiscal years.  Estimates shall be based 17
+on the average increase or decrease of the item for the previous two fiscal 18
+years unless more certain information is available to the district.  19
+Estimates shall include any applicable levy or rate limitations. 20
+3.  If a district's total estimate of expenses exceeds its total 21
+estimate of revenues for any fiscal year, the district shall undertake a 22
+study of merger, consolidation or joint operating alternatives.  The study 23
+required by this paragraph shall be presented to the fire district board in a 24
+special public meeting called for the sole purpose of evaluating the study.  25
+The study shall include an identification of districts available for merger, 26
+consolidation or joint operations, an analysis of the level of service and 27
+cost of service that may be provided to the residents of a merged, 28
+consolidated or jointly operated district as compared to the level and cost 29
+of service to the residents of the districts without any merger, 30
+consolidation or joint operations. 31
+E.  For any district that amends its budget after its initial adoption, 32
+the district board shall hold at least two hearings on the revision of the 33
+budget and the revised budget must be considered and adopted in a special 34
+meeting that is called for the adoption of the revised budget.  The special 35
+meeting must be held one week after the consideration of the revision of the 36
+budget at a regularly scheduled meeting of the board of directors of the 37
+district.  This subsection does not apply to a district organized pursuant to 38
+article 3 of this chapter. 39
+F.  When a fire district has adopted a budget and the board of 40
+supervisors has levied a fire district tax as provided in subsection C of 41
+this section and the district has insufficient monies in its general fund 42
+with the county treasurer to operate the district, the chairman of the fire 43
+district board of directors, on or after August 1 of each year, may draw 44
+warrants for the purposes prescribed in section 48-805 on the county 45
+treasurer, payable on November 1 of that year or on April 1 of the succeeding 46
+
+S.B. 1312
+
+year.  The aggregate amounts of the warrants may not exceed ninety per cent 1
+PERCENT of the taxes levied by the county for the district's current fiscal 2
+year.  If the treasurer cannot pay a warrant for lack of monies in the fire 3
+district general fund, the warrant shall be endorsed, be registered, bear 4
+interest and be redeemed as provided by law for county warrants, except that 5
+the warrants are payable only from the fire district general fund. 6
+G.  Any audit, or report OR REVIEW of a fire district made pursuant to 7
+section 48-253 shall be presented in person to the district board by the 8
+auditor and TELEPHONICALLY OR IN ANOTHER LIVE ELECTRONIC FORMAT DURING A 9
+PUBLIC MEETING OF THE BOARD OR, AS DIRECTED BY THE BOARD, IN PERSON AT A 10
+PUBLIC MEETING OF THE BOARD.  The district board shall accept TAKE FORMAL 11
+ACTION AT THE PUBLIC MEETING TO REVIEW AND RECEIVE the audit, or report OR 12
+REVIEW.  The audit, or report OR REVIEW  shall include a certification AN 13
+ATTESTATION by the auditor of the district as to both ALL of the following: 14
+1.  That the district has not incurred any debt or liability in excess 15
+of taxes levied and to be collected and the monies actually available and 16
+unencumbered at that time in the district general fund except for those 17
+liabilities as prescribed in section 48-805, subsection B, paragraph 2 and 18
+sections 48-806 and 48-807. 19
+2.  That the district complies with subsection F of this section. 20
+3.  WHETHER THE AUDIT, REPORT OR REVIEW DISCLOSED ANY INFORMATION 21
+CONTRARY TO THE CERTIFICATION MADE AS PRESCRIBED BY SUBSECTION D, PARAGRAPH 1 22
+OF THIS SECTION.  23
+Sec. 4.  Section 48-807, Arizona Revised Statutes, is amended to read: 24
+48-807.  County fire district assistance tax; annual budget; 25
+override 26
+A.  The board of supervisors of a county shall levy, at the time of 27
+levying other property taxes, a county fire district assistance tax on the 28
+taxable property in the county of not more than ten cents per one hundred 29
+dollars of assessed valuation.  The tax levy provided for in this subsection 30
+shall be a levy of secondary property taxes and shall not be subject to title 31
+42, chapter 17, article 2.  The county treasurer shall pay to each fire 32
+district, including a fire district formed pursuant to section 48-851, in the 33
+county from the proceeds of the tax an amount equal to twenty per cent 34
+PERCENT of the property tax levy adopted by the district for the fiscal year 35
+in which the tax will be levied, except that: 36
+1.  The amount of assistance from the county to a fire district shall 37
+be reduced as follows: 38
+(a)  Through the fiscal year that ends June 30, 2012, by the dollar 39
+amount that the fire district receives from the fire district assistance tax 40
+that exceeds three hundred thousand dollars from and after June 30 of each 41
+fiscal year. 42
+(b)  Beginning with the fiscal year that starts July 1, 2012, by the 43
+dollar amount that the fire district receives from the fire district 44
+assistance tax that exceeds four hundred thousand dollars from and after 45
+
+S.B. 1312
+
+June 30 of each fiscal year, without regard to whether the district is 1
+located in more than one county. 2
+(c)  Except as provided in paragraph 2 of this subsection, if the total 3
+amount to be paid to all districts in the county under this paragraph exceeds 4
+the amount to be raised by the levy of ten cents per one hundred dollars 5
+assessed valuation, then the county treasurer shall pay an amount less than 6
+twenty per cent PERCENT of the property tax levy of each district.  The 7
+amount to be paid by the county treasurer to each district shall be 8
+determined by multiplying the proceeds of the county fire district assistance 9
+tax against the proportion that twenty per cent PERCENT of the property tax 10
+levy of each district bears to the total of twenty per cent PERCENT of the 11
+property tax levies of all fire districts in the county. 12
+2.  For fiscal years beginning from and after July 1, 1992, the amount 13
+of assistance from the county to a fire district shall not be less than the 14
+assistance provided from and after June 30, 1991 through June 30, 1992, if, 15
+for the fiscal year in which the tax will be levied, the district levies a 16
+tax, in addition to any tax levied under section 48-806, of three dollars per 17
+one hundred dollars of assessed valuation and the assessed valuation is at 18
+least ninety per cent PERCENT of the assessed valuation for the 1991 tax 19
+year.  This paragraph does not apply to fire districts subject to paragraph 20
+1, subdivision (a) or (b) of this subsection. 21
+B.  For the purpose of subsection A of this section, the property tax 22
+levy of the fire district shall include in lieu contributions pursuant to 23
+chapter 1, article 8 of this title but shall not include property tax levies 24
+to be applied to the payment of principal and interest on bonds issued 25
+pursuant to section 48-806. 26
+C.  Beginning with the fiscal year that starts July 1, 2012, a 27
+consolidated district shall not receive more than four hundred thousand 28
+dollars in fire district assistance tax monies, without regard to whether the 29
+consolidated district is located in more than one county. 30
+D.  Beginning with the fiscal year that starts July 1, 2012, if two or 31
+more fire districts merge to form a consolidated district and the total of 32
+the amounts received by each fire district from the fire district assistance 33
+tax is less than four hundred thousand dollars, the consolidated district may 34
+continue to receive monies until its receipts total four hundred thousand 35
+dollars, as prescribed in subsection A of this section, without regard to 36
+whether the consolidated district is located in more than one county. 37
+E.  The board, based on the budget submitted by the district, shall 38
+levy, in addition to any tax levied as provided in section 48-806, a tax not 39
+to exceed three dollars twenty-five cents per one hundred dollars of assessed 40
+valuation, or the amount of the levy in the preceding tax year multiplied by 41
+1.08, whichever levy is less, and minus any amounts required to reduce the 42
+levy pursuant to subsection H of this section, against all property situated 43
+within the district boundaries and appearing on the last assessment roll.  44
+The levy shall be made and the taxes collected in the manner, at the time and 45
+by the officers provided by law for the collection of general county taxes. 46
+
+S.B. 1312
+
+F.  The qualified electors of the district, voting in an election as 1
+prescribed by subsection G of this section, may authorize the board to levy a 2
+tax exceeding the limits prescribed by subsection E of this section under 3
+one, but not both, of the following options: 4
+1.  The electors may authorize a permanent override allowing annual 5
+levies without reference to the levy in the preceding tax year, but remaining 6
+subject to the tax rate limit of three dollars twenty-five cents per one 7
+hundred dollars of assessed valuation.  An election for the purposes of this 8
+paragraph must be held at a regularly scheduled general election held on the 9
+first Tuesday following the first Monday in November as prescribed by section 10
+16-204, subsection B, paragraph 1, subdivision (d) F. 11
+2.  If the net assessed valuation of all property in the district 12
+declines by a combined total of twenty per cent PERCENT or more over two 13
+consecutive valuation years, the electors voting at the next regularly 14
+scheduled general election held on the first Tuesday following the first 15
+Monday in November as prescribed by section 16-204, subsection B, paragraph 16
+1, subdivision (d) F may authorize an override for five consecutive tax years 17
+allowing annual levies that are exempt from the tax rate limit of three 18
+dollars twenty-five cents, but subject to an annual levy limit of the amount 19
+of the levy in the preceding tax year multiplied by 1.05.  After the fifth 20
+tax year, the district is again subject to the limits prescribed by 21
+subsection E of this section, computed by multiplying the levy beginning in 22
+the year preceding the override by 1.08 for each year through the current tax 23
+year. 24
+G.  The call for an override election held for the purposes of 25
+subsection F of this section must state: 26
+1.  The purpose for requesting additional secondary property tax 27
+revenue for the district. 28
+2.  If the voters approve the levy: 29
+(a)  The maximum dollar amount of secondary property tax that may be 30
+collected in the first year compared to the existing maximum secondary 31
+property tax levy prescribed in subsection E of this section. 32
+(b)  The estimated secondary property tax rate to fund the proposed 33
+levy under subdivision (a) OF THIS PARAGRAPH in the first tax year compared 34
+to the secondary property tax rate levied in the current year. 35
+H.  If the district annexes additional territory, the limit under 36
+subsection E of this section shall be adjusted by applying the district's tax 37
+rate to the assessed valuation of the annexed property in the preceding tax 38
+year.  If districts are merged or consolidated under this chapter, the 39
+limitation under this subsection in the first year after the districts are 40
+merged or consolidated is the total of the levies of the merged or 41
+consolidated districts in the preceding tax year multiplied by 1.08 or the 42
+amount of the levies allowed by the maximum rate prescribed by subsection E 43
+of this section, whichever is less. 44
+I.  The district shall maintain any property tax revenues collected in 45
+excess of the sum of the amounts of taxes collectible pursuant to section 46
+
+S.B. 1312
+
+42-17054 and the allowable levy determined under subsection E of this section 1
+in a separate fund and used to reduce the property tax levy in the following 2
+tax year. 3
+J.  The levy limit under this section is considered to be increased 4
+each year to the maximum limit permissible under subsection E of this section 5
+regardless of whether the district actually levies taxes up to the maximum 6
+permissible amount in that year. 7
+K.  The county treasurer shall keep the money received from taxes 8
+levied pursuant to subsection E of this section in a separate fund known as 9
+the "fire district general fund" of the district for which collected.  Any 10
+surplus remaining in the fire district general fund at the end of the fiscal 11
+year shall be credited to the fire district general fund of the district for 12
+which it was collected for the succeeding fiscal year and after subtraction 13
+of accounts payable and encumbrances, shall be used to reduce the property 14
+tax levy in the following tax year. 15
+L.  A fire district may maintain separate accounts with a financial 16
+institution that is authorized to do business in this state for the purpose 17
+of operating a payroll account or for holding special revenues or ambulance 18
+revenues, or both, as necessary to fulfill the district's fiduciary 19
+responsibilities. 20
+M.  A fire district, through the county treasurer, shall establish the 21
+relevant governmental funds necessary for the proper management and fiscal 22
+accountability of district monies from property taxes, grants, contributions 23
+and donations, as defined by the government accounting standards board. 24
+Unless the monies received are legally restricted by contract, agreement or 25
+law, those monies may be transferred between fund accounts according to the 26
+original or amended budget of the fire district. 27
+N.  A fire district shall reconcile all balance sheet accounts for 28
+accounts for each calendar month of the fiscal year within thirty days after 29
+the end of that calendar month.  The fire district board shall review the 30
+reconciled balance sheet accounts monthly, EXCEPT THAT FOR A FIRE DISTRICT 31
+THAT IS GOVERNED BY A THREE-MEMBER BOARD, THE BOARD MAY REVIEW THE RECONCILED 32
+BALANCE SHEET ACCOUNTS EVERY TWO MONTHS. 33
+O.  A fire district shall produce monthly financial reports to include 34
+a register of checks, warrants and deposits, a statement of financial 35
+activities and a statement of net assets for each calendar month.  A fire 36
+district shall produce a cash flow projection report for each fiscal year.  37
+The cash flow projection report shall be updated monthly with the actual 38
+revenues and expenditures from the preceding month.  Each month, the fire 39
+district board shall review the financial reports, the updated cash flow 40
+projections report and all month-end fund statements and reports of the 41
+preceding month to include those reports provided by the county treasurer and 42
+each of the financial institutions in which the district maintains an 43
+account, EXCEPT THAT FOR A FIRE DISTRICT THAT IS GOVERNED BY A THREE-MEMBER 44
+BOARD, THE BOARD MAY REVIEW THE REPORTS AND STATEMENTS PRESCRIBED BY THIS 45
+SUBSECTION EVERY TWO MONTHS.  Any financial report or cash flow projection 46
+
+S.B. 1312
+
+report that would indicate that the district is likely to violate section 1
+48-805.02, subsection D, paragraph 1 or that would indicate an adverse impact 2
+on the ongoing operations or liquidity of the district shall be reported by 3
+the fire district board chairman in writing and delivered by certified mail 4
+to the county treasurer and the county board of supervisors within ten days 5
+after the discovery. 6
+P.  Notwithstanding section 11-605, a fire district may register 7
+warrants only if separate accounts are maintained by the county treasurer for 8
+each governmental fund of a fire district.  Warrants may only be registered 9
+on the maintenance and operation account, the unrestricted capital outlay 10
+account and the special revenue account, and only if the total cash balance 11
+of all three accounts is insufficient to pay the warrants and after any 12
+revolving line of credit has been expended as prescribed in section 11-635. 13
+Q.  When a fire district has adopted a budget and the board of 14
+supervisors has levied a fire district tax as provided in subsection E of 15
+this section and the district has insufficient money in its general fund with 16
+the county treasurer to operate the district, the chairman of the board, on 17
+or after August 1 of each year, may draw warrants for the purposes prescribed 18
+in section 48-805 on the county treasurer, payable on November 1 of that year 19
+or on April 1 of the succeeding year.  The aggregate amounts of the warrants 20
+may not exceed ninety per cent PERCENT of the taxes levied by the county for 21
+the district's current fiscal year.  If the treasurer cannot pay a warrant 22
+for lack of funds in the fire district general fund, the warrant shall be 23
+endorsed, be registered, bear interest and be redeemed as provided by law for 24
+county warrants, except that the warrants are payable only from the fire 25
+district general fund.  26
+Sec. 5.  Section 48-820, Arizona Revised Statutes, is amended to read: 27
+48-820.  Election to merge fire districts; notice; hearing; 28
+approval; joint meeting; merged district board 29
+A.  Except as provided in subsection K of this section, the board of 30
+supervisors shall make an order calling for an election to decide whether to 31
+merge fire districts when a resolution for merger from each district is 32
+submitted to the board.  The board of supervisors shall not make an order 33
+calling for an election to merge fire districts more frequently than once 34
+every two years.  Whether or not the districts are merged, the fire districts 35
+shall reimburse the counties for the expenses of the election, including the 36
+cost of mailing any notices required pursuant to this section.  If the 37
+proposed district is located in more than one county, the resolutions shall 38
+be submitted to the board of supervisors of the county in which the majority 39
+of the assessed valuation of the proposed district is located.  The words 40
+appearing on the ballot shall be "(insert fire districts' names) merge as a 41
+fire district--yes" and "(insert fire districts' names) merge as fire 42
+district--no."  43
+B.  Except for a district organized pursuant to article 3 of this 44
+chapter, at least six days but not more than twenty days after the election, 45
+the board of supervisors shall meet and canvass the returns, and if it is 46
+
+S.B. 1312
+
+determined that a majority of the votes cast at the election in each of the 1
+affected districts is in favor of merging the fire districts, the board shall 2
+enter that fact on its minutes.  3
+C.  For a district organized pursuant to article 3 of this chapter, 4
+within fourteen days after the election, the board of supervisors shall meet 5
+and canvass the returns, and if it is determined that a majority of the votes 6
+cast at the election in each of the affected districts is in favor of merging 7
+the fire districts, the board shall enter the fact on its minutes. 8
+D.  Except as prescribed in subsection E of this section, two or more 9
+fire districts may merge if the governing body of each affected fire 10
+district, by a majority vote of the members of each governing body, adopts a 11
+resolution declaring that a merger be considered and a public hearing be held 12
+to determine if a merger would be in the best interests of the district and 13
+would promote public health, comfort, convenience, necessity or welfare. 14
+After each district adopts such a resolution, the governing body by first 15
+class mail shall send written notice of the resolution, its purpose and 16
+notice of the day, hour and place of a hearing on the proposed merger to each 17
+owner of taxable property within the boundaries of the district.  The notice 18
+shall contain the name and A GENERAL description of the boundaries of each 19
+district proposed to be merged and a detailed, accurate map of the area to be 20
+included in the merger.  The notice also shall contain an estimate of the 21
+assessed value of the merged district, the estimated change in property tax 22
+liability for a typical resident of the proposed merged district and a list 23
+of the benefits and injuries that may result from the proposed merged 24
+district.  No new territory may be included as a result of the merger. 25
+E.  A noncontiguous county island fire district formed pursuant to 26
+section 48-851 shall not merge with a fire district formed pursuant to 27
+section 48-261. 28
+F.  The clerk of the governing body shall post notice in at least three 29
+conspicuous public places in the district and shall also publish notice twice 30
+in a daily newspaper of general circulation in the county in which the 31
+district is located, at least ten days before the public hearing.  The clerk 32
+of each governing body affected by the proposed merger shall also mail notice 33
+and a copy of the resolution in support of considering the merger to the 34
+chairman of the board of supervisors of the county or counties in which the 35
+affected districts are located.  The chairman of the board of supervisors 36
+shall order a review of the proposed merger and shall submit written comments 37
+to the governing body of each fire district located in that county within ten 38
+days after receipt of the notice.  39
+G.  At the hearing, each governing body of the district shall consider 40
+the comments of the board of supervisors, hear those persons who appear for 41
+or against the proposed merger and determine whether the proposed merger will 42
+promote public health, comfort, convenience, necessity or welfare.  If, after 43
+the public hearing each of the governing bodies of the districts affected by 44
+the proposed merger adopt a resolution by a majority vote that the merger 45
+will promote public health, comfort, convenience, necessity or welfare, each 46
+
+S.B. 1312
+
+of the governing bodies of the districts affected by the proposed merger 1
+shall submit to the board of supervisors the resolutions that call for an 2
+election. 3
+H.  Before considering any resolution of merger pursuant to this 4
+section, a governing body shall obtain written consent to the merger from any 5
+single taxpayer residing within each of the affected districts who owns 6
+thirty per cent PERCENT or more of the net assessed valuation of the total 7
+net assessed valuation of the district.  If written consent contemplated by 8
+this subsection is not obtained, subsections A and B OF THIS SECTION apply, 9
+and the merger may only be accomplished by election.  IF ONE OF THE AFFECTED 10
+DISTRICTS DOES NOT HAVE A SINGLE TAXPAYER RESIDING IN THE DISTRICT WHO OWNS 11
+THIRTY PERCENT OR MORE OF THE NET ASSESSED VALUATION OF THE TOTAL NET 12
+ASSESSED VALUATION OF THE DISTRICT, THIS SUBSECTION DOES NOT APPLY TO THAT 13
+DISTRICT AND WRITTEN CONSENT IS NOT REQUIRED FOR THAT DISTRICT. 14
+I.  If the merger is approved as provided by subsection B or K of this 15
+section, within thirty days after the approval, the governing body of the 16
+affected district with the largest population shall call a joint meeting of 17
+the governing bodies of all of the affected districts.  At the joint meeting, 18
+a majority of the members of the governing body of each affected district 19
+constitutes a quorum for the purpose of transacting business.  The members of 20
+the governing body shall appoint a total of five persons from those currently 21
+serving on the governing bodies who shall complete their regular terms of 22
+office, except that no more than three of the persons appointed may serve 23
+terms that end in the same year.  No more than three members shall be 24
+appointed from the same fire district board.  Subsequent terms of office for 25
+district board members shall be filled by election of board members who shall 26
+be qualified electors of the merged district. 27
+J.  The appointed governing body shall immediately meet and organize 28
+itself and elect from its members a chairman and a clerk.   THE APPOINTED 29
+GOVERNING BODY SHALL IMMEDIATELY HAVE THE POWERS AND DUTIES PRESCRIBED BY LAW 30
+FOR GOVERNANCE AND OPERATION OF THE NEWLY MERGED DISTRICT.   The appointed 31
+board by resolution shall declare the districts merged and each affected 32
+district joined.  The governing board by resolution shall declare  AND the 33
+name of the newly merged fire district.  The resolution and the names of the 34
+new board members for the newly organized district shall be sent to the board 35
+of supervisors, and the districts are merged effective thirty days after the 36
+adoption of the resolution.  IF THE NEWLY MERGED DISTRICT IS AUTHORIZED TO 37
+OPERATE AN AMBULANCE SERVICE PURSUANT TO TITLE 36, CHAPTER 21.1, ARTICLE 2, 38
+THE NAME OF THE AMBULANCE SERVICE SHALL BE CHANGED ADMINISTRATIVELY BY THE 39
+DIRECTOR OF THE DEPARTMENT OF HEALTH SERVICES TO THE NAME OF THE NEWLY MERGED 40
+DISTRICT AND A HEARING ON THE MATTER IS NOT REQUIRED PURSUANT TO SECTION 41
+36-2234. 42
+K.  THE MERGER OF TWO OR MORE FIRE DISTRICTS PURSUANT TO THIS SECTION 43
+OR THE CONSOLIDATION WITH ONE OR MORE FIRE DISTRICTS PURSUANT TO SECTION 44
+48-822 SHALL NOT EXPAND THE BOUNDARIES OF AN EXISTING CERTIFICATE OF 45
+NECESSITY UNLESS AUTHORIZED PURSUANT TO TITLE 36, CHAPTER 21.1, ARTICLE 2. 46
+
+S.B. 1312
+
+K.  L.  If the requirements of subsection H of this section are met and 1
+each of the governing body votes required by subsections D and SUBSECTION G 2
+of this section are unanimous, the following apply: 3
+1.  The governing bodies of each district may choose to merge by 4
+unanimous resolution without an election and subsections A and B of this 5
+section do not apply. 6
+2.  The governing bodies of each district may choose to hold an 7
+election on the question of merger and subsections A and B of this section 8
+apply.  9
+Sec. 6.  Section 48-821, Arizona Revised Statutes, is amended to read: 10
+48-821.  Disposition of assets on merger of fire districts 11
+A.  If fire districts established under this article are merged, all 12
+the equipment, assets and liabilities of the affected districts shall be 13
+transferred to the fire district created by the merger. 14
+B.  All assets and liabilities of whatever description and all books 15
+and records belonging to the fire fighters' relief and pension fund of merged 16
+fire districts shall be transferred to and become the property of the fire 17
+fighters' relief and pension fund of the fire district created by the merger. 18
+C.  ON MERGER OF FIRE DISTRICTS PURSUANT TO SECTION 48-820, THE FIRE 19
+DISTRICTS THAT WERE MERGED ARE DISSOLVED BY OPERATION OF LAW AND NO LONGER 20
+EXIST AND THE NEWLY ORGANIZED AND MERGED FIRE DISTRICT IS A SEPARATE AND NEW 21
+LEGAL ENTITY BY OPERATION OF LAW.  22
+Sec. 7.  Section 48-822, Arizona Revised Statutes, is amended to read: 23
+48-822.  Election to consolidate fire districts; resolution; 24
+hearing 25
+A.  Except as provided in subsection E of this section, the board of 26
+supervisors shall make an order calling for an election to decide whether to 27
+consolidate fire districts when a resolution for consolidation of fire 28
+districts from each district is submitted to the board of supervisors.  The 29
+board of supervisors shall not make an order calling for an election to 30
+consolidate fire districts more frequently than once every two years.  31
+Whether or not the districts are consolidated, the fire districts shall 32
+reimburse the counties for the expenses of the election, including the cost 33
+of mailing any notices.  If the proposed district is located in more than one 34
+county, the resolutions shall be submitted to the board of supervisors of the 35
+county in which the majority of the assessed valuation of the proposed 36
+district is located.  The words appearing on the ballot shall be "(insert 37
+fire districts' names) consolidate as a fire district-–yes" and "(insert fire 38
+districts' names) consolidate as fire district-–no."  39
+B.  Within fourteen days after the election, the board of supervisors 40
+shall meet and canvass the returns, and if it is determined that a majority 41
+of the votes cast at the election in each of the affected districts is in 42
+favor of consolidating the fire districts, the board shall enter that fact on 43
+its minutes.  44
+
+S.B. 1312
+
+C.  Except as proscribed by subsection D of this section, a fire 1
+district may consolidate with one or more other fire districts formed 2
+pursuant to section 48-261 as follows: 3
+1.  A resolution requesting the consolidation of a fire district is 4
+passed by a majority vote of the governing body requesting consolidation into 5
+another fire district.  The requesting district shall send by first class 6
+mail the notice of request to consolidate districts to the fire district in 7
+which the consolidation is requested. 8
+2.  On receipt of the resolution requesting consolidation, and on 9
+approval by majority vote of the governing body receiving the request, two or 10
+more fire districts may consolidate if the governing body of each affected 11
+fire district by a majority vote of the members of each governing body adopts 12
+a resolution declaring that a consolidation be considered and a public 13
+hearing be held to determine if a consolidation would be in the best interest 14
+of the districts and would promote the public health, comfort, convenience, 15
+necessity or welfare.  After each district adopts such a resolution, the 16
+governing body by first class mail shall send written notice of the 17
+resolution, its purpose and notice of the day, hour and place of a hearing on 18
+the proposed consolidation to each owner of taxable property within the 19
+boundaries of the district.  The notice shall contain the name and A GENERAL 20
+description of the boundaries of each district that is proposed to be 21
+consolidated and a detailed, accurate map of the area to be included in the 22
+consolidation.  The notice also shall contain an estimate of the assessed 23
+value of the consolidated district, the estimated change in the property tax 24
+liability for a typical resident of the proposed consolidated district and a 25
+list of the benefits and injuries that may result from the proposed 26
+consolidated district.  No new territory may be included as a result of the 27
+consolidation.  28
+3.  The clerk of the governing body of the fire districts affected by 29
+the proposed consolidation shall post notice in at least three conspicuous 30
+public places in the district and also shall publish notice twice in a daily 31
+newspaper of general circulation in the county in which the district is 32
+located at least ten days before the public hearing.  The clerk of each 33
+governing body affected by the proposed consolidation shall also mail notice 34
+and a copy of the resolution in support of considering consolidation to the 35
+chairman of the board of supervisors of the county or counties in which the 36
+affected districts are located.  The chairman of the board of supervisors 37
+shall order a review of the proposed consolidation and shall submit written 38
+comments to the governing body of each fire district located in the county 39
+within ten days after receipt of the notice. 40
+4.  At the hearing, the governing body of the district shall consider 41
+the comments of the board of supervisors, hear those persons who appear for 42
+or against the proposed consolidation and determine whether the proposed 43
+consolidation will promote the public health, comfort, convenience, necessity 44
+or welfare.  If, after the public hearing, each of the governing bodies of 45
+the districts affected by the proposed consolidation adopt a resolution by a 46
+
+S.B. 1312
+
+majority vote that the consolidation will promote the public health, comfort, 1
+convenience, necessity or welfare, each of the governing bodies of the 2
+districts affected by the proposed consolidation shall submit the resolutions 3
+calling for an election to the board of supervisors.  4
+5.  If the proposal for consolidation is approved as provided in 5
+subsections A and B of this section, the governing body of the district into 6
+which consolidation was requested shall by resolution declare the district 7
+consolidated and each affected district joined.  Those persons currently 8
+serving as the governing body of the district into which consolidation was 9
+requested shall serve as the governing body of the newly consolidated 10
+district and complete their regular terms of office.  The newly consolidated 11
+district governing body shall consist of at least five members  WHO SHALL 12
+IMMEDIATELY HAVE THE POWERS AND DUTIES PRESCRIBED BY LAW FOR GOVERNANCE AND 13
+OPERATION OF THE NEWLY CONSOLIDATED DISTRICT. 14
+6.  If the consolidation results in a new district population that is 15
+greater than fifty thousand persons, the new governing board may appoint an 16
+additional two members to serve until the next general election at which time 17
+the newly elected member with the highest number of votes serves a four year 18
+term and the other member serves a two year term.  Thereafter, the term of 19
+office for these two new members is four years. 20
+7.  The governing body by resolution shall declare the name of the 21
+newly consolidated fire district.  IF THE NEWLY CONSOLIDATED FIRE DISTRICT IS 22
+AUTHORIZED TO OPERATE AN AMBULANCE SERVICE PURSUANT TO TITLE 36, CHAPTER 23
+21.1, ARTICLE 2, THE NAME OF THE AMBULANCE SERVICE SHALL BE CHANGED 24
+ADMINISTRATIVELY BY THE DIRECTOR OF THE DEPARTMENT OF HEALTH SERVICES TO THE 25
+NAME OF THE NEWLY CONSOLIDATED DISTRICT AND A HEARING ON THE MATTER IS NOT 26
+REQUIRED PURSUANT TO SECTION 36-2234. 27
+8.  If a proposed consolidated district would include property located 28
+in an incorporated city or town, in addition to the other requirements of 29
+this section, the governing body of the district shall approve the creation 30
+of the consolidated district only if the governing body of the city or town 31
+endorses the creation by ordinance or resolution. 32
+9.  Before considering any resolution of consolidation pursuant to this 33
+section, a governing body shall obtain written consent to the consolidation 34
+from any single taxpayer residing within each of the affected districts who 35
+owns thirty per cent PERCENT or more of the net assessed valuation of the 36
+total net assessed valuation of the district.  IF ONE OF THE AFFECTED 37
+DISTRICTS DOES NOT HAVE A SINGLE TAXPAYER RESIDING IN THE DISTRICT WHO OWNS 38
+THIRTY PERCENT OR MORE OF THE NET ASSESSED VALUATION OF THE TOTAL NET 39
+ASSESSED VALUATION OF THE DISTRICT, THIS SUBSECTION DOES NOT APPLY TO THAT 40
+DISTRICT AND WRITTEN CONSENT IS NOT REQUIRED FOR THAT DISTRICT. 41
+D.  A noncontiguous county island fire district formed pursuant to 42
+section 48-851 shall not consolidate with a fire district formed pursuant to 43
+section 48-261. 44
+E.  THE MERGER OF TWO OR MORE FIRE DISTRICTS PURSUANT TO SECTION 48-820 45
+OR THE CONSOLIDATION WITH ONE OR MORE FIRE DISTRICTS PURSUANT TO THIS SECTION 46
+
+S.B. 1312
+
+SHALL NOT EXPAND THE BOUNDARIES OF AN EXISTING CERTIFICATE OF NECESSITY 1
+UNLESS AUTHORIZED PURSUANT TO TITLE 36, CHAPTER 21.1, ARTICLE 2. 2
+E.  F.  If the requirements of subsection C, paragraph 9 of this 3
+section are met and each of the governing body votes required by SUBSECTION 4
+C, PARAGRAPH 4 OF this section are unanimous, the following apply: 5
+1.  The governing bodies of each district may choose to consolidate by 6
+unanimous resolution without an election and subsections A and B of this 7
+section do not apply. 8
+2.  The governing bodies of each district may choose to hold an 9
+election on the question of consolidation and subsections A and B of this 10
+section apply.  11
+Sec. 8.  Title 48, chapter 5, article 1, Arizona Revised Statutes, is 12
+amended by adding section 48-823, to read: 13
+48-823.  Disposition of assets on consolidation of fire 14
+districts 15
+A.  IF FIRE DISTRICTS ESTABLISHED UNDER THIS ARTICLE ARE CONSOLIDATED, 16
+ALL THE EQUIPMENT, ASSETS AND LIABILITIES OF THE AFFECTED DISTRICTS SHALL BE 17
+TRANSFERRED TO THE FIRE DISTRICT CREATED BY THE CONSOLIDATION. 18
+B.  ALL ASSETS AND LIABILITIES OF WHATEVER DESCRIPTION AND ALL BOOKS 19
+AND RECORDS BELONGING TO THE FIRE FIGHTERS' RELIEF AND PENSION FUND OF 20
+CONSOLIDATED FIRE DISTRICTS SHALL BE TRANSFERRED TO AND BECOME THE PROPERTY 21
+OF THE FIRE FIGHTERS' RELIEF AND PENSION FUND OF THE FIRE DISTRICT CREATED BY 22
+THE CONSOLIDATION. 23
+C.  ON CONSOLIDATION OF FIRE DISTRICTS PURSUANT TO SECTION 48-822, THE 24
+FIRE DISTRICTS THAT WERE CONSOLIDATED INTO ANOTHER FIRE DISTRICT ARE 25
+DISSOLVED BY OPERATION OF LAW AND NO LONGER EXIST AND THE NEWLY ORGANIZED AND 26
+CONSOLIDATED FIRE DISTRICT IS A SEPARATE AND NEW LEGAL ENTITY BY OPERATION OF 27
+LAW.  28
+
+APPROVED BY THE GOVERNOR APRIL 1, 2015.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 2, 2015.
