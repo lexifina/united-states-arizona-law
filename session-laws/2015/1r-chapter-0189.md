@@ -1,0 +1,37 @@
+# 2015 Ariz. Sess. Laws, 1R, ch. 189 (SB1368): municipalities; additional business licenses; prohibition
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fifty-second Legislature
+First Regular Session
+2015
+
+CHAPTER 189
+
+SENATE BILL 1368
+
+AN ACT
+
+AMENDING TITLE 9, CHAPTER 4, ARTICLE 8, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 9-491.01; RELATING TO BUSINESS LICENSES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1368
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 9, chapter 4, article 8, Arizona Revised Statutes, is 2
+amended by adding section 9-491.01, to read: 3
+9-491.01.  Additional business license; real estate broker or 4
+salesperson; prohibition 5
+A CITY OR TOWN MAY NOT REQUIRE A PERSON TO OBTAIN AN ADDITIONAL 6
+BUSINESS LICENSE TO DO BUSINESS WITHIN THAT CITY OR TOWN IF THE PERSON IS A 7
+REAL ESTATE BROKER OR SALESPERSON LICENSED PURSUANT TO TITLE 32, CHAPTER 20, 8
+ARTICLE 2 AND LICENSED TO DO BUSINESS IN THE CITY OR TOWN IN WHICH THE 9
+PERSON'S PRIMARY PLACE OF BUSINESS IS LOCATED.  10
+
+APPROVED BY THE GOVERNOR APRIL 2, 2015.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 2, 2015.
