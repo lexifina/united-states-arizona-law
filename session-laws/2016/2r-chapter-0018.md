@@ -1,0 +1,36 @@
+# 2016 Ariz. Sess. Laws, 2R, ch. 18 (SB1089): county property; wireless communication facilities
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fifty-second Legislature
+Second Regular Session
+2016
+
+CHAPTER 18
+
+SENATE BILL 1089
+
+AN ACT
+
+AMENDING TITLE 11, CHAPTER 2, ARTICLE 4, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 11-269.15; RELATING TO COUNTIES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1089
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 11, chapter 2, article 4, Arizona Revised Statutes, 2
+is amended by adding section 11-269.15, to read: 3
+11-269.15.  Acquisition of property for wireless communication 4
+facilities 5
+NOTWITHSTANDING SECTION 11-201, SUBSECTION A, PARAGRAPH 2, A COUNTY MAY 6
+PURCHASE, OWN, LEASE OR HOLD REAL PROPERTY OUTSIDE OF ITS TERRITORIAL LIMITS 7
+FOR THE PURPOSE OF DEVELOPING, OPERATING AND MAINTAINING WIRELESS 8
+COMMUNICATION FACILITIES THAT ARE USED FOR COUNTY GOVERNMENT PURPOSES.  9
+
+APPROVED BY THE GOVERNOR MARCH 14, 2016.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MARCH 15, 2016.
