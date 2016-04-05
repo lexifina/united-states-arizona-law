@@ -1,0 +1,35 @@
+# 2016 Ariz. Sess. Laws, 2R, ch. 104 (HB2488): sexual assault; parental rights; prohibition
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fifty-second Legislature
+Second Regular Session
+2016
+
+CHAPTER 104
+
+HOUSE BILL 2488
+
+AN ACT
+
+AMENDING TITLE 25, CHAPTER 4, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 25-416; RELATING TO LEGAL DECISION-MAKING AND PARENTING TIME.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2488
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 25, chapter 4, article 1, Arizona Revised Statutes, 2
+is amended by adding section 25-416, to read: 3
+25-416.  Sexual assault conviction; effect on rights 4
+IF A PERSON HAS BEEN CONVICTED OF SEXUAL ASSAULT UNDER SECTION 13-1406 5
+AND THE SEXUAL ASSAULT LED TO THE BIRTH OF A CHILD, THE CONVICTED PERSON HAS 6
+NONE OF THE RIGHTS PRESCRIBED IN THIS CHAPTER RELATED TO LEGAL 7
+DECISION-MAKING OR PARENTING TIME IN REGARD TO THE CHILD.  8
+
+APPROVED BY THE GOVERNOR APRIL 5, 2016.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 6, 2016.
