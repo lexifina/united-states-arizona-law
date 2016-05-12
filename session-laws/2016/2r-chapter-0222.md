@@ -1,0 +1,35 @@
+# 2016 Ariz. Sess. Laws, 2R, ch. 222 (SB1309): corporation commission; electronic filings
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fifty-second Legislature
+Second Regular Session
+2016
+
+CHAPTER 222
+
+SENATE BILL 1309
+
+AN ACT
+
+AMENDING TITLE 40, CHAPTER 2, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING
+SECTION 40-211; RELATING TO THE ARIZONA CORPORATION COMMISSION.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1309
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 40, chapter 2, article 1, Arizona Revised Statutes, 2
+is amended by adding section 40-211, to read: 3
+40-211.  Public service corporations; electronic filings 4
+NOTWITHSTANDING ANY OTHER LAW, THE COMMISSION MAY ACCEPT ELECTRONICALLY 5
+ANY DOCUMENT THAT A PUBLIC SERVICE CORPORATION IS REQUIRED TO SUBMIT PURSUANT 6
+TO THIS CHAPTER, ANY RULES ADOPTED PURSUANT TO THIS CHAPTER OR A COMMISSION 7
+ORDER.  8
+
+APPROVED BY THE GOVERNOR MAY 12, 2016.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 12, 2016.
