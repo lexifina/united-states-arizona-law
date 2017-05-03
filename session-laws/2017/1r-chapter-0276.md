@@ -1,0 +1,34 @@
+# 2017 Ariz. Sess. Laws, 1R, ch. 276 (SB1414): road signage; counties
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fifty-third Legislature
+First Regular Session
+2017
+
+CHAPTER 276
+
+SENATE BILL 1414
+
+AN ACT
+
+AMENDING TITLE 11, CHAPTER 2, ARTICLE 4, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 11-269.19; RELATING TO COUNTIES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1414
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 11, chapter 2, article 4, Arizona Revised 2
+Statutes, is amended by adding section 11-269.19, to read: 3
+11-269.19.  Road signage 4
+A COUNTY MAY PLACE A SIGN ON A ROAD THAT THE COUNTY DOES NOT 5
+MAINTAIN.  THE SIGN MAY SAY "ENTER OR PROCEED WITH CAUTION.  USE AT YOUR 6
+OWN RISK.  THIS SURFACE IS NOT MAINTAINED BY THE COUNTY". 7
+
+APPROVED BY THE GOVERNOR MAY 3, 2017.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 3, 2017.
