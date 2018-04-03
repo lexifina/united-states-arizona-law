@@ -1,0 +1,34 @@
+# 2018 Ariz. Sess. Laws, 2R, ch. 117 (HB2302): private postsecondary education board; terms
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fifty-third Legislature
+Second Regular Session
+2018
+
+CHAPTER 117
+
+HOUSE BILL 2302
+
+AN ACT
+
+AMENDING TITLE 32, CHAPTER 30, ARTICLE 3, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 32-3059; RELATING TO PRIVATE POSTSECONDARY EDUCATION.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2302
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 32, chapter 30, article 3, Arizona Revised 2
+Statutes, is amended by adding section 32-3059, to read: 3
+32-3059.  Opt-in regulation 4
+NOTWITHSTANDING ANY OTHER LAW, A PRIVATE POSTSECONDARY INSTITUTION 5
+IN THIS STATE THAT IS EXEMPT FROM REGULATION BY THE BOARD MAY NOTIFY THE 6
+BOARD THAT THE INSTITUTION IS OPTING IN TO REGULATION BY THE BOARD.  7
+
+APPROVED BY THE GOVERNOR APRIL 3, 2018.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 3, 2018.
