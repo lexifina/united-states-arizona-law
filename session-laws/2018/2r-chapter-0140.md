@@ -1,0 +1,74 @@
+# 2018 Ariz. Sess. Laws, 2R, ch. 140 (HB2545): EORP; cost-of-living adjustment.
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fifty-third Legislature
+Second Regular Session
+2018
+
+CHAPTER 140
+
+HOUSE BILL 2545
+
+AN ACT
+
+REPEALING SECTIONS 38-818, 38-818.01, 38-818.02, 38-818.03 AND 38-819,
+ARIZONA REVISED STATUTES; AMENDING TITLE 38, CHAPTER 5, ARTICLE 3, ARIZONA
+REVISED STATUTES, BY ADDING SECTION 38-818.04; AMENDING LAWS 2017, CHAPTER
+163, SECTION 24; RELATING TO PUBLIC RETIREMENT PLANS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2545
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Repeal 2
+Sections 38-818, 38-818.01, 38-818.02, 38-818.03 and 38-819, Arizona 3
+Revised Statutes, are repealed. 4
+Sec. 2.  Title 38, chapter 5, article 3, Arizona Revised Statutes, 5
+is amended by adding section 38-818.04, to read: 6
+38-818.04.  Cost-of-living adjustment 7
+A.  EACH RETIRED MEMBER OR SURVIVOR OF A RETIRED MEMBER IS ELIGIBLE 8
+TO RECEIVE A COMPOUNDING COST-OF-LIVING ADJUSTMENT IN THE BASE BENEFIT AS 9
+PROVIDED IN THIS SECTION. THE FIRST PAYMENT UNDER THIS SECTION SHALL BE 10
+MADE IMMEDIATELY FOLLOWING THE FIRST YEAR THE COST-OF-LIVING ADJUSTMENT 11
+SPECIFIED IN SUBSECTION C OF THIS SECTION IS PAID.  THE COST-OF-LIVING 12
+ADJUSTMENT SHALL BE MADE ON JULY 1 EACH YEAR THEREAFTER. 13
+B.  A RETIRED MEMBER OR A SURVIVOR OF A RETIRED MEMBER SHALL RECEIVE 14
+ANNUALLY A COST-OF-LIVING ADJUSTMENT IN THE BASE BENEFIT BASED ON THE 15
+AVERAGE ANNUAL PERCENTAGE CHANGE IN THE METROPOLITAN PHOENIX-MESA CONSUMER 16
+PRICE INDEX PUBLISHED BY THE UNITED STATES DEPARTMENT OF LABOR, BUREAU OF 17
+LABOR STATISTICS, WITH THE IMMEDIATELY PRECEDING YEAR AS THE BASE YEAR FOR 18
+MAKING THE DETERMINATION, NOT TO EXCEED ANNUALLY TWO PERCENT OF THE 19
+RETIRED MEMBER'S OR SURVIVOR'S BASE BENEFIT. 20
+C.  IN THE FIRST YEAR OF A MEMBER'S RETIREMENT, THE COST-OF-LIVING 21
+ADJUSTMENT SPECIFIED IN SUBSECTION B OF THIS SECTION SHALL BE PRORATED 22
+BASED ON THE DATE OF RETIREMENT. 23
+D.  THE PLAN ACTUARY SHALL INCLUDE THE PROJECTED COST OF PROVIDING 24
+THE COST-OF-LIVING ADJUSTMENT SPECIFIED IN SUBSECTION B OF THIS SECTION IN 25
+THE CALCULATION OF NORMAL COST AND ACCRUED LIABILITY.  26
+Sec. 3.  Laws 2017, chapter 163, section 24 is amended to read: 27
+Sec. 24.  Conditional enactment 28
+Section 38-885.01, Arizona Revised Statutes, as amended by this act 29
+LAWS 2017, CHAPTER 163, SECTION 14, sections 38-905, 38-905.01, 38-905.02, 30
+38-905.03 and 38-905.04, Arizona Revised Statutes, as repealed by this act 31
+LAWS 2017, CHAPTER 163, SECTION 20 , section 38-905.05, Arizona Revised 32
+Statutes, as added by this act LAWS 2017, CHAPTER 163, SECTION 21 and 33
+section 38-911, Arizona Revised Statutes, as amended by this act  LAWS 34
+2017, CHAPTER 163, SECTION 22 , do not become effective unless the 35
+Constitution of Arizona is amended as prescribed in Senate HOUSE  36
+concurrent resolution 1023 2032 , fifty-third legislature, first SECOND  37
+regular session, by vote of the people at the next general election. 38
+Sec. 4.  Conditional enactment 39
+Sections 38-818, 38-818.01, 38-818.02, 38-818.03 and 38-819, Arizona 40
+Revised Statutes, as repealed by this act, and section 38-818.04, Arizona 41
+Revised Statutes, as added by this act, do not become effective unless the 42
+Constitution of Arizona is amended as prescribed in House concurrent 43
+resolution 2032, fifty-third legislature, second regular session, by vote 44
+of the people at the next general election. 45
+
+APPROVED BY THE GOVERNOR APRIL 5, 2018.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 5, 2018.
