@@ -1,0 +1,44 @@
+# 2018 Ariz. Sess. Laws, 2R, ch. 196 (HB2083): insurance contracts
+
+House Engrossed
+
+State of Arizona
+House of Representatives
+Fifty-third Legislature
+Second Regular Session
+2018
+
+CHAPTER 196
+
+HOUSE BILL 2083
+
+AN ACT
+
+AMENDING SECTION 20-1119, ARIZONA REVISED STATUTES; RELATING TO INSURANCE
+CONTRACTS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2083
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 20-1119, Arizona Revised Statutes, is amended to 2
+read: 3
+20-1119.  Construction of policies; translation; disclaimer 4
+A.  Every insurance contract shall be construed according to the 5
+entirety of its terms and conditions as set forth in the policy and as 6
+amplified, extended or modified by any rider, endorsement or application 7
+attached to and made a part of the policy. 8
+B.  AN INSURANCE POLICY THAT IS TRANSLATED INTO A LANGUAGE OTHER 9
+THAN ENGLISH AND THAT IS ISSUED FOR DELIVERY BY AN INSURER IN THIS STATE 10
+DOES NOT AMPLIFY, EXTEND OR MODIFY THE TERMS OF THE ENGLISH LANGUAGE 11
+VERSION OF THE POLICY IF THE POLICY CONTAINS A DISCLAIMER THAT IS 12
+PROMINENTLY DISPLAYED ON THE COVER PAGE OR A PAGE THAT CORRESPONDS TO THE 13
+COVER PAGE IN A CONTRASTING COLOR OR BOLD-FACED TYPE IN THE TRANSLATED 14
+LANGUAGE AND THAT STATES:  "THE ENGLISH LANGUAGE VERSION OF THIS POLICY 15
+CONTROLS IN THE EVENT OF A CONFLICT OR VARYING INTERPRETATION OF THE 16
+COVERAGE PROVIDED UNDER THIS POLICY".  17
+
+APPROVED BY THE GOVERNOR APRIL 12, 2018.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 13, 2018.
