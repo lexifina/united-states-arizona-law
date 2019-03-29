@@ -1,0 +1,42 @@
+# 2019 Ariz. Sess. Laws, 1R, ch. 37 (SB1017): ASRS; paying interest; authorization
+
+Senate Engrossed
+
+State of Arizona
+Senate
+Fifty-fourth Legislature
+First Regular Session
+2019
+
+CHAPTER 37
+
+SENATE BILL 1017
+
+AN ACT
+
+AMENDING TITLE 38, CHAPTER 5, ARTICLE 2, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 38-719; AMENDING TITLE 38, CHAPTER 5, ARTICLE 2.1, ARIZONA
+REVISED STATUTES, BY ADDING SECTION 38-797.15; RELATING TO THE ARIZONA
+STATE RETIREMENT SYSTEM.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1017
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 38, chapter 5, article 2, Arizona Revised 2
+Statutes, is amended by adding section 38-719, to read: 3
+38-719.  Interest paid to members and employers 4
+ASRS MAY NOT PAY INTEREST ON ANY AMOUNT PAID TO A MEMBER, AN 5
+ALTERNATE PAYEE OR AN EMPLOYER PURSUANT TO THIS ARTICLE UNLESS 6
+SPECIFICALLY AUTHORIZED BY THIS ARTICLE.  7
+Sec. 2.  Title 38, chapter 5, article 2.1, Arizona Revised Statutes, 8
+is amended by adding section 38-797.15, to read: 9
+38-797.15.  Interest paid to members and employers 10
+ASRS MAY NOT PAY INTEREST ON ANY AMOUNT PAID TO A MEMBER, AN 11
+ALTERNATE PAYEE OR AN EMPLOYER PURSUANT TO THIS ARTICLE UNLESS 12
+SPECIFICALLY AUTHORIZED BY THIS ARTICLE.  13
+
+APPROVED BY THE GOVERNOR MARCH 29, 2019.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MARCH 29, 2019.
