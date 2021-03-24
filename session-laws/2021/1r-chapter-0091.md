@@ -1,0 +1,38 @@
+# 2021 Ariz. Sess. Laws, 1R, ch. 91 (HB2020): schools; child care; reduced fees
+
+House Engrossed
+
+schools; child care; reduced fees
+
+State of Arizona
+House of Representatives
+Fifty-fifth Legislature
+First Regular Session
+2021
+
+CHAPTER 91
+
+HOUSE BILL 2020
+
+AN ACT
+
+AMENDING TITLE 15, CHAPTER 1, ARTICLE 1, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 15-120.01; RELATING TO CHILD CARE SERVICES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2020
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 15, chapter 1, article 1, Arizona Revised 2
+Statutes, is amended by adding section 15-120.01, to read: 3
+15-120.01.  Public schools; child care services; reduced fees 4
+A PUBLIC SCHOOL THAT PROVIDES OR CONTRACTS FOR CHILD CARE SERVICES 5
+MAY REDUCE THE FEE A PUBLIC SCHOOL EMPLOYEE PAYS FOR THE CHILD CARE 6
+SERVICES IF THE COST THE PUBLIC SCHOOL PAYS FOR THOSE SERVICES IS NOT 7
+GROSSLY DISPROPORTIONATE TO THE TOT AL CONSIDERATION RECEIVED FROM THE 8
+EMPLOYEE.  9
+
+APPROVED BY THE GOVERNOR MARCH 24, 2021.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MARCH 24, 2021.
