@@ -1,0 +1,40 @@
+# 2021 Ariz. Sess. Laws, 1R, ch. 201 (HB2770): mask mandates; business exception
+
+House Engrossed
+
+mask mandates; business exception
+
+State of Arizona
+House of Representatives
+Fifty-fifth Legislature
+First Regular Session
+2021
+
+CHAPTER 201
+
+HOUSE BILL 2770
+
+AN ACT
+
+AMENDING TITLE 44, ARIZONA REVISED STATUTES, BY ADDING CHAPTER 38;
+RELATING TO BUSINESSES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2770
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 44, Arizona Revised Statutes, is amended by adding 2
+chapter 38, to read: 3
+CHAPTER 38 4
+BUSINESSES EXEMPT FROM MASK MANDATE 5
+ARTICLE 1.  GENERAL PROVISIONS 6
+44-7951.  Businesses exempt from mask mandate 7
+NOTWITHSTANDING ANY OTHER LAW, A BUSINESS IN THIS STATE IS NOT 8
+REQUIRED TO ENFORCE ON ITS PREMISES A MASK MANDATE THAT IS ESTABLISHED BY 9
+THIS STATE, A CITY, TOWN OR COUNTY OR ANY OTHER JURISDICTION OF THIS 10
+STATE.  11
+
+APPROVED BY THE GOVERNOR APRIL 9, 2021.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 9, 2021.
