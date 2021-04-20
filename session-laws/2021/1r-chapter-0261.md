@@ -1,0 +1,48 @@
+# 2021 Ariz. Sess. Laws, 1R, ch. 261 (HB2310): municipalities; counties; law enforcement budgets
+
+Senate Engrossed House Bill
+
+municipalities; counties; law enforcement budgets
+(now: executive orders; review; attorney general)
+
+State of Arizona
+House of Representatives
+Fifty-fifth Legislature
+First Regular Session
+2021
+
+CHAPTER 261
+
+HOUSE BILL 2310
+
+AN ACT
+
+AMENDING TITLE 41, CHAPTER 8, ARTICLE 1, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 41-1304.07; RELATING TO LEGISLATIVE COUNCIL.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2310
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 41, chapter 8, article 1, Arizona Revised 2
+Statutes, is amended by adding section 41-1304.07, to read: 3
+41-1304.07.  Presidential executive orders; review; attorney 4
+general 5
+A.  AT THE REQUEST OF ONE OR MORE MEMBERS OF THE LEGISLATURE, THE 6
+EXECUTIVE DIRECTOR OF THE LEGISLATIVE COUNCIL SHALL REVIEW ANY EXECUTIVE 7
+ORDER ISSUED BY THE PRESIDENT OF THE UNITED STATES THAT HAS NOT BEEN 8
+AFFIRMED BY A VOTE OF CONGRESS AND SIGNED INTO LAW AS PRESCRIBED BY THE 9
+CONSTITUTION OF THE UNITED STATES. 10
+B.  ON REVIEW, A MEMBER OF THE LEGISLATURE MAY RECOMMEND TO THE 11
+ATTORNEY GENERAL THAT THE ORDER BE FURTHER EXAMINED BY THE ATTORNEY 12
+GENERAL TO DETERMINE THE LEGALITY OF THE ORDER.  IF THE ATTORNEY GENERAL 13
+DETERMINES THE ORDER IS ILLEGAL, THE ATTORNEY GENERAL MAY FILE A 14
+DECLARATORY JUDGMENT ACTION IN FEDERAL DISTRICT COURT.  15
+Sec. 2.  Applicability 16
+This act applies only to executive orders that are issued from and 17
+after the effective date of this act. 18
+
+APPROVED BY THE GOVERNOR APRIL 20, 2021.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 20, 2021.
