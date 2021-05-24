@@ -1,0 +1,40 @@
+# 2021 Ariz. Sess. Laws, 1R, ch. 380 (HB2794): election deadlines; modifications prohibited
+
+House Engrossed
+
+election deadlines; modifications prohibited
+
+State of Arizona
+House of Representatives
+Fifty-fifth Legislature
+First Regular Session
+2021
+
+CHAPTER 380
+
+HOUSE BILL 2794
+
+AN ACT
+
+AMENDING TITLE 16, CHAPTER 4, ARTICLE 1, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 16-407.01; RELATING TO CONDUCT OF ELECTIONS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2794
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 16, chapter 4, article 1, Arizona Revised 2
+Statutes, is amended by adding section 16-407.01, to read: 3
+16-407.01.  Election deadlines; filings; violation; 4
+classification 5
+EXCEPT WHEN PRESCRIBED BY A COURT OF COMPETENT JURISDICTION, NO 6
+OFFICER OR AGENT OF THIS STATE, A POLITICAL SUBDIVISION OF THIS STATE OR 7
+ANY OTHER GOVERNMENTAL ENTITY IN THIS STATE MAY MODIFY OR AGREE TO MODIFY 8
+ANY DEADLINE, FILING DATE, SUBMITTAL DATE OR OTHER ELECTION-RELATED DATE 9
+THAT IS PROVIDED FOR IN STATUTE.  A PERSON WHO VIOLATES THIS SECTION IS 10
+GUILTY OF A CLASS 6 FELONY.  11
+
+APPROVED BY THE GOVERNOR MAY 24, 2021.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 24, 2021.
