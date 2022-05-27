@@ -1,0 +1,39 @@
+# 2022 Ariz. Sess. Laws, 2R, ch. 259 (HB2236): voter registration; request required
+
+House Engrossed
+
+voter registration; request required
+
+State of Arizona
+House of Representatives
+Fifty-fifth Legislature
+Second Regular Session
+2022
+
+CHAPTER 259
+
+HOUSE BILL 2236
+
+AN ACT
+
+AMENDING TITLE 16, CHAPTER 1, ARTICLE 3, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 16-143; RELATING TO QUALIFICATION AND REGISTRATION OF
+ELECTORS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2236
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 16, chapter 1, article 3, Arizona Revised 2
+Statutes, is amended by adding section 16-143, to read: 3
+16-143.  Automatic voter registration prohibited 4
+UNLESS OTHERWISE PROVIDED BY LAW, AN AGENCY, DEPARTMENT OR DIVISION 5
+OF THIS STATE OR ANY PERSON ACTING ON ITS BEHALF AND ANY POLITICAL 6
+SUBDIVISION OF THIS STATE OR ANY PERSON ACTING ON ITS BEHALF MAY NOT 7
+REGISTER A PERSON TO VOTE UNLESS THE PERSON AFFIRMATIVELY REQUESTS TO 8
+REGISTER TO VOTE.  9
+
+APPROVED BY THE GOVERNOR MAY 27, 2022.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 27, 2022.
