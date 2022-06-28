@@ -1,0 +1,3341 @@
+# 2022 Ariz. Sess. Laws, 2R, ch. 317 (HB2866): K-12 education; 2022-2023
+
+House Engrossed
+
+K-12 education; 2022-2023
+
+State of Arizona
+House of Representatives
+Fifty-fifth Legislature
+Second Regular Session
+2022
+
+CHAPTER 317
+
+HOUSE BILL 2866
+
+AN ACT
+
+AMENDING SECTION 15-185, ARIZONA REVISED STATUTES; AMENDING TITLE 15,
+CHAPTER 2, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING SECTIONS 15-217,
+15-217.01, 15-217.02 AND 15-217.03; AMENDING TITLE 15, CHAPTER 2, ARTICLE
+2, ARIZONA REVISED STATUTES, BY ADDING SECTIONS 15-249.17 AND 15-249.18;
+AMENDING SECTION 15-393, ARIZONA REVISED STATUTES, AS AMENDED BY LAWS
+2022, CHAPTER 136, SECTION 1; AMENDING SECTIONS 15-901, 15-910, 15-913.01,
+15-943 AND 15-945, ARIZONA REVISED STATUTES; REPEALING SECTION 15-952,
+ARIZONA REVISED STATUTES; AMENDING SECTIONS 15-953, 15-961 AND 15-971,
+ARIZONA REVISED STATUTES; REPEALING SECTION 15-994, ARIZONA REVISED
+STATUTES; AMENDING SECTIONS 15-1371 AND 15-1372, ARIZONA REVISED STATUTES;
+AMENDING TITLE 15, CHAPTER 19, ARTICLE 1, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 15-2405; AMENDING SECTION 37-521, ARIZONA REVISED STATUTES;
+AMENDING SECTION 41-1276, ARIZONA REVISED STATUTES, AS AMENDED BY LAWS
+2022, CHAPTER 171, SECTION 1; AMENDING SECTIONS 41-5731 AND 42-17051,
+ARIZONA REVISED STATUTES; APPROPRIATING MONIES; RELATING TO KINDERGARTEN
+THROUGH GRADE TWELVE.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2866
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 15-185, Arizona Revised Statutes, is amended to 2
+read: 3
+15-185.  Charter schools; financing; civil penalties; 4
+transportation; definition 5
+A.  A school district is not financially responsible for any charter 6
+school that is sponsored by the state board of education, the state board 7
+for charter schools, a university under the jurisdiction of the Arizona 8
+board of regents, a community college district or a group of community 9
+college districts. 10
+B.  Financial provisions for a charter school that is sponsored by 11
+the state board of education, the state board for charter schools, a 12
+university, a community college district or a group of community college 13
+districts are as follows: 14
+1.  The charter school shall calculate a base support level as 15
+prescribed in section 15-943, except that: 16
+(a)  Section 15-941 does not apply to these charter schools. 17
+(b)  The small school weights prescribed in section 15-943, 18
+paragraph 1 apply if a charter holder holds one charter for one or more 19
+school sites and the average daily membership for the school sites are 20
+combined for the calculation of the small school weight.  The small school 21
+weight shall not be applied individually to a charter holder if one or 22
+more of the following conditions exist and the combined average daily 23
+membership derived from the following conditions is greater than six 24
+hundred: 25
+(i)  The organizational structure or management agreement of the 26
+charter holder requires the charter holder or charter school to contract 27
+with a specific management company.  28
+(ii)  The governing body of the charter holder has identical 29
+membership to another charter holder in this state. 30
+(iii)  The charter holder is a subsidiary of a corporation that has 31
+other subsidiaries that are charter holders in this state. 32
+(iv)  The charter holder holds more than one charter in this state.  33
+(c)  Notwithstanding subdivision (b) of this paragraph, for fiscal 34
+years 2015-2016 and 2016-2017, the department of education shall reduce by 35
+thirty-three percent the amount provided by the small school weight for 36
+charter schools prescribed in subdivision (b) of this paragraph. 37
+2.  Notwithstanding paragraph 1 of this subsection, the student 38
+count shall be determined initially using an estimated student count based 39
+on actual registration of pupils before the beginning of the school year. 40
+Notwithstanding section 15-1042, subsection F, student level data 41
+submitted to the department may be used to determine estimated student 42
+counts.  After the first forty days, one hundred days or two hundred days 43
+in session, as applicable, the charter school shall revise the student 44
+count to be equal to the actual average daily membership, as defined in 45
+
+H.B. 2866
+
+section 15-901, of the charter school.  Before the fortieth day, one 1
+hundredth day or two hundredth day in session, as applicable, the state 2
+board of education, the state board for charter schools, the sponsoring 3
+university, the sponsoring community college district or the sponsoring 4
+group of community college districts may require a charter school to 5
+report periodically regarding pupil enrollment and attendance, and the 6
+department of education may revise its computation of equalization 7
+assistance based on the report.  A charter school shall revise its student 8
+count, base support level and charter additional assistance before May 15.  9
+A charter school that overestimated its student count shall revise its 10
+budget before May 15.  A charter school that underestimated its student 11
+count may revise its budget before May 15. 12
+3.  A charter school may use section 15-855 for the purposes of this 13
+section.  The charter school and the department of education shall 14
+prescribe procedures for determining average daily membership. 15
+4.  Equalization assistance for the charter school shall be 16
+determined by adding the amount of the base support level and charter 17
+additional assistance.  The amount of the charter additional assistance is 18
+$1,897.90 $1,985.58 per student count in preschool programs for children 19
+with disabilities, kindergarten programs and grades one through eight and 20
+$2,211.97 $2,314.16 per student count in grades nine through twelve. 21
+5.  The state board of education shall apportion state aid from the 22
+appropriations made for such purposes to the state treasurer for 23
+disbursement to the charter schools in each county in an amount as 24
+determined by this paragraph.  The apportionments shall be made as 25
+prescribed in section 15-973, subsection B. 26
+6.  The charter school shall not charge tuition for pupils who 27
+reside in this state, levy taxes or issue bonds.  A charter school may 28
+admit pupils who are not residents of this state and shall charge tuition 29
+for those pupils in the same manner prescribed in section 15-823. 30
+7.  Not later than noon on the day preceding each apportionment date 31
+established by paragraph 5 of this subsection, the superintendent of 32
+public instruction shall furnish to the state treasurer an abstract of the 33
+apportionment and shall certify the apportionment to the department of 34
+administration, which shall draw its warrant in favor of the charter 35
+schools for the amount apportioned. 36
+C.  If a pupil is enrolled in both a charter school and a public 37
+school that is not a charter school, the sum of the daily membership, 38
+which includes enrollment as prescribed in section 15-901, subsection A, 39
+paragraph 1, subdivisions (a) and (b) and daily attendance as prescribed 40
+in section 15-901, subsection A, paragraph 5, for that pupil in the school 41
+district and the charter school shall not exceed 1.0.  If a pupil is 42
+enrolled in both a charter school and a public school that is not a 43
+charter school, the department of education shall direct the average daily 44
+membership to the school with the most recent enrollment date.  On 45
+
+H.B. 2866
+
+validation of actual enrollment in both a charter school and a public 1
+school that is not a charter school and if the sum of the daily membership 2
+or daily attendance for that pupil is greater than 1.0, the sum shall be 3
+reduced to 1.0 and shall be apportioned between the public school and the 4
+charter school based on the percentage of total time that the pupil is 5
+enrolled or in attendance in the public school and the charter school.  6
+The uniform system of financial records shall include guidelines to 7
+apportion the pupil enrollment and attendance as provided in this section. 8
+D.  Charter schools are allowed to accept grants and gifts to 9
+supplement their state funding, but it is not the intent of the charter 10
+school law to require taxpayers to pay twice to educate the same pupils.  11
+The base support level for a charter school or for a school district 12
+sponsoring a charter school shall be reduced by an amount equal to the 13
+total amount of monies received by a charter school from a federal or 14
+state agency if the federal or state monies are intended for the basic 15
+maintenance and operations of the school.  The superintendent of public 16
+instruction shall estimate the amount of the reduction for the budget year 17
+and shall revise the reduction to reflect the actual amount before May 15 18
+of the current year.  If the reduction results in a negative amount, the 19
+negative amount shall be used in computing all budget limits and 20
+equalization assistance, except that: 21
+1.  Equalization assistance shall not be less than zero. 22
+2.  For a charter school sponsored by the state board of education, 23
+the state board for charter schools, a university, a community college 24
+district or a group of community college districts, the total of the base 25
+support level and the charter additional assistance shall not be less than 26
+zero. 27
+E.  If a charter school was a district public school in the prior 28
+year and sponsored by the state board of education, the state board for 29
+charter schools, a university, a community college district or a group of 30
+community college districts, the reduction in subsection D of this section 31
+applies.  The reduction to the base support level of the charter school 32
+shall equal the sum of the base support level and the charter additional 33
+assistance received in the current year for those pupils who were enrolled 34
+in the traditional public school in the prior year and are now enrolled in 35
+the charter school in the current year. 36
+F.  Equalization assistance for charter schools shall be provided as 37
+a single amount based on average daily membership without categorical 38
+distinctions between maintenance and operations or capital.  39
+G.  At the request of a charter school, the county school 40
+superintendent of the county where the charter school is located may 41
+provide the same educational services to the charter school as prescribed 42
+in section 15-308, subsection A.  The county school superintendent may 43
+charge a fee to recover costs for providing educational services to 44
+charter schools. 45
+
+H.B. 2866
+
+H.  If the sponsor of the charter school determines at a public 1
+meeting that the charter school is not in compliance with federal law, 2
+with the laws of this state or with its charter, the sponsor of a charter 3
+school may submit a request to the department of education to withhold up 4
+to ten percent of the monthly apportionment of state aid that would 5
+otherwise be due the charter school.  The department shall adjust the 6
+charter school's apportionment accordingly.  The sponsor shall provide 7
+written notice to the charter school at least seventy-two hours before the 8
+meeting and shall allow the charter school to respond to the allegations 9
+of noncompliance at the meeting before the sponsor makes a final 10
+determination to notify the department of education of noncompliance.  The 11
+charter school shall submit a corrective action plan to the sponsor on a 12
+date specified by the sponsor at the meeting.  The corrective action plan 13
+shall be designed to correct deficiencies at the charter school and to 14
+ensure that the charter school promptly returns to compliance.  When the 15
+sponsor determines that the charter school is in compliance, the 16
+department shall restore the full amount of state aid payments to the 17
+charter school. 18
+I.  In addition to the withholding of state aid payments pursuant to 19
+subsection H of this section, the sponsor of a charter school may impose a 20
+civil penalty of $1,000 per occurrence if a charter school fails to comply 21
+with the fingerprinting requirements prescribed in section 15-183, 22
+subsection C or section 15-512.  The sponsor of a charter school shall not 23
+impose a civil penalty if it is the first time the charter school is out 24
+of compliance with the fingerprinting requirements and if the charter 25
+school provides proof within forty-eight hours after written notification 26
+that an application for the appropriate fingerprint check has been 27
+received by the department of public safety.  The sponsor of the charter 28
+school shall obtain proof that the charter school has been notified, and 29
+the notification shall identify the date of the deadline and shall be 30
+signed by both parties.  The sponsor of a charter school shall 31
+automatically impose a civil penalty of $1,000 per occurrence if the 32
+sponsor determines that the charter school subsequently violates the 33
+fingerprinting requirements.  Civil penalties pursuant to this subsection 34
+shall be assessed by requesting the department of education to reduce the 35
+amount of state aid that the charter school would otherwise receive by an 36
+amount equal to the civil penalty.  The amount of state aid withheld shall 37
+revert to the state general fund at the end of the fiscal year. 38
+J.  A charter school may receive and spend monies distributed by the 39
+department of education pursuant to section 42-5029, subsection E, section 40
+42-5029.02, subsection A and section 37-521, subsection B. 41
+K.  If a school district transports or contracts to transport pupils 42
+to the Arizona state schools for the deaf and the blind during any fiscal 43
+year, the school district may transport or contract with a charter school 44
+to transport sensory impaired pupils during that same fiscal year to a 45
+
+H.B. 2866
+
+charter school if requested by the parent of the pupil and if the distance 1
+from the pupil's place of actual residence within the school district to 2
+the charter school is less than the distance from the pupil's place of 3
+actual residence within the school district to the campus of the Arizona 4
+state schools for the deaf and the blind. 5
+L.  Notwithstanding any other law, a university under the 6
+jurisdiction of the Arizona board of regents, a community college district 7
+or a group of community college districts shall not include any student in 8
+the student count of the university, community college district or group 9
+of community college districts for state funding purposes if that student 10
+is enrolled in and attending a charter school sponsored by the university, 11
+community college district or group of community college districts. 12
+M.  The governing body of a charter school shall transmit a copy of 13
+its proposed budget or the summary of the proposed budget and a notice of 14
+the public hearing to the department of education for posting on the 15
+department of education's website not later than ten days before the 16
+hearing and meeting.  If the charter school maintains a website, the 17
+charter school governing body shall post on its website a copy of its 18
+proposed budget or the summary of the proposed budget and a notice of the 19
+public hearing. 20
+N.  The governing body of a charter school shall collaborate with 21
+the private organization that is approved by the state board of education 22
+pursuant to section 15-792.02 to pr ovide approved board examination 23
+systems for the charter school. 24
+O.  If allowed by federal law, a charter school may opt out of 25
+federal grant opportunities if the charter holder or the appropriate 26
+governing body of the charter school determines that the federal 27
+requirements impose unduly burdensome reporting requirements. 28
+P.  For the purposes of this section, "monies intended for the basic 29
+maintenance and operations of the school" means monies intended to provide 30
+support for the educational program of the school, except that it does not 31
+include supplemental assistance for a specific purpose or title VIII of 32
+the elementary and secondary education act of 1965 monies.  The auditor 33
+general shall determine which federal or state monies meet this 34
+definition.  35
+Sec. 2.  Title 15, chapter 2, article 1, Arizona Revised Statutes, 36
+is amended by adding sections 15-217, 15-217.01, 15-217.02 and 15-217.03, 37
+to read: 38
+15-217.  Performance measures; adult education and workforce 39
+development programs 40
+A.  ON OR BEFORE JULY 1, 2024, THE STATE BOARD OF EDUCATION, IN 41
+COOPERATION WITH THE DEPARTMENT OF EDUCATION, SHALL ADOPT PERFORMANCE 42
+MEASURES TO EVALUATE THE PERFORMANCE OF ADULT EDUCATION AND WORKFORCE 43
+DEVELOPMENT PROGRAMS ESTABLISHED UNDER SECTIONS 15-217.01, 15-217.02 AND 44
+15-217.03.  THE PERFORMANCE MEASURES SHALL INCLUDE: 45
+
+H.B. 2866
+
+1.  MEASUREMENTS OF ADULT LEARNER PROGRESS TOWARD EARNING A HIGH 1
+SCHOOL DIPLOMA OR HIGH SCHOOL EQUIVALENCY DIPLOMA. 2
+2.  THE NUMBER OF HIGH SCHOOL DIPLOMAS OR HIGH SCHOOL EQUIVALENCY 3
+DIPLOMAS EARNED. 4
+3.  THE NUMBER OF INDUSTRY-RECOGNIZED CREDENTIALS EARNED. 5
+4.  THE NUMBER OF ADULT LEARNERS OR GRADUATES WHO HAVE MATRICULATED 6
+AT AN INSTITUTION OF HIGHER LEARNING OR POSTSECONDARY EDUCATIONAL 7
+INSTITUTION. 8
+5.  THE NUMBER OF ADULT LEARNERS OR GRADUATES WHO HAVE NEWLY 9
+ACQUIRED EMPLOYMENT, WHO ARE NOW EARNING HIGHER WAGES OR WHO HAVE OBTAINED 10
+A BETTER JOB OR A PROMOTION. 11
+6.  OTHER RELEVANT MEASURES AS ADOPTED BY THE STATE BOARD OF 12
+EDUCATION, IN COOPERATION WITH THE DEPARTMENT OF EDUCATION. 13
+B.  THE PERFORMANCE MEASURES ADOPTED BY THE STATE BOARD OF EDUCATION 14
+PURSUANT TO THIS SECTION SHALL BOTH: 15
+1.  ALLOW FOR A COMPARABLE EVALUATION ACROSS ADULT EDUCATION AND 16
+WORKFORCE DEVELOPMENT PROGRAMS. 17
+2.  TAKE INTO CONSIDERATION THE VARIETY OF LEARNING LEVELS OF ADULT 18
+LEARNERS ENTERING THE PROGRAMS.  19
+15-217.01.  Continuing high school and workforce training 20
+program; service providers; program schools; 21
+requirements; reporting; enrollment limits; 22
+rules 23
+A.  THE STATE BOARD OF EDUCATION SHALL ESTABLISH A CONTINUING HIGH 24
+SCHOOL AND WORKFORCE TRAINING PROGRAM THAT PROVIDES ADULT LEARNERS WITH 25
+ALTERNATIVE STUDY SERVICES AND THAT LEADS TO THE ISSUANCE OF A HIGH SCHOOL 26
+DIPLOMA AND INDUSTRY-RECOGNIZED CREDENTIALS.  THE DEPARTMENT OF EDUCATION 27
+SHALL ADMINISTER THE PROGRAM.  THE STATE BOARD OF EDUCATION SHALL 28
+AUTHORIZE ELIGIBLE SERVICE PROVIDERS TO PARTICIPATE IN THE CONTINUING HIGH 29
+SCHOOL AND WORKFORCE TRAINING PROGRAM AND TO ESTABLISH A PROGRAM SCHOOL IN 30
+PARTNERSHIP WITH A SCHOOL DISTRICT OR NONPROFIT CHARTER SCHOOL. 31
+B.  TO BE ELIGIBLE TO PARTICIPATE IN THE CONTINUING HIGH SCHOOL AND 32
+WORKFORCE TRAINING PROGRAM, A SERVICE PROVIDER MUST MEET BOTH OF THE 33
+FOLLOWING: 34
+1.  BE A NONPROFIT CORPORATION THAT IS QUALIFIED AS TAX-EXEMPT 35
+PURSUANT TO SECTION 501(c)(3) OF THE INTERNAL REVENUE CODE OR BE AN ADULT 36
+EDUCATION PROVIDER THAT IS APPROVED BY THE DIVISION OF ADULT EDUCATION 37
+WITHIN THE DEPARTMENT OF EDUCATION. 38
+2.  DEMONSTRATE AT LEAST A TEN-YEAR HISTORY OF PROVIDING WORKFORCE 39
+TRAINING AND CAREER SERVICES IN THIS STATE TO PERSONS WHO ARE AT LEAST 40
+EIGHTEEN YEARS OF AGE AND WHOSE EDUCATIONAL AND TRAINING OPPORTUNITIES 41
+HAVE BEEN LIMITED BY EDUCATIONAL DISADVANTAGES, DISABILITIES OR OTHER 42
+BARRIERS TO EDUCATION, SUCH AS LACK OF RELIABLE AND AFFORDABLE 43
+TRANSPORTATION, LACK OF CHILD CARE OR FOOD INSECURITY. 44
+
+H.B. 2866
+
+C.  A HIGH SCHOOL DIPLOMA MAY BE ISSUED PURSUANT TO THIS SECTION 1
+ONLY TO AN ADULT LEARNER WHO MEETS ALL THE GRADUATION REQUIREMENTS OF 2
+SECTION 15-701.01 AND THE STATE BOARD OF EDUCATION. 3
+D.  A PROGRAM SCHOOL SHALL MEET ALL APPLICABLE LEGAL REQUIREMENTS 4
+PRESCRIBED IN THIS TITLE FOR A PUBLIC SCHOOL, INCLUDING REQUIREMENTS FOR 5
+STUDENT ASSESSMENTS AND SPECIAL EDUCATION SERVICES AND PROHIBITIONS 6
+AGAINST ADMISSION LIMITS BASED ON E THNICITY, NATIONAL ORIGIN, GENDER, 7
+INCOME LEVEL, DISABLING CONDITION, ENGLISH LANGUAGE PROFICIENCY OR 8
+ATHLETIC ABILITY. 9
+E.  NOTWITHSTANDING ANY OTHER LAW, THE DEPARTMENT OF EDUCATION SHALL 10
+DISTRIBUTE MONIES TO AN APPROVED PROGRAM SCHOOL AS FOLLOWS: 11
+1.  THE PROGRAM SCHOOL SHALL RECEIVE $7,700 PER FULL-TIME STUDENT 12
+ENROLLED IN THE PROGRAM SCHOOL.  PART-TIME STUDENTS SHALL BE FUNDED IN 13
+PROPORTION TO THE NUMBER OF ENROLLED COURSES OR HOURS OF INSTRUCTION. 14
+2.  THE PROGRAM SCHOOL IS ELIGIBLE TO RECEIVE FUNDING FOR ANY ADULT 15
+LEARNER REGARDLESS OF AGE. 16
+3.  THE PROGRAM SCHOOL IS NOT ELIGIBLE FOR ANY OTHER SCHOOL FINANCE 17
+FORMULA FUNDING FOR ADULT LEARNERS ENROLLED IN THE PROGRAM SCHOOL, 18
+INCLUDING ANY OF THE FOLLOWING: 19
+(a)  TRANSPORTATION FUNDING PURSUANT TO SECTION 15-945. 20
+(b)  ARIZONA ONLINE INSTRUCTION FUNDING PURSUANT TO SECTION 15-808. 21
+(c)  BASE SUPPORT LEVEL FUNDING PURSUANT TO SECTION 15-943. 22
+(d)  ADDITIONAL ASSISTANCE. 23
+F.  THE DEPARTMENT OF EDUCATION SHALL DEVELOP APPLICATION PROCEDURES 24
+FOR THE CONTINUING HIGH SCHOOL AND WORKFORCE TRAINING PROGRAM.  THE 25
+SERVICE PROVIDER SHALL SUBMIT THE APPLICATION ON BEHALF OF THE PROGRAM 26
+SCHOOL.  AN APPLICATION SUBMITTED PURSUANT TO THIS SECTION MUST INCLUDE 27
+ALL OF THE FOLLOWING: 28
+1.  A DESCRIPTION OF THE SERVICE PROVIDER'S PARTNERSHIP WITH A 29
+SCHOOL DISTRICT OR NONPROFIT CHARTER SCHOOL. 30
+2.  A DESCRIPTION OF THE PROGRAM SCHOOL'S ADMINISTRATIVE STRUCTURE, 31
+PROGRAM ACTIVITIES, PROGRAM STAFF, BUDGET AND SPECIFIC CURRICULUM THAT IS 32
+ALIGNED WITH THE STATE ACADEMIC STANDARDS. 33
+3.  THE PROGRAM SCHOOL'S ACADEMIC CALENDAR AND A SCHEDULE DESCRIBING 34
+THE PROGRAM SCHOOL'S LENGTH OF SCHOOL DAY, PROGRAM SEQUENCE, 35
+MULTIDISCIPLINARY COURSES, PACE AND INSTRUCTIONAL ACTIVITIES, OR ANY 36
+COMBINATION OF THESE ITEMS. 37
+4.  CONFIRMATION OF THE PROGRAM SCHOOL'S LOCATION AND A DESCRIPTION 38
+OF THE PROGRAM SCHOOL'S FACILITY, INCLUDING ALL OF THE FOLLOWING: 39
+(a)  ACCESSIBILITY. 40
+(b)  AVAILABLE CLASSROOM SPACE. 41
+(c)  CHILD CARE SPACE. 42
+(d)  HEALTH AND SAFETY REQUIREMENTS. 43
+
+H.B. 2866
+
+5.  A DESCRIPTION OF SPECIFIC ACADEMIC, BEHAVIORAL AND EMOTIONAL 1
+SUPPORT SERVICES THE SERVICE PROVIDER WILL OFFER TO ADULT LEARNERS WHO 2
+ENROLL IN THE PROGRAM SCHOOL. 3
+6.  A DESCRIPTION OF THE ADULT LEARNER AND FAMILY SUPPORTS THAT THE 4
+PROGRAM SCHOOL WILL PROVIDE AT NO COST TO ADULT LEARNERS, INCLUDING ALL OF 5
+THE FOLLOWING: 6
+(a)  ON-SITE CHILD CARE FOR DEPENDENTS OF ENROLLED ADULT LEARNERS 7
+WHILE THE ADULT LEARNER IS ON SITE. 8
+(b)  LOCAL TRANSPORTATION ASSISTANCE FOR ADULT LEARNERS WITH A 9
+VERIFIABLE NEED. 10
+(c)  CAREER AND HIGHER EDUCATION COUNSELING. 11
+(d)  JOB PLACEMENT ASSISTANCE. 12
+7.  A DESCRIPTION OF THE AVAILABLE COUNSELING SERVICES THAT ASSIST 13
+ADULT LEARNERS IN OVERCOMING BARRIERS TO EDUCATIONAL SUCCESS, INCLUDING 14
+ANY OF THE FOLLOWING: 15
+(a)  EDUCATIONAL DISADVANTAGES. 16
+(b)  HOMELESSNESS. 17
+(c)  CRIMINAL HISTORY. 18
+(d)  DISABLING CONDITIONS. 19
+8.  A DESCRIPTION OF THE CAREER TECHNICAL EDUCATION INSTRUCTION THE 20
+PROGRAM SCHOOL WILL PROVIDE.  CAREER TECHNICAL EDUCATION INSTRUCTION AND 21
+COURSES MUST LEAD TO INDUSTRY-RECOGNIZED CREDENTIALS OR RESULT IN AN ADULT 22
+LEARNER EARNING COURSE CREDITS FROM A UNIVERSITY OR COMMUNITY COLLEGE.  A 23
+SERVICE PROVIDER MAY PARTNER WITH A COMMUNITY COLLEGE DISTRICT OR CAREER 24
+TECHNICAL EDUCATION DISTRICT TO PROVIDE CAREER TECHNICAL EDUCATION 25
+INSTRUCTION. 26
+9.  A DESCRIPTION OF SPECIFIC PROGRAM OUTCOMES, GOALS AND METRICS 27
+THE PROGRAM SCHOOL WILL USE TO DETERMINE ADULT LEARNER SUCCESS. 28
+10.  THE PROJECTED NUMBER OF ADULT LEARNERS THE PROGRAM SCHOOL WILL 29
+ENROLL. 30
+G.  THE STATE BOARD OF EDUCATION, IN CONSULTATION WITH THE 31
+DEPARTMENT OF EDUCATION, SHALL EVALUATE APPLICATIONS SUBMITTED FOR THE 32
+CONTINUING HIGH SCHOOL AND WORKFORCE TRAINING PROGRAM AND APPROVE PROGRAM 33
+SCHOOLS THAT DEMONSTRATE, THROUGH EVIDENCE OR OTHER DOCUMENTATION, THE 34
+ABILITY TO PROVIDE ADULT LEARNERS WITH THE INSTRUCTION AND SUPPORT THAT 35
+LEAD TO A HIGH SCHOOL DIPLOMA AND ONE OR MORE INDUSTRY-RECOGNIZED 36
+CREDENTIALS.  THE FOLLOWING APPLY TO APPROVAL OF A PROGRAM SCHOOL'S 37
+PARTICIPATION IN THE CONTINUING HIGH SCHOOL AND WORKFORCE TRAINING 38
+PROGRAM: 39
+1.  INITIAL APPROVAL SHALL BE FOR A PERIOD OF NOT MORE THAN TWO 40
+SCHOOL YEARS. 41
+2.  RENEWAL OF APPROVAL SHALL BE FOR A PERIOD OF NOT MORE THAN FOUR 42
+SCHOOL YEARS AND IS CONTINGENT ON SPECIFIC PERFORMANCE EXPECTATIONS, 43
+INCLUDING STUDENT PROGRESSION, GRADUATION RATES AND EARNING OF 44
+INDUSTRY-RECOGNIZED CREDENTIALS. 45
+
+H.B. 2866
+
+3.  IF AN APPROVED SERVICE PROVIDER FAILS TO MEET ANY REQUIREMENTS 1
+OF THIS SECTION OR ANY RULES ADOPTED BY THE STATE BOARD, THE STATE BOARD 2
+SHALL IMMEDIATELY INITIATE A PROCESS TO BRING THE PROGRAM SCHOOL INTO 3
+COMPLIANCE OR TO REVOKE THE PROGRAM SCHOOL'S AUTHORIZATION TO PARTICIPATE 4
+IN THE CONTINUING HIGH SCHOOL AND WORKFORCE TRAINING PROGRAM. 5
+H.  AN APPROVED PROGRAM SCHOOL PARTICIPATING IN THE CONTINUING HIGH 6
+SCHOOL AND WORKFORCE TRAINING PROGRAM SHALL ANNUALLY REPORT THE FOLLOWING 7
+INFORMATION TO THE DEPARTMENT OF EDUCATION: 8
+1.  THE NUMBER OF ADULT LEARNERS ENROLLED IN THE PROGRAM SCHOOL. 9
+2.  THE GRADUATION RATE OF ADULT LEARNERS ENROLLED IN THE PROGRAM 10
+SCHOOL. 11
+3.  THE AVERAGE PROGRESS OF ADULT LEARNERS TOWARD MEETING GRADUATION 12
+REQUIREMENTS. 13
+4.  THE NUMBER AND TYPE OF INDUSTRY-RECOGNIZED CREDENTIALS EARNED BY 14
+ADULT LEARNERS ENROLLED IN THE PROGRAM SCHOOL. 15
+5.  THE NUMBER OF ADULT LEARNERS WHO HAVE NEWLY ACQUIRED PROFICIENCY 16
+IN THE ENGLISH LANGUAGE. 17
+6.  A DESCRIPTIVE SUMMARY OF THE ACADEMIC, BEHAVIORAL AND EMOTIONAL 18
+SUPPORT SERVICES THE SERVICE PROVIDER OFFERS TO ADULT LEARNERS IN THE 19
+PROGRAM SCHOOL. 20
+7.  THE INFORMATION REQUIRED BY THE PERFORMANCE MEASURES ADOPTED BY 21
+THE STATE BOARD OF EDUCATION PURSUANT TO SECTION 15-217. 22
+I.  ON OR BEFORE OCTOBER 30, 2025 AND ON OR BEFORE OCTOBER 30 OF 23
+EACH YEAR THEREAFTER, EACH PROGRAM SCHOOL SHALL SUBMIT A REPORT REGARDING 24
+THE CONTINUING HIGH SCHOOL AND WO RKFORCE TRAINING PROGRAM TO THE 25
+DEPARTMENT OF EDUCATION. 26
+J.  ON OR BEFORE DECEMBER 15, 2025 AND ON OR BEFORE DECEMBER 15 OF 27
+EACH YEAR THEREAFTER, THE DEPARTMENT OF EDUCATION SHALL SUBMIT AN ANNUAL 28
+REPORT EVALUATING THE EFFECTIVENESS OF THE CONTINUING HIGH SCHOOL AND 29
+WORKFORCE TRAINING PROGRAM TO THE GOVERNOR, THE PRESIDENT OF THE SENATE, 30
+THE SPEAKER OF THE HOUSE OF REPRESENTATIVES AND THE STATE BOARD OF 31
+EDUCATION.  THE DEPARTMENT SHALL PROVIDE A COPY OF THE REPORT TO THE 32
+SECRETARY OF STATE. 33
+K.  THE STATE BOARD OF EDUCATION MAY APPROVE PROGRAM SCHOOLS WITH A 34
+TOTAL PROJECTED FULL-TIME ENROLLMENT OF: 35
+1.  IN FISCAL YEAR 2022-2023, NOT MORE THAN SIX HUNDRED. 36
+2.  IN FISCAL YEAR 2023-2024, NOT MORE THAN ONE THOUSAND. 37
+3.  IN FISCAL YEAR 2024-2025 AND EACH FISCAL YEAR THEREAFTER, NOT 38
+MORE THAN ONE THOUSAND FOUR HUNDRED. 39
+L.  IF THE TOTAL FULL-TIME EN ROLLMENT REQUESTED BY APPROVED PROGRAM 40
+SCHOOLS IS GREATER THAN THE AMOUNTS PRESCRIBED IN SUBSECTION K OF THIS 41
+SECTION, THE STATE BOARD OF EDUCATION MAY DIRECT THE DEPARTMENT OF 42
+EDUCATION TO PRIORITIZE FUNDING DISTRIBUTION TO PROGRAM SCHOOLS 43
+DEMONSTRATING THE HIGHEST PERFORMANCE.  NEW PROGRAM SCHOOLS SHALL BE 44
+
+H.B. 2866
+
+PRIORITIZED BASED ON THE SERVICES AND SUPPORTS FOR ADULT LEARNERS AS 1
+OUTLINED IN THEIR APPLICATIONS. 2
+M.  A PROGRAM SCHOOL MAY NOT EITHER: 3
+1.  CONDUCT ADVERTISING OR MARKETING CAMPAIGNS DIRECTED AT STUDENTS 4
+WHO ARE CURRENTLY ENROLLED IN A SCHOOL DISTRICT OR CHARTER SCHOOL, OR 5
+UNDERTAKE ANY OTHER ACTIVITY THAT ENCOURAGES STUDENTS WHO ARE CURRENTLY 6
+ENROLLED IN A SCHOOL DISTRICT OR CHARTER SCHOOL TO STOP ATTENDING SCHOOL 7
+IN ORDER TO ENROLL IN A PROGRAM SCHOOL.  8
+2.  ENROLL A STUDENT WHO WAS ENROLLED IN A SCHOOL DISTRICT OR 9
+CHARTER SCHOOL WITHIN THE PRECEDING THIRTY DAYS. 10
+N.  THE STATE BOARD OF EDUCATION MAY ADOPT RULES TO CARRY OUT THE 11
+PURPOSES OF THIS SECTION. 12
+O.  THE DEPARTMENT OF EDUCATION SHALL PROVIDE ADEQUATE STAFF SUPPORT 13
+FOR THE STATE BOARD OF EDUCATION TO COMPLY WITH THIS SECTION.  14
+15-217.02.  Adult workforce diploma program; fund; program 15
+providers; requirements; annual reports; 16
+definitions 17
+A.  THE ADULT WORKFORCE DIPLOMA PROGRAM IS ES TABLISHED WITHIN THE 18
+STATE BOARD OF EDUCATION TO ASSIST A PERSON WHO IS AT LEAST TWENTY-ONE 19
+YEARS OF AGE IN EARNING A HIGH SCHOOL DIPLOMA AND DEVELOPING CRITICAL 20
+EMPLOYABILITY AND CAREER AND TECHNICAL SKILLS TO PREPARE THE PERSON FOR 21
+EMPLOYMENT.  THE DEPARTMENT OF EDUCATION SHALL ADMINISTER THE 22
+PROGRAM.  THE PROGRAM MAY BE DELIVERED IN A CAMPUS-BASED, ONLINE OR 23
+BLENDED MODALITY. 24
+B.  THE ADULT WORKFORCE DIPLOMA PROGRAM FUND IS ESTABLISHED 25
+CONSISTING OF LEGISLATIVE APPROPRIATIONS, GIFTS, GRANTS AND OTHER 26
+DONATIONS.  THE DEPARTMENT OF EDUCATION SHALL ADMINISTER THE FUND.  THE 27
+DEPARTMENT OF EDUCATION SHALL USE MONIES IN THE FUND TO PAY APPROVED 28
+PROGRAM PROVIDERS AS PRESCRIBED IN SUBSECTION E OF THIS SECTION.  MONIES 29
+IN THE FUND ARE CONTINUOUSLY APPROPRIATED AND ARE EXEMPT FROM THE 30
+PROVISIONS OF SECTION 35-190 RELATING TO LAPSING OF APPROPRIATIONS. 31
+C.  ON OR BEFORE AUGUST 15 OF EACH YEAR, TO BE APPROVED TO 32
+PARTICIPATE IN THE PROGRAM, AN ELIGIBLE PROGRAM PROVIDER SHALL SUBMIT TO 33
+THE STATE BOARD OF EDUCATION ON A FORM THAT IS DEVELOPED BY THE BOARD 34
+INFORMATION SHOWING THAT THE ELIGIBLE PROGRAM PROVIDER MEETS ALL OF THE 35
+FOLLOWING REQUIREMENTS: 36
+1.  IS OPERATING A REGIONALLY ACCREDITED HIGH SCHOOL 37
+DIPLOMA-GRANTING ENTITY. 38
+2.  HAS THE ABILITY TO DEVELOP A LEARNING PLAN FOR EACH STUDENT THAT 39
+INTEGRATES GRADUATION REQUIREMENTS AND CAREER GOALS. 40
+3.  PROVIDES A COURSE CATALOG THAT INCLUDES ALL COURSES THAT ARE 41
+NECESSARY TO MEET GRADUATION REQUIREMENTS. 42
+4.  HAS THE ABILITY TO PROVIDE ALL OF THE FOLLOWING:  43
+(a)  REMEDIATION OPPORTUNITIES IN LITERACY AND NUMERACY. 44
+(b)  CAREER PATHWAYS COURSEWORK. 45
+
+H.B. 2866
+
+(c)  PREPARATION FOR INDUSTRY-RECOGNIZED CREDENTIALS AND STACKABLE 1
+CREDENTIALS. 2
+(d)  CAREER PLACEMENT SERVICES.  3
+(e)  ACADEMIC SKILLS INTAKE ASSESSMENTS AND TRANSCRIPT EVALUATIONS. 4
+D.  ON OR BEFORE OCTOBER 15 OF EACH YEAR, THE STATE BOARD OF 5
+EDUCATION, IN CONSULTATION WITH THE DEPARTMENT OF EDUCATION, SHALL PLACE 6
+ALL QUALIFIED PROGRAM PROVIDERS THAT SUBMIT THE FORM PURSUANT TO 7
+SUBSECTION C OF THIS SECTION ON AN APPROVED PROGRAM PROVIDERS 8
+LIST.  APPROVED PROGRAM PROVIDERS SHALL BEGIN ENROLLING STUDENTS ON OR 9
+BEFORE NOVEMBER 15 OF EACH YEAR.  APPROVED PROGRAM PROVIDERS MAINTAIN 10
+APPROVAL STATUS UNLESS THE APPROVED PROGRAM PROVIDER IS REMOVED FROM THE 11
+APPROVED PROGRAM PROVIDERS LIST PURSUANT TO SUBSECTION J OF THIS SECTION. 12
+E.  THE DEPARTMENT OF EDUCATION SHALL PAY APPROVED PROGRAM PROVIDERS 13
+THE FOLLOWING AMOUNTS FOR EACH STUDENT WHO COMPLETES THE FOLLOWING 14
+MILESTONES: 15
+1.  $250 FOR EACH COMPLETED HALF UNIT OF HIGH SCHOOL CREDIT.  16
+2.  $250 FOR EACH COMPLETED EMPLOYABILITY SKILLS CERTIFICATION. 17
+3.  $250 FOR EACH EARNED INDUSTRY-RECOGNIZED CREDENTIAL OR STACKABLE 18
+CREDENTIAL THAT REQUIRES NOT MORE THAN FIFTY HOURS OF TRAINING.  19
+4.  $500 FOR EACH EARNED INDUSTRY-RECOGNIZED CREDENTIAL OR STACKABLE 20
+CREDENTIAL THAT REQUIRES AT LEAST FIFTY HOURS BUT NOT MORE THAN ONE 21
+HUNDRED HOURS OF TRAINING.  22
+5.  $750 FOR EACH EARNED INDUSTRY-RECOGNIZED CREDENTIAL OR STACKABLE 23
+CREDENTIAL THAT REQUIRES MORE THAN ONE HUNDRED HOURS OF TRAINING.  24
+6.  $1,000 FOR EACH EARNED HIGH SCHOOL DIPLOMA.  25
+F.  APPROVED PROGRAM PROVIDERS SHALL SUBMIT MONTHLY INVOICES TO THE 26
+DEPARTMENT OF EDUCATION NOT LATER THAN THE TENTH CALENDAR DAY OF EACH 27
+MONTH FOR MILESTONES MET IN THE PREVIOUS CALENDAR MONTH.  THE DEPARTMENT 28
+OF EDUCATION SHALL PAY APPROVED PROGRAM PROVIDERS IN THE ORDER IN WHICH 29
+INVOICES ARE SUBMITTED UNTIL ALL AV AILABLE MONIES ARE EXHAUSTED.  THE 30
+DEPARTMENT OF EDUCATION SHALL PROVIDE A WRITTEN UPDATE TO THE APPROVED 31
+PROGRAM PROVIDERS ON OR BEFORE THE LAST CALENDAR DAY OF EACH MONTH, 32
+INCLUDING THE AGGREGATE TOTAL DOLLARS THAT HAVE BEEN PAID TO APPROVED 33
+PROGRAM PROVIDERS TO DATE AND THE ESTIMATED NUMBER OF ENROLLMENTS STILL 34
+AVAILABLE FOR THE PROGRAM YEAR.  35
+G.  ON OR BEFORE OCTOBER 30 OF EACH YEAR, EACH APPROVED PROGRAM 36
+PROVIDER SHALL REPORT THE FOLLOWING TO THE DEPARTMENT OF EDUCATION: 37
+1.  THE TOTAL NUMBER OF STUDENTS WHO WERE FUNDED THROUGH THE 38
+PROGRAM. 39
+2.  THE TOTAL NUMBER OF EARNED CREDITS. 40
+3.  THE TOTAL NUMBER OF EARNED INDUSTRY-RECOGNIZED CREDENTIALS OR 41
+STACKABLE CREDENTIALS EARNED FOR EACH TIER OF FUNDING. 42
+4.  THE TOTAL NUMBER OF STUDENTS WHO GRADUATED THROUGH THE PROGRAM. 43
+5.  THE INFORMATION REQUIRED BY THE PERFORMANCE MEASURES ADOPTED BY 44
+THE STATE BOARD OF EDUCATION PURSUANT TO SECTION 15-217. 45
+
+H.B. 2866
+
+H.  THE DEPARTMENT OF EDUCATION SHALL COMPILE THE REPORTS RECEIVED 1
+FROM EACH APPROVED PROGRAM PROVIDER UNDER SUBSECTION G OF THIS SECTION 2
+AND, ON OR BEFORE DECEMBER 15 OF EACH YEAR, SHALL PROVIDE AN ANNUAL REPORT 3
+TO THE GOVERNOR, THE PRESIDENT OF THE SENATE, THE SPEAKER OF THE HOUSE OF 4
+REPRESENTATIVES AND THE STATE BOARD OF EDUCATION AND PROVIDE A COPY OF 5
+THIS REPORT TO THE SECRETARY OF STATE. 6
+I.  BEGINNING WITH THE END OF THE SECOND FISCAL YEAR OF THE PROGRAM, 7
+THE STATE BOARD OF EDUCATION, IN COOPERATION WITH THE DEPARTMENT OF 8
+EDUCATION, SHALL REVIEW DATA FROM EACH APPROVED PROGRAM PROVIDER TO ENSURE 9
+THAT EACH APPROVED PROGRAM PROVIDER IS ACHIEVING MINIMUM PROGRAM 10
+PERFORMANCE STANDARDS, INCLUDING:  11
+1.  A GRADUATION RATE OF AT LEAST FIFTY PERCENT.  12
+2.  AN AVERAGE COST PER GRADUATE OF $7,000 OR LESS.  13
+J.  THE STATE BOARD OF EDUCATION, MAY DEVELOP A PROCESS TO BRING AN 14
+APPROVED PROGRAM PROVIDER INTO COMPLIANCE.  THE STATE BOARD OF EDUCATION 15
+SHALL REVOKE AN APPROVED PROGRAM PROVIDER'S AUTHORIZATION TO PARTICIPATE 16
+IN THE PROGRAM IF THE APPROVED PROGRAM PROVIDER DOES NOT COMPLY WITH THE 17
+REQUIREMENTS OF THIS SECTION WITHIN TWO YEARS. 18
+K.  THE DEPARTMENT OF EDUCATION SHALL PROVIDE ADEQUATE STAFF SUPPORT 19
+FOR THE STATE BOARD OF EDUCATION TO COMPLY WITH THIS SECTION. 20
+L.  FOR THE PURPOSES OF THIS SECTION:  21
+1.  "ACADEMIC SKILLS INTAKE ASSESSMENT" MEANS A CRITERION-REFERENCED 22
+ASSESSMENT OF NUMERACY AND LITERACY SKILLS WITH HIGH RELIABILITY AND 23
+VALIDITY THAT IS DETERMINED BY THIRD-PARTY RESEARCH AND THAT MAY BE 24
+ADMINISTERED IN PERSON OR ONLINE. 25
+2.  "ACCREDITED PROVIDER" MEANS AN ENTITY THAT IS CURRENTLY 26
+ACCREDITED BY ONE OF THE SEVEN REGIONAL ACCREDITATION ORGANIZATIONS OR ANY 27
+SUCCESSOR ENTITY. 28
+3.  "APPROVED PROGRAM PROVIDER" MEANS A PUBLIC, NONPROFIT OR OTHER 29
+ENTITY THAT MEETS THE REQUIREMENTS OF THIS SECTION AND THAT DOES NOT 30
+RECEIVE FEDERAL OR STATE FUNDING OR PRIVATE TUITION FOR A STUDENT WHO IS 31
+FUNDED THROUGH THE PROGRAM. 32
+4.  "AVERAGE COST PER GRADUATE" MEANS THE TOTAL PROGRAM FUNDING 33
+DISPERSED TO AN APPROVED PROGRAM PROVIDER DIVIDED BY THE TOTAL NUMBER OF 34
+GRADUATES FOR A COHORT CALCULATED TWELVE MONTHS AFTER THE CLOSE OF THE 35
+COHORT. 36
+5.  "CAREER PATHWAYS COURSEWORK" MEANS ONE OR MORE COURSES THAT 37
+ALIGN WITH THE SKILL NEEDS OF INDUSTRIES IN THE ECONOMY OF THIS STATE OR 38
+REGION AND THAT ASSIST STUDENTS TO ENTER OR ADVANCE WITHIN A SPECIFIC 39
+OCCUPATION OR OCCUPATIONAL CLUSTER. 40
+6.  "CAREER PLACEMENT SERVICES" MEANS SERVICES THAT ARE DESIGNED TO 41
+ASSIST STUDENTS IN OBTAINING EMPLOYMENT, INCLUDING CAREER INTEREST 42
+SELF-ASSESSMENTS, JOB SEARCH SKILLS, RÉSUMÉ DEVELOPMENT AND MOCK 43
+INTERVIEWS. 44
+
+H.B. 2866
+
+7.  "COHORT" MEANS THE STUDENTS WHO ENTER THE PROGRAM BETWEEN JULY 1 1
+AND JUNE 30 OF EACH PROGRAM YEAR. 2
+8.  "EMPLOYABILITY SKILLS CERTIFICATION" MEANS A CERTIFICATE EARNED 3
+BY DEMONSTRATING PROFESSIONAL NONTECHNICAL SKILLS THROUGH ASSESSMENT AND 4
+MUST INCLUDE THE PROGRAM STANDARDS OF THE UNITED STATES DEPARTMENT OF 5
+LABOR'S "SKILLS TO PAY THE BILLS:  MASTERING SOFT SKILLS FOR WORKPLACE 6
+SUCCESS". 7
+9.  "GRADUATE" MEANS A STUDENT WHO HAS SUCCESSFULLY COMPLETED ALL 8
+STATE AND APPROVED PROGRAM PROVIDER REQUIREMENTS TO EARN A HIGH SCHOOL 9
+DIPLOMA.  10
+10.  "GRADUATION RATE" MEANS THE TOTAL NUMBER OF GRADUATES FROM A 11
+COHORT DIVIDED BY THE TOTAL NUMBER OF STUDENTS FROM THE SAME COHORT 12
+CALCULATED TWELVE MONTHS AFTER THE CLOSE OF THE COHORT. 13
+11.  "GRADUATION REQUIREMENTS" MEANS COURSE AND CREDIT REQUIREMENTS 14
+NEEDED TO EARN A HIGH SCHOOL DIPLOMA FROM AN APPROVED PROGRAM PROVIDER.  15
+12.  "HIGH SCHOOL DIPLOMA" MEANS A DIPLOMA THAT IS ISSUED BY AN 16
+ACCREDITED PROVIDER AND THAT IS RECOGNIZED AS A SECONDARY SCHOOL DIPLOMA 17
+BY THIS STATE. 18
+13.  "INDUSTRY-RECOGNIZED CREDENTIAL" MEANS AN EDUCATION-RELATED OR 19
+WORK-RELATED CREDENTIAL THAT VERIFIES AN INDIVIDUAL'S QUALIFICATION OR 20
+COMPETENCE AND THAT IS ISSUED BY A THIRD PARTY WITH THE RELEVANT AUTHORITY 21
+TO ISSUE THE CREDENTIAL.  22
+14.  "LEARNING PLAN" MEANS A DOCUMENTED PLAN THAT BOTH: 23
+(a)  IS DESIGNED TO PREPARE A STUDENT TO SUCCEED IN THE PROGRAM AND 24
+THE STUDENT'S FUTURE ENDEAVORS. 25
+(b)  IDENTIFIES THE COURSES AND CREDITS THAT ARE NEEDED FOR A 26
+STUDENT TO COMPLETE THE PROGRAM AND THAT ARE APPROVED PROGRAM PROVIDER 27
+GRADUATION REQUIREMENTS. 28
+15.  "MILESTONES" MEANS OBJECTIVE MEASURES OF PROGRESS FOR WHICH 29
+PAYMENT IS MADE TO AN APPROVED PROGRAM PROVIDER UNDER THIS SECTION, 30
+INCLUDING EARNED UNITS OF HIGH SCHOOL CREDIT, EARNED INDUSTRY-RECOGNIZED 31
+CREDENTIALS AND EARNED HIGH SCHOOL DIPLOMAS. 32
+16.  "PROGRAM" MEANS THE ADULT WORKFORCE DIPLOMA PROGRAM. 33
+17.  "STACKABLE CREDENTIAL" MEANS A THIRD-PARTY CREDENTIAL THAT IS 34
+PART OF A SEQUENCE OF CREDENTIALS THAT CAN BE ACCUMULATED OVER TIME TO 35
+BUILD UP AN INDIVIDUAL'S QUALIFICATIONS TO ADVANCE ALONG A CAREER PATHWAY. 36
+18.  "STUDENT" MEANS A PARTICIPANT IN THE PROGRAM WHO IS AT LEAST 37
+TWENTY-ONE YEARS OF AGE, WHO IS A RESIDENT OF THIS STATE AND WHO HAS NOT 38
+EARNED A HIGH SCHOOL DIPLOMA. 39
+19.  "TRANSCRIPT EVALUATION" MEANS A DOCUMENTED SUMMARY OF CREDITS 40
+THAT WERE EARNED IN PREVIOUS PUBLIC OR PRIVATE ACCREDITED HIGH SCHOOLS 41
+COMPARED WITH PROGRAM AND APPROVED PROGRAM PROVIDER GRADUATION 42
+REQUIREMENTS. 43
+20.  "UNIT OF HIGH SCHOOL CREDIT" MEANS A CREDIT THAT IS AWARDED 44
+BASED ON A STUDENT'S DEMONSTRATION THAT THE STUDENT HAS SUCCESSFULLY MET 45
+
+H.B. 2866
+
+THE CONTENT EXPECTATIONS FOR THE CREDIT AREA AS DEFINED BY SUBJECT AREA 1
+STANDARDS, EXPECTATIONS OR GUIDELINES.  2
+15-217.03.  Community college adult education workforce 3
+development program; fund; program schools; 4
+annual reports 5
+A.  THE COMMUNITY COLLEGE ADULT EDUCATION WORKFORCE DEVELOPMENT 6
+PROGRAM IS ESTABLISHED WITHIN THE STATE BOARD OF EDUCATION, TO BE 7
+ADMINISTERED BY THE DEPARTMENT OF EDUCATION, TO PROVIDE ADULT LEARNERS 8
+WITH INTEGRATED EDUCATION AND TRAINING PROGRAMS AND ADDITIONAL STUDY AND 9
+SUPPORT SERVICES THAT LEAD TO THE ISSUANCE OF BOTH OF THE FOLLOWING: 10
+1.  A HIGH SCHOOL DIPLOMA OR HIGH SCHOOL EQUIVALENCY DIPLOMA. 11
+2.  AN INDUSTRY-RECOGNIZED CREDENTIAL OR COMMUNITY COLLEGE DEGREE. 12
+B.  TO BE ELIGIBLE TO PARTICIPATE IN THE PROGRAM, THE PROGRAM 13
+APPLICANT MUST BE A COMMUNITY COLLEGE DISTRICT THAT IS ESTABLISHED 14
+PURSUANT TO SECTION 15-1402, THAT PROVIDES HIGH SCHOOL DIPLOMAS OR HIGH 15
+SCHOOL EQUIVALENCY DIPLOMAS AND THAT PROVIDES WORKFORCE TRAINING THAT 16
+LEADS TO INDUSTRY-RECOGNIZED CREDENTIALS OR WORKFORCE OR DEGREE PROGRAMS, 17
+INCLUDING WORKFORCE PROGRAMS ACCREDITED BY A REGIONAL ACCREDITING BODY 18
+RECOGNIZED BY THE UNITED STATES DEPARTMENT OF EDUCATION.  IF A PROGRAM 19
+APPLICANT MEETS THE REQUIREMENTS OF THIS SUBSECTION, THE DEPARTMENT OF 20
+EDUCATION SHALL DISTRIBUTE MONIES TO THE PROGRAM APPLICANT AS PRESCRIBED 21
+IN SUBSECTION C OF THIS SECTION. 22
+C.  THE COMMUNITY COLLEGE ADULT EDUCATION WORKFORCE DEVELOPMENT 23
+PROGRAM FUND IS ESTABLISHED CONSISTING OF LEGISLATIVE APPROPRIATIONS AND 24
+ANY OTHER MONIES.  THE DEPARTMENT OF E DUCATION SHALL ADMINISTER THE FUND.  25
+MONIES IN THE FUND ARE CONTINUOUSLY APPROPRIATED AND ARE EXEMPT FROM THE 26
+PROVISIONS OF SECTION 35-190 RELATING TO LAPSING OF APPROPRIATIONS.  27
+NOTWITHSTANDING ANY OTHER LAW, A PROGRAM SCHOOL SHALL BE FUNDED AS 28
+FOLLOWS: 29
+1.  THE PROGRAM SCHOOL MAY RECEIVE UP TO $3,000 PER FULL-TIME 30
+STUDENT IN THE PROGRAM EACH FISCAL YEAR.  PART-TIME STUDENTS SHALL BE 31
+FUNDED IN PROPORTION TO THE NUMBER OF ENROLLED COURSES OR HOURS OF 32
+INSTRUCTION.  33
+2.  THE DEPARTMENT OF EDUCATION SHALL DISTRIBUTE FUND MONIES TO ALL 34
+PROGRAM SCHOOLS THAT MEET THE CRITERIA PRESCRIBED IN SUBSECTION B OF THIS 35
+SECTION IN A PROPORTIONAL MANNER BASED ON THE NUMBER OF ADULT LEARNERS 36
+EACH PROGRAM SCHOOL SERVES. 37
+D.  A PROGRAM SCHOOL SHALL USE MONIES RECEIVED UNDER THIS SECTION TO 38
+SUPPLEMENT AND NOT SUPPLANT CURRENT PROGRAM OFFERINGS.  IN ADDITION TO ANY 39
+MONIES RECEIVED FROM THE FUND, A PROGRAM SCHOOL MAY ACCEPT AND SPEND 40
+FEDERAL MONIES AND PRIVATE GRANTS, GIFTS, CONTRIBUTIONS AND DEVISES TO 41
+ASSIST THE PROGRAM SCHOOL IN CARRYING OUT THE PURPOSES OF THIS SECTION.  A 42
+PROGRAM SCHOOL SHALL USE MONIES RECEIVED UNDER SUBSECTION C OF THIS 43
+SECTION FOR ADULT LEARNERS TO PARTICIPATE IN A HIGH SCHOOL DIPLOMA OR HIGH 44
+SCHOOL EQUIVALENCY DIPLOMA PROGRAM THAT ALSO OFFERS AN INDUSTRY-RECOGNIZED 45
+
+H.B. 2866
+
+CREDENTIAL OR COMMUNITY COLLEGE DEGREE.  A PORTION OF MONIES MAY BE USED 1
+FOR ADDITIONAL SUPPORT SERVICES TO ENSURE THE SUCCESS OF ADULT LEARNERS IN 2
+THE PROGRAM, INCLUDING THE FOLLOWING: 3
+1.  TRANSPORTATION ASSISTANCE FOR ADULT LEARNERS WITH A DEMONSTRATED 4
+NEED. 5
+2.  CHILD CARE SERVICES FOR DEPENDENTS OF ADULT LEARNERS WHILE THE 6
+ADULT LEARNER IS ON-SITE. 7
+3.  COLLEGE AND CAREER COUNSELING. 8
+4.  JOB PLACEMENT ASSISTANCE. 9
+E.  FOR EACH YEAR THAT MONIES ARE APPROPRIATED BY THE LEGISLATURE TO 10
+THE FUND ESTABLISHED BY SUBSECTION C OF THIS SECTION, ON OR BEFORE OCTOBER 11
+30, EACH PARTICIPATING COMMUNITY COLLEGE SHALL SUBMIT A REPORT REGARDING 12
+THE COMMUNITY COLLEGE ADULT EDUCATION WORKFORCE DEVELOPMENT PROGRAM TO THE 13
+DEPARTMENT OF EDUCATION.  THE DEPARTMENT OF EDUCATION SHALL COMPILE THE 14
+REPORTS RECEIVED FROM EACH PARTICIPATING COMMUNITY COLLEGE AND, ON OR 15
+BEFORE DECEMBER 15 OF EACH YEAR, SHALL PROVIDE AN ANNUAL REPORT TO THE 16
+GOVERNOR, THE PRESIDENT OF THE SENATE, THE SPEAKER OF THE HOUSE OF 17
+REPRESENTATIVES AND THE STATE BOARD OF EDUCATION AND SHALL PROVIDE A COPY 18
+OF THIS REPORT TO THE SECRETARY OF STATE.  EACH REPORT SHALL INCLUDE, AT A 19
+MINIMUM, ALL OF THE FOLLOWING INFORMATION FOR EACH PARTICIPATING COMMUNITY 20
+COLLEGE FOR THE PRECEDING SCHOOL YEAR: 21
+1.  THE NUMBER OF ADULT LEARNERS ENROLLED IN THE PROGRAM. 22
+2.  THE COMPLETION RATE OF HIGH SCHOOL DIPLOMAS AND HIGH SCHOOL 23
+EQUIVALENCY DIPLOMAS EARNED BY ADULT LEARNERS ENROLLED IN THE PROGRAM. 24
+3.  THE AVERAGE PROGRESS OF ADULT LEARNERS TOWARD MEETING COMPLETION 25
+CRITERIA. 26
+4.  THE NUMBER AND TYPE OF INDUSTRY-RECOGNIZED CREDENTIALS, 27
+COMMUNITY COLLEGE DEGREE CREDITS AND COMMUNITY COLLEGE DEGREES EARNED BY 28
+ADULT LEARNERS ENROLLED IN THE PROGRAM. 29
+5.  A DESCRIPTIVE SUMMARY OF THE COMMUNITY COLLEGE ADULT EDUCATION 30
+WORKFORCE DEVELOPMENT PROGRAM OFFERED. 31
+6.  THE NUMBER OF ADULT LEARNERS WHO HAVE NEWLY ACQUIRED PROFICIENCY 32
+IN THE ENGLISH LANGUAGE. 33
+7.  THE INFORMATION REQUIRED BY THE PERFORMANCE MEASURES ADOPTED BY 34
+THE STATE BOARD OF EDUCATION PURSUANT TO SECTION 15-217. 35
+F.  THE STATE BOARD OF EDUCATION, IN COOPERATION WITH THE DEPARTMENT 36
+OF EDUCATION, MAY REQUEST INFORMATION FROM ANY PROGRAM APPLICANT OR 37
+PROGRAM SCHOOL FOR THE PURPOSES OF DETERMINING PROGRAM ELIGIBILITY AND 38
+FUNDING DISTRIBUTIONS UNDER THIS SECTION. 39
+G.  THE STATE BOARD OF EDUCATION, IN COOPERATION WITH THE DEPARTMENT 40
+OF EDUCATION, MAY DEVELOP A PROCESS TO BRING A PROGRAM SCHOOL INTO 41
+COMPLIANCE OR REVOKE THE PROGRAM SCHOOL'S AUTHORIZATION TO PARTICIPATE IN 42
+THE PROGRAM, AT THE DISCRETION OF THE STATE BOARD OF EDUCATION. 43
+H.  THE DEPARTMENT OF EDUCATION SHALL PROVIDE ADEQUATE STAFF SUPPORT 44
+FOR THE STATE BOARD OF EDUCATION TO COMPLY WITH THIS SECTION.  45
+
+H.B. 2866
+
+Sec. 3.  Title 15, chapter 2, article 2, Arizona Revised Statutes, 1
+is amended by adding sections 15-249.17 and 15-249.18, to read: 2
+15-249.17.  Code writers initiative program; grants; annual 3
+report 4
+A.  THE CODE WRITERS INITIATIVE PROGRAM IS ES TABLISHED WITHIN THE 5
+DEPARTMENT OF EDUCATION TO PROVIDE GRANTS ON A COMPETITIVE BASIS PURSUANT 6
+TO TITLE 41, CHAPTER 24, ARTICLE 1 FOR THE PURPOSES PRESCRIBED IN THIS 7
+SECTION.  THE INDIAN EDUCATION ADVISORY COUNCIL IN THE DEPARTMENT OF 8
+EDUCATION SHALL EVALUATE GRANT APPLICATIONS AND MAKE AWARD RECOMMENDATIONS 9
+TO THE DEPARTMENT.  THE DEPARTMENT SHALL MAXIMIZE AVAILABLE FUNDING BY 10
+AWARDING GRANTS TO PARTICIPANTS THAT WILL LEVERAGE STATE MONIES BY 11
+SECURING GIFTS, GRANTS AND DONATIONS FROM OTHER SOURCES. 12
+B.  GRANTEES IN THE CODE WRITERS INITIATIVE PROGRAM SHALL: 13
+1.  INTRODUCE A COMPUTER CODE WRITING CURRICULUM FOR STUDENTS IN 14
+GRADES NINE THROUGH TWELVE.  15
+2.  DELIVER A TECHNOLOGY-FOCUSED EDUCATION TO NATIVE AMERICAN 16
+STUDENTS THAT WILL PREPARE THE STUDENTS FOR THE GLOBAL ECONOMY.  THE 17
+INSTRUCTION MAY BE OFFERED THROUGH AFTER-SCHOOL PROGRAMMING.  18
+3.  INSTRUCT NATIVE AMERICAN STUDENTS IN COMPUTER CODE WRITING AND 19
+WORK WITH INDUSTRY PARTNERS TO DEVELOP INTERNSHIPS AND PROGRAMS THAT WILL 20
+BE MADE AVAILABLE TO STUDENTS WHO COMPLETE THE PROGRAM CURRICULUM. 21
+4.  INSTRUCT TEACHERS AND ADMINISTRATORS IN A TECHNOLOGY-FOCUSED 22
+CURRICULUM. 23
+5.  DEVELOP ASSESSMENT METRICS TO MEASURE PROGRESS TO BE USED TO 24
+DETERMINE THE INITIATIVE'S EFFECTIVENESS. 25
+6.  INSTALL AUDIOVISUAL DISTANCE LEARNING EQUIPMENT AT KEY DELIVERY 26
+POINTS TO MAXIMIZE THE NUMBER OF PROGRAM PARTICIPANTS. 27
+7.  DETERMINE THE IMPACTS FROM THE INITIATIVE'S CURRICULUM AND 28
+TEACHER INSTRUCTION ON STUDENTS' STANDARDIZED TEST SCORES AND GRADUATION 29
+RATES. 30
+8.  ON OR BEFORE SEPTEMBER 1 OF EACH YEAR, SUBMIT AN ANNUAL REPORT 31
+TO THE PRESIDENT OF THE SENATE, THE SPEAKER OF THE HOUSE OF 32
+REPRESENTATIVES, THE INDIAN EDUCATION ADVISORY COUNCIL AND THE DEPARTMENT 33
+OF EDUCATION CONTAINING DETAILED INFORMA TION RELATING TO THE REQUIREMENTS 34
+OF THIS SUBSECTION FOR THE MOST RECENT SCHOOL YEAR.  35
+15-249.18.  Invest in postsecondary success program; vendor; 36
+fund; rules 37
+A.  THE INVEST IN POSTSECONDARY SUCCESS PROGRAM IS ESTABLISHED.  THE 38
+DEPARTMENT OF EDUCATION SHALL ADMINISTER THE PROGRAM.   39
+B.  THE INVEST IN POSTSECONDARY SUCCESS PROGRAM SHALL CONTRACT WITH 40
+A VENDOR THAT IS EXEMPT FROM FEDERAL INCOME TAXES UNDER SECTION 501( c)(3) 41
+OF THE INTERNAL REVENUE CODE AND THAT IS SELECTED THROUGH A REQUEST FOR 42
+PROPOSALS.  THE VENDOR SHALL PROVIDE STUDENT SUPPORT TO PROGRAM 43
+PARTICIPANTS UNDER THIS SECTION. THE VENDOR SELECTED PURSUANT TO THIS 44
+SUBSECTION MUST MEET ALL OF THE FOLLOWING REQUIREMENTS: 45
+
+H.B. 2866
+
+1.  HAVE ADMINISTERED EACH OF THE FOLLOWING FOR AT LEAST FIVE 1
+PREVIOUS ACADEMIC YEARS: 2
+(a)  COLLEGE MATCH SAVINGS ACCOUNTS IN WHICH A STUDENT'S 3
+CONTRIBUTIONS ARE MATCHED BY $8 FOR EACH DOLLAR THE STUDENT DEPOSITS PER 4
+ACADEMIC YEAR.  THE COLLEGE MATCH SAVINGS ACCOUNTS DESCRIBED IN THIS 5
+SUBDIVISION MUST BE IN THE FORM OF A CUSTODIAL ACCOUNT OR 529 PLAN. 6
+(b)  FINANCIAL CAPABILITY TRAINING THAT ADDRESSES BUDGETING, 7
+MANAGING STUDENT DEBT, SAVINGS, DEBIT MANAGEMENT, CREDIT CARD USE, 8
+RETIREMENT READINESS AND CREDIT REPORTS. 9
+(c)  WORKFORCE READINESS TRAINING THAT ADDRESSES BUSINESSES 10
+MENTORING, JOB SHADOWING, INTERVIEWING AND RESUME SKILLS AND CAREER 11
+EXPLORATION.  12
+2.  HAVE SERVED AT LEAST TWO THOUSAND STUDENTS IN THE PAST TEN 13
+YEARS. 14
+3.  CURRENTLY SUPPORT MULTIPLE STUDENT PATHWAYS BY PARTNERING WITH 15
+INSTITUTIONS OF HIGHER EDUCATION, INCLUDING COMMUNITY COLLEGES, 16
+UNIVERSITIES AND CAREER AND TECHNICAL EDUCATION PROGRAMS. 17
+C.  TO PARTICIPATE IN THE PROGRAM, STUDENTS MAY APPLY TO THE 18
+DEPARTMENT OF EDUCATION IN A MANNER PRESCRIBED BY THE DEPARTMENT.  THE 19
+DEPARTMENT SHALL ESTABLISH PROGRAM ELIGIBILITY CRITERIA.  EACH PROGRAM 20
+PARTICIPANT SHALL OPEN A COLLEGE MATCH SAVINGS ACCOUNT WITH THE VENDOR 21
+THAT IS SELECTED PURSUANT TO SUBSECTION B OF THIS SECTION. 22
+D.  THE VENDOR SELECTED PURSUANT TO SUBSECTION B OF THIS SECTION 23
+SHALL ADMINISTER COLLEGE MATCH SAVINGS ACCOUNTS FOR PROGRAM PARTICIPANTS 24
+AND PROVIDE PROGRAM PARTICIPANTS WITH FINANCIAL CAPABILITY TRAINING AND 25
+WORKFORCE READINESS TRAINING AS DESCRIBED IN SUBSECTION B, PARAGRAPH 1 OF 26
+THIS SECTION. 27
+E.  THE INVEST IN POSTSECONDARY SUCCESS PROGRAM FUND IS ESTABLISHED 28
+CONSISTING OF LEGISLATIVE APPROPRIATIONS.  THE DEPARTMENT OF EDUCATION 29
+SHALL ADMINISTER THE FUND.  MONIES IN THE FUND ARE CONTINUOUSLY 30
+APPROPRIATED AND ARE EXEMPT FROM THE PROVISIONS OF SECTION 35-190 RELATING 31
+TO LAPSING OF APPROPRIATIONS.  THE DEPARTMENT SHALL USE MONIES IN THE FUND 32
+FOR THE PURPOSES OF ADMINISTERING THE PROGRAM AND FOR DISTRIBUTING MONIES 33
+TO THE VENDOR SELECTED PURSUANT TO SUBSECTION B OF THIS SECTION.  THE 34
+VENDOR SHALL USE ANY MONIES RECEIVED FROM THE FUND FOR THE PURPOSES OF 35
+THIS SECTION. 36
+F.  THE DEPARTMENT OF EDUCATION MAY ADOPT RULES FOR THE PURPOSES OF 37
+THIS SECTION.  38
+Sec. 4.  Section 15-393, Arizona Revised Statutes, as amended by 39
+Laws 2022, chapter 136, section 1, is amended to read: 40
+15-393.  Career technical education district governing board; 41
+report; definitions 42
+A.  The management and control of a career technical education 43
+district are vested in the career technical education district governing 44
+board, including the content and quality of the courses offered by the 45
+
+H.B. 2866
+
+district, the quality of teachers who provide instruction on behalf of the 1
+district, the salaries of teachers who provide instruction on behalf of 2
+the district and the reimbursement of other entities for the facilities 3
+used by the district.  This section does not restrict a school district 4
+from offering any career and technical education course that does not 5
+qualify for funding as a career technical education course or career 6
+technical education district program.  Unless the governing boards of the 7
+school districts participating in the formation of the career technical 8
+education district vote to implement an alternative election system as 9
+provided in subsection B of t his section, the ca reer technical education 10
+board consists of five members elected from five single member districts 11
+formed within the career technical education district.  The single member 12
+district election system shall be submitted as part of the plan for the 13
+career technical education district pursuant to section 15-392 and shall 14
+be established in the plan as follows: 15
+1.  The governing boards of the school districts participating in 16
+the formation of the career technical education district shall define the 17
+boundaries of the single member districts so that the single member 18
+districts are as nearly equal in population as is practicable, except that 19
+if the career technical education district lies in part in each of two or 20
+more counties, at least one single member district may be entirely within 21
+each of the counties comprising the career technical education district if 22
+this district design is consistent with the obligation to equalize the 23
+population among single member districts. 24
+2.  The boundaries of each single member district shall follow 25
+election precinct boundary lines, as far as practicable, in order to avoid 26
+further segmentation of the precincts. 27
+3.  A person who is a registered voter of this state and who has 28
+been a resident of the single member district for at least one year 29
+immediately preceding the date of the election is eligible for election to 30
+the office of career technical education board member from the single 31
+member district.  The terms of office of the members of the career 32
+technical education board shall be as prescribed in section 15-427, 33
+subsection B.  An employee of a career technical education district or the 34
+spouse of an employee shall not hold membership on a governing board of a 35
+career technical education district by which the employee is employed.  A 36
+member of one school district governing board or career technical 37
+education district governing board is ineligible to be a candidate for 38
+nomination or election to or serve simultaneously as a member of any other 39
+governing board, except that a member of a governing board may be a 40
+candidate for nomination or election for any other governing board if the 41
+member is serving in the last year of a term of office.  A member of a 42
+governing board shall resign the member's seat on the governing board 43
+before becoming a candidate for nomination or election to the governing 44
+board of any other school district or career technical education district, 45
+
+H.B. 2866
+
+unless the member of the governing board is serving in the last year of a 1
+term of office.  Members of a career technical education district 2
+governing board are subject to the conflict of interest requirements 3
+prescribed in section 38-503. 4
+4.  Nominating petitions shall be signed by the number of qualified 5
+electors of the single member district as provided in section 16-322. 6
+B.  The governing boards of the school districts participating in 7
+the formation of the career technical education district may vote to 8
+implement any other alternative election system for the election of career 9
+technical education district board members.  If an alternative election 10
+system is selected, it shall be submitted as part of the plan for the 11
+career technical education district pursuant to section 15-392, and the 12
+implementation of the system shall be as approved by the United States 13
+justice department. 14
+C.  Career technical education districts are subject to the 15
+following provisions of this title: 16
+1.  Chapter 1, articles 1 through 6. 17
+2.  Sections 15-208, 15-210, 15-213 and 15-234. 18
+3.  Articles 2, 3 and 5 of this chapter. 19
+4.  Section 15-361. 20
+5.  Chapter 4, articles 1, 2 and 5. 21
+6.  Chapter 5, articles 1 and 3. 22
+7.  Sections 15-701.01, 15-722, 15-723, 15-724, 15-727, 15-728, 23
+15-729 and 15-730. 24
+8.  Chapter 7, article 5. 25
+9.  Chapter 8, articles 1, 3 and 4. 26
+10.  Sections 15-828 and 15-829. 27
+11.  Chapter 9, article 1, article 6, except for section 15-995, and 28
+article 7. 29
+12.  Sections 15-941, 15-943.01, 15-952, 15-953 and 15-973. 30
+13.  Sections 15-1101 and 15-1104. 31
+14.  Chapter 10, articles 2, 3, 4 and 8. 32
+D.  Notwithstanding subsection C of this section, the following 33
+apply to a career technical education district: 34
+1.  A career technical education district may issue bonds for the 35
+purposes specified in section 15-1021 and in chapter 4, article 5 of this 36
+title to an amount in the aggregate, including the existing indebtedness, 37
+not exceeding one percent of the net assessed value of the full cash value 38
+of the property within the career technical education district.  For the 39
+purposes of this paragraph, "full cash value" and "net assessed value" 40
+have the same meanings prescribed in section 42-11001. 41
+2.  The number of governing board members for a career technical 42
+education district shall be as prescribed in subsection A of this section. 43
+
+H.B. 2866
+
+3.  The student count for the first year of operation of a career 1
+technical education district as provided in this article shall be 2
+determined as follows: 3
+(a)  Determine the estimated student count for career technical 4
+education district classes that will operate in the first year of 5
+operation.  This estimate shall be based on actual registration of pupils 6
+as of March 30 scheduled to attend classes that will be operated by the 7
+career technical education district.  The student count for the school 8
+district of residence of the pupils registered at the career technical 9
+education district shall be adjusted.  The adjustment shall cause the 10
+school district of residence to reduce the student count for the pupil to 11
+reflect the courses to be taken at the career technical education 12
+district.  The school district of residence shall review and approve the 13
+adjustment of its own student count as provided in this subdivision before 14
+the pupils from the school district can be added to the student count of 15
+the career technical education district. 16
+(b)  The student count for the new career technical education 17
+district shall be the student count as determined in subdivision (a) of 18
+this paragraph. 19
+(c)  For the first year of operation, the career technical education 20
+district shall revise the student count to the actual average daily 21
+membership as prescribed in section 15-901, subsection A, paragraph 1 for 22
+students attending classes in the career technical education district.  A 23
+career technical education district shall revise its student count, the 24
+base support level as provided in section 15-943.02, the revenue control 25
+limit as provided in section 15-944.01 and the district additional 26
+assistance as provided in section 15-962.01 before May 15.  A career 27
+technical education district that overestimated its student count shall 28
+revise its budget before May 15.  A career technical education district 29
+that underestimated its student count may revise its budget before May 15. 30
+(d)  After March 15 of the first year of operation, the school 31
+district of residence shall adjust its student count by reducing it to 32
+reflect the courses actually taken at the career technical education 33
+district.  The school district of residence shall revise its student 34
+count, the base support level as provided in section 15-943, the revenue 35
+control limit as provided in section 15-944 and the district additional 36
+assistance as provided in section 15-962.01 prior to May 15.  A district 37
+that underestimated the student count for students attending the career 38
+technical education district shall revise its budget before May 15.  A 39
+district that overestimated the student count for students attending the 40
+career technical education district may revise its budget before May 15. 41
+(e)  The procedures for implementing this paragraph shall be as 42
+prescribed in the uniform system of financial records. 43
+For the purposes of this paragraph, "school district of residence" means 44
+the school district that included the pupil in its average daily 45
+
+H.B. 2866
+
+membership for the year before the first year of operation of the career 1
+technical education district and that would have included the pupil in its 2
+student count for the purposes of computing its base support level for the 3
+fiscal year of the first year of operation of the career technical 4
+education district if the pupil had not enrolled in the career technical 5
+education district. 6
+4.  A student includes any person enrolled in the career technical 7
+education district without regard to the person's age or high school 8
+graduation status, except that: 9
+(a)  A student in a kindergarten program or in any of grades one 10
+through eight who enrolls in courses offered by the career technical 11
+education district shall not be included in the career technical education 12
+district's student count or average daily membership. 13
+(b)  A student in a kindergarten program or in any of grades one 14
+through eight who is enrolled in career and technical education courses 15
+shall not be funded in whole or in part with monies provided by a career 16
+technical education district, except that a pupil in grade eight may be 17
+funded with monies generated by the $.05 qualifying tax rate authorized in 18
+subsection F of this section. 19
+(c)  A student who has graduated from high school or received a 20
+general equivalency diploma or who is over twenty-one years of age shall 21
+not be included in the student count of the career technical education 22
+district for the purposes of chapter 9, articles 3, 4 and 5 of this title. 23
+5.  A career technical education district may operate for more than 24
+one hundred eighty days per year, or less,  with the equivalent number of 25
+hours of instruction. 26
+6.  A career technical education district may use the carryforward 27
+provisions of section 15-943.01. 28
+7.  A school district that is part of a career technical education 29
+district shall use any monies received pursuant to this article to 30
+supplement and not supplant base year career and technical education 31
+courses, and directly related equipment and facilities, except that a 32
+school district that is part of a career technical education district and 33
+that has used monies received pursuant to this article to supplant career 34
+and technical education courses that were offered before the first year 35
+that the school district participated in the career technical education 36
+district or the first year that the school district used monies received 37
+pursuant to this article or that used the monies for purposes other than 38
+for career and technical education courses shall use one hundred percent 39
+of the monies received pursuant to this article to supplement and not 40
+supplant base year career and technical education courses.  Each 41
+applicable school district shall provide a report to the career technical 42
+education board and the department of education outlining the required 43
+maintenance of effort and how monies were used to supplement and not 44
+
+H.B. 2866
+
+supplant base year career and technical education courses and directly 1
+related equipment and facilities. 2
+8.  A career technical education district shall use any monies 3
+received pursuant to this article to enhance and not supplant career and 4
+technical education courses and directly related equipment and facilities. 5
+9.  A career technical education district or a school district that 6
+is part of a career technical education district or a charter school shall 7
+only include pupils in grades nine through twelve and pupils in the school 8
+year immediately following graduation in the calculation of student count 9
+or average daily membership if the pupils are enrolled in courses that are 10
+approved jointly by the governing board of the career technical education 11
+district and each participating school district or charter school for 12
+satellite courses taught within the participating school district or 13
+charter school, or approved solely by the career technical education 14
+district for centrally located courses.  Funding may be provided for not 15
+more than four years for the same student.  Student count and average 16
+daily membership from courses that are not part of an approved program for 17
+career and technical education shall not be included in student count and 18
+average daily membership of a career technical education district. 19
+E.  The career technical education board shall appoint a 20
+superintendent as the executive officer of the career technical education 21
+district. 22
+F.  Taxes may be levied for the support of the career technical 23
+education district as prescribed in chapter 9, article 6 of this title, 24
+except that a career technical education district shall not levy a 25
+property tax pursuant to law that exceeds $.05 per $100 assessed valuation 26
+except for bond monies pursuant to subsection D, paragraph 1 of this 27
+section.  Except for the taxes levied pursuant to section 15-994,  Such 28
+taxes shall be obtained from a levy of taxes on the taxable property used 29
+for secondary tax purposes. 30
+G.  The schools in the career technical education district are 31
+available to all persons who reside in the career technical education 32
+district and to pupils whose school district of residence within this 33
+state is paying tuition on behalf of the pupils to a district of 34
+attendance that is a member of the career technical education district, 35
+subject to the rules for admission prescribed by the career technical 36
+education board. 37
+H.  The career technical education board may collect tuition for 38
+adult students and the attendance of pupils who are residents of school 39
+districts that are not participating in the career technical education 40
+district pursuant to arrangements made between the governing board of the 41
+school district and the career technical education board. 42
+I.  The career technical education board may accept gifts, grants, 43
+federal monies, tuition and other allocations of monies to erect, repair 44
+
+H.B. 2866
+
+and equip buildings and for the cost of operating the schools of the 1
+career technical education district. 2
+J.  One member of the career technical education board shall be 3
+selected chairman.  The chairman shall be selected annually on a rotation 4
+basis from among the participating school districts.  The chairman of the 5
+career technical education board shall be a voting member. 6
+K.  A career technical education board and a community college 7
+district may enter into agreements to provide for administrative, 8
+operational and educational services and facilities. 9
+L.  Any agreement between the governing board of a career technical 10
+education district and another career technical education district, a 11
+school district, a charter school or a community college district shall be 12
+in the form of an intergovernmental agreement or other written contract. 13
+The auditor general shall modify the uniform system of financial records 14
+and budget forms in accordance with this subsection.  The 15
+intergovernmental agreement or other written contract shall completely and 16
+accurately specify each of the following: 17
+1.  The financial provisions of the intergovernmental agreement or 18
+other written contract and the format for the billing of all services. 19
+2.  The accountability provisions of the intergovernmental agreement 20
+or other written contract. 21
+3.  The responsibilities of each career technical education 22
+district, each school district, each charter school and each community 23
+college district that is a party to the intergovernmental agreement or 24
+other written contract. 25
+4.  The type of instruction that will be provided under the 26
+intergovernmental agreement or other written contract, including 27
+individualized education programs pursuant to section 15-763. 28
+5.  The quality of the instruction that will be provided under the 29
+intergovernmental agreement or other written contract. 30
+6.  The transportation services that will be provided under the 31
+intergovernmental agreement or other written contract and the manner in 32
+which transportation costs will be paid. 33
+7.  The amount that the career technical education district will 34
+contribute to a course and the amount of support required by the school 35
+district, the charter school or the community college. 36
+8.  That the services provided by the career technical education 37
+district, the school district, the charter school or the community college 38
+district be proportionally calculated in the cost of delivering the 39
+service. 40
+9.  That the payment for services shall not exceed the cost of the 41
+services provided. 42
+10.  That the career technical education district will provide the 43
+following minimum services for all member districts: 44
+
+H.B. 2866
+
+(a)  Professional development of career and technical teachers in 1
+the career technical education district who are teaching programs or 2
+courses at a satellite campus. 3
+(b)  Ongoing evaluation and support of satellite campus programs and 4
+courses to ensure quality and compliance. 5
+11.  An itemized listing of other goods and services that are 6
+provided to the member district and that are paid for by the retention of 7
+satellite campus student funding. 8
+M.  A member school district or charter school may not submit 9
+requests to approve or add satellite campus career technical education 10
+district programs or courses directly to the career and technical 11
+education division of the department of education, but shall submit all 12
+appropriate application documentation and materials for programs or 13
+courses to the career technical education district.  On approval from the 14
+career technical education board, a career technical education district 15
+shall only submit requests to approve or add satellite campus career 16
+technical education district programs or courses directly to the career 17
+and technical education division of the department of education, which 18
+shall determine whether the criteria prescribed in section 15-391, 19
+paragraphs 2 and 4 have been met.  If the career and technical education 20
+division of the department of education determines that a course does not 21
+meet the criteria for approval as a career technical education course, the 22
+governing board of the career technical education district may appeal this 23
+decision to the state board of education acting as the state board of 24
+vocational education. 25
+N.  Notwithstanding any other law, the average daily membership for 26
+a pupil who is enrolled in a career technical education course and who 27
+does not meet the criteria specified in subsection P, Q  or R of this 28
+section shall be 0.25 for each course, except the sum of the average daily 29
+membership shall not exceed the limits prescribed by subsection D, P, Q or 30
+R of this section, as applicable. 31
+O.  If a career and technical education course or program is 32
+provided on a satellite campus, the sum of the average daily membership, 33
+as provided in section 15-901, subsection A, paragraph 1, for that pupil 34
+in the school district or charter school and career technical education 35
+district shall not exceed 1.25.  The school district or charter school and 36
+the career technical education district  shall determine the apportionment 37
+of the average daily membership for that pupil between the school district 38
+or charter school and the career technical education district.  A pupil 39
+who attends a course or program at a satellite campus and who is not 40
+enrolled in the school district or charter school where the satellite 41
+campus is located may generate the average daily membership of up to 0.25 42
+for one hundred fifty instructional hours of enrollment for instruction 43
+received during any hour of the day, during any day of the week and at any 44
+time between July 1 and June 30 of each fiscal year pursuant to this 45
+
+H.B. 2866
+
+subsection if the pupil is enrolled in a school district that is a member 1
+district in the same career technical education district. 2
+P.  The sum of the average daily membership of a pupil who is 3
+enrolled in both the school district and career technical education course 4
+or career technical education program provided by a community college 5
+pursuant to subsection K of this section or at a centralized campus shall 6
+not exceed 1.75.  The average daily membership for a pupil who is enrolled 7
+in a career technical education course or career technical education 8
+program provided by a community college shall be 0.25 for the accumulation 9
+of every three community college credits for which a student is enrolled 10
+in career technical education courses.  The member school district and the 11
+career technical education district shall determine the apportionment of 12
+the average daily membership and student enrollment for that pupil between 13
+the member school district and the career technical education district, 14
+except that the amount apportioned shall not exceed 1.0 for either entity.  15
+Notwithstanding any other law, the average daily membership for a pupil 16
+who is in grade nine, ten, eleven or twelve or in the school year 17
+immediately following graduation and who is enrolled in a course that 18
+meets for at least one hundred fifty minutes per class period at a 19
+centralized campus shall be 0.75.  To qualify for funding pursuant to this 20
+subsection, a centralized campus shall offer programs and courses to all 21
+eligible students in each member district of the career technical 22
+education district.  Students in an approved career technical education 23
+program may generate an average daily membership of up to 1.75 for 24
+instruction received during any hour of the day, during any day of the 25
+week and at any time between July 1 and June 30 of each fiscal 26
+year.  Average daily membership shall not be calculated on the one 27
+hundredth day of instruction for the purposes of this section.  Average 28
+daily membership shall be calculated by dividing the instructional hours 29
+of enrollment by six hundred hours, except that: 30
+1.  At least one hundred fifty hours and less than three hundred 31
+hours equals 0.25 average daily membership. 32
+2.  At least three hundred hours and less than four hundred fifty 33
+hours equals 0.5 average daily membership. 34
+3.  At least four hundred fifty hours and less than six hundred 35
+hours equals 0.75 average daily membership. 36
+4.  At least six hundred hours equals 1.0 average daily membership. 37
+Q.  The average daily membership for a pupil who is in grade nine, 38
+ten, eleven or twelve or in the school year immediately following 39
+graduation and who is enrolled in a course that meets for at least one 40
+hundred fifty minutes per class period at a leased centralized campus 41
+shall not exceed 0.75.  Students in an approved career technical education 42
+program provided by a leased centralized campus may generate an average 43
+daily membership for instruction received during any hour of the day, 44
+during any day of the week and at any time between July 1 and June 30 of 45
+
+H.B. 2866
+
+each fiscal year.  Average daily membership shall be calculated by 1
+dividing the instructional hours of enrollment by six hundred hours, 2
+except that: 3
+1.  At least one hundred fifty hours and less than three hundred 4
+hours equals 0.25 average daily membership. 5
+2.  At least three hundred hours and less than four hundred fifty 6
+hours equals 0.5 average daily membership. 7
+3.  At least four hundred fifty hours and less than six hundred 8
+hours equals 0.75 average daily membership. 9
+4.  At least six hundred hours equals 1.0 average daily membership. 10
+R.  The sum of the average daily membership, as provided in section 11
+15-901, subsection A, paragraph 1, of a pupil who is enrolled in both the 12
+school district and in career technical education courses provided at a 13
+leased centralized campus shall not exceed 1.75 if all of the following 14
+conditions are met: 15
+1.  The course qualifies as a career technical education course. 16
+2.  The course is offered to all eligible students in each member 17
+district of the career technical education district and enrolls students 18
+from multiple high schools. 19
+3.  The career technical education district program in which the 20
+course is included addresses a specific industry need and has been 21
+developed in cooperation with that industry, or the leased facility is a 22
+state or federal asset that would otherwise be unused or underutilized. 23
+4.  The lease is established at fair market value if the lease is 24
+executed for a facility located on the site of a member district and was 25
+approved by the joint committee on capital review, except that a lease 26
+that was executed or renewed before December 31, 2012 is not subject to 27
+approval by the joint committee on capital review. 28
+S.  A student who is enrolled in an accommodation school may be 29
+treated as a student of the school district in which the student 30
+physically resides for the purposes of enrollment in a career technical 31
+education district and shall be included in the calculation of average 32
+daily membership for either the career technical education district or the 33
+accommodation school, or both. 34
+T.  Notwithstanding any other law, the student count for a career 35
+technical education district shall be equivalent to the career technical 36
+education district's average daily membership.  Students in an approved 37
+career technical education program provided by a satellite campus, 38
+centralized campus or leased centralized campus may generate an average 39
+daily membership subject to the limits prescribed by subsections D, N, O, 40
+P, Q and R of this section, as applicable, for instruction received during 41
+any hour of the day, during any day of the week and at any time between 42
+July 1 and June 30 of each fiscal year.  Average daily membership shall 43
+not be calculated on the one hundredth day of instruction for the purposes 44
+of this section.  The department may not restrict the instructional time 45
+
+H.B. 2866
+
+by limiting the particular days of the week or time of the fiscal year for 1
+instruction to occur. 2
+U.  A school district or charter school may not prohibit or 3
+discourage students who are enrolled in that school district or charter 4
+school from attending courses offered by a career technical education 5
+district, including requiring students to generate a full 1.0 average 6
+daily membership or to enroll in more courses than are needed to graduate 7
+before enrolling in and attending programs or courses offered by a career 8
+technical education district.   9
+V.  The governing board of the career technical education district 10
+may contract with any charter school that is located within the boundaries 11
+of the career technical education district to allow that charter school to 12
+offer career and technical education courses or programs as a satellite 13
+campus. 14
+W.  Beginning in 2020 and every five years thereafter, the career 15
+and technical education division of the department of education shall 16
+review career technical education district programs and career technical 17
+education courses to ensure compliance, quality and eligibility.  Any 18
+program or course deemed to not meet the requirements set forth by law 19
+shall not be funded for the current school year and shall be removed from 20
+the approved program and course list for the purposes of funding.  The 21
+career and technical education division may establish a staggered schedule 22
+for reviewing each career technical education district. 23
+X.  Notwithstanding subsection D, paragraphs 4 and 9 and subsections 24
+P, Q and R of this section, for a student in grade nine, funding shall be 25
+provided pursuant to this section only if the student reaches the fortieth 26
+day of grade eleven enrolled in an approved career technical education 27
+program and meets the requirements prescribed in subsection Z  of this 28
+section.  At that time funding shall be provided for that student for 29
+grade nine and for any subsequent year in which the student is eligible 30
+for funding pursuant to this section. 31
+Y.  On or before September 1 of each year, the office of economic 32
+opportunity in collaboration with the department of education shall 33
+compile an in-demand regional education list of the approved career 34
+technical education programs that lead to a career path in high demand 35
+with median-to-high-wage jobs in that region.  The office of economic 36
+opportunity shall incorporate industry feedback as part of developing the 37
+in-demand regional educational list.  The office of economic opportunity 38
+shall submit the in-demand regional education list to the Arizona career 39
+and technical education quality commission for review and approval. 40
+Z.  Notwithstanding subsection D, paragraphs 4 and 9 and subsections 41
+P, Q and R of this section, for a student in grade nine or in the school 42
+year immediately following graduation, f unding shall be provided pursuant 43
+to this section only if the student is enrolled in a program that was 44
+included on the in-demand regional education list compiled pursuant to 45
+
+H.B. 2866
+
+subsection Y of this section for that student's region for the year in 1
+which the student began the program. 2
+AA.  For the purposes of this section: 3
+1.  "Base year" means the complete school year in which voters of a 4
+school district elected to join a career technical education district. 5
+2.  "Centralized campus" means a facility that is owned and operated 6
+by a career technical education district to offer career technical 7
+education district programs or career technical education courses. 8
+3.  "Lease" means a written agreement in which the right to occupy 9
+or use real property is conveyed from one person or entity to another 10
+person or entity for a specified period of time.  11
+4.  "Leased centralized campus" means a facility that is leased and 12
+operated by a career technical education district to offer career 13
+technical education district programs or career technical education 14
+courses. 15
+5.  "Satellite campus" means a facility that is owned or operated by 16
+a school district or charter school to offer career technical education 17
+district programs or career technical education courses.  18
+Sec. 5.  Section 15-901, Arizona Revised Statutes, is amended to 19
+read: 20
+15-901.  Definitions 21
+A.  In this title, unless the context otherwise requires: 22
+1.  "Average daily membership" means the total enrollment of 23
+fractional students and full-time students, minus withdrawals, of each 24
+school day through the first one hundred days or two hundred days in 25
+session, as applicable, for the current year.  Withdrawals include 26
+students who are formally withdrawn from schools and students who are 27
+absent for ten consecutive school days, except for excused absences 28
+identified by the department of education.  For the purposes of this 29
+section, school districts and charter schools shall report student absence 30
+data to the department of education at least once every sixty days in 31
+session.  For computation purposes, the effective date of withdrawal shall 32
+be retroactive to the last day of actual attendance of the student or 33
+excused absence.  A school district or charter school may satisfy any of 34
+the time and hours requirements prescribed in this subsection in any 35
+manner prescribed in the school district's or charter school's 36
+instructional time model adopted under section 15-901.08. 37
+(a)  "Fractional student" means: 38
+(i)  For common schools, a preschool child who is enrolled in a 39
+program for preschool children with disabilities of at least three hundred 40
+sixty minutes each week that meets at least two hundred sixteen hours over 41
+the minimum number of days or a kindergarten student who is at least five 42
+years of age before January 1 of the school year and enrolled in a school 43
+kindergarten program that meets at least three hundred fifty-six hours for 44
+a one hundred eighty-day school year, or the instructional hours 45
+
+H.B. 2866
+
+prescribed in this section.  In computing the average daily membership, 1
+preschool children with disabilities and kindergarten students shall be 2
+counted as one-half of a full-time student.  For common schools, a 3
+part-time student is a student enrolled for less than the total time for a 4
+full-time student as defined in this section.  A part-time common school 5
+student shall be counted as one-fourth, one-half or three-fourths of a 6
+full-time student if the student is enrolled in an instructional program 7
+that is at least one-fourth, one-half or three-fourths of the time a 8
+full-time student is enrolled as defined in subdivision (b) of this 9
+paragraph.  The hours in which a student is scheduled to attend a common 10
+school during the regular school day shall be included in the calculation 11
+of the average daily membership for that student.  12
+(ii)  For high schools, a part-time student who is enrolled in less 13
+than four subjects that count toward graduation as defined by the state 14
+board of education, each of which, if taught each school day for the 15
+minimum number of days required in a school year, would meet a minimum of 16
+one hundred twenty-three hours a year, or the equivalent, in a recognized 17
+high school.  The average daily membership of a part-time high school 18
+student shall be 0.75 if the student is enrolled in an instructional 19
+program of three subjects that meet at least five hundred forty hours for 20
+a one hundred eighty-day school year, or the instructional hours 21
+prescribed in this section.  The average daily membership of a part-time 22
+high school student shall be 0.5 if the student is enrolled in an 23
+instructional program of two subjects that meet at least three hundred 24
+sixty hours for a one hundred eighty-day school year, or the instructional 25
+hours prescribed in this section.  The average daily membership of a 26
+part-time high school student shall be 0.25 if the student is enrolled in 27
+an instructional program of one subject that meets at least one hundred 28
+eighty hours for a one hundred eighty-day school year, or the 29
+instructional hours prescribed in this section.  The hours in which a 30
+student is scheduled to attend a high school during the regular school day 31
+shall be included in the calculation of the average daily membership for 32
+that student. 33
+(b)  "Full-time student" means: 34
+(i)  For common schools, a student who is at least six years of age 35
+before January 1 of a school year, who has not graduated from the highest 36
+grade taught in the school district and who is regularly enrolled in a 37
+course of study required by the state board of education.  First, second 38
+and third grade students or ungraded group B children with disabilities 39
+who are at least five, but under six, years of age by September 1 must be 40
+enrolled in an instructional program that meets for a total of at least 41
+seven hundred twelve hours for a one hundred eighty-day school year, or 42
+the instructional hours prescribed in this section.  Fourth, fifth, sixth, 43
+seventh and eighth grade students must be enrolled in an instructional 44
+program that meets for a total of at least eight hundred ninety hours for 45
+
+H.B. 2866
+
+a one hundred eighty-day school year, or the instructional hours 1
+prescribed in this section, including the equivalent number of 2
+instructional hours for schools that operate on a one hundred 3
+forty-four-day school year.  The hours in which a student is scheduled to 4
+attend a common school during the regular school day shall be included in 5
+the calculation of the average daily membership for that student. 6
+(ii)  For high schools, a student who has not graduated from the 7
+highest grade taught in the school district and who is enrolled in at 8
+least an instructional program of four or more subjects that count toward 9
+graduation as defined by the state board of education, each of which, if 10
+taught each school day for the minimum number of days required in a school 11
+year, would meet a minimum of one hundred twenty-three hours a year, or 12
+the equivalent, that meets for a total of at least seven hundred twenty 13
+hours for a one hundred eighty-day school year, or the instructional hours 14
+prescribed in this section in a recognized high school.  A full-time 15
+student shall not be counted more than once for computation of average 16
+daily membership.  The average daily membership of a full-time high school 17
+student shall be 1.0 if the student is enrolled in at least four subjects 18
+that meet at least seven hundred twenty hours for a one hundred eighty-day 19
+school year, or the equivalent instructional hours prescribed in this 20
+section.  The hours in which a student is scheduled to attend a high 21
+school during the regular school day shall be included in the calculation 22
+of the average daily membership for that student.  23
+(iii)  If a child who has not reached five years of age before 24
+September 1 of the current school year is admitted to kindergarten and 25
+repeats kindergarten in the following school year, a school district or 26
+charter school is not eligible to receive basic state aid on behalf of 27
+that child during the child's second year of kindergarten.  If a child who 28
+has not reached five years of age before September 1 of the current school 29
+year is admitted to kindergarten but does not remain enrolled, a school 30
+district or charter school may receive a portion of basic state aid on 31
+behalf of that child in the subsequent year.  A school district or charter 32
+school may charge tuition for any child who is ineligible for basic state 33
+aid pursuant to this item. 34
+(iv)  Except as otherwise provided by law, for a full-time high 35
+school student who is concurrently enrolled in two school districts or two 36
+charter schools, the average daily membership shall not exceed 1.0. 37
+(v)  Except as otherwise provided by law, for any student who is 38
+concurrently enrolled in a school district and a charter school, the 39
+average daily membership shall be apportioned between the school district 40
+and the charter school and shall not exceed 1.0.  The apportionment shall 41
+be based on the percentage of total time that the student is enrolled in 42
+or in attendance at the school district and the charter school. 43
+(vi)  Except as otherwise provided by law, for any student who is 44
+concurrently enrolled, pursuant to section 15-808, in a school district 45
+
+H.B. 2866
+
+and Arizona online instruction or a charter school and Arizona online 1
+instruction, the average daily membership shall be apportioned between the 2
+school district and Arizona online instruction or the charter school and 3
+Arizona online instruction and shall not exce ed 1.0.  The apportionment 4
+shall be based on the percentage of total time that the student is 5
+enrolled in or in attendance at the school district and Arizona online 6
+instruction or the charter school and Arizona online instruction. 7
+(vii)  For homebound or hospitalized, a student receiving at least 8
+four hours of instruction per week. 9
+(c)  "Regular school day" means the regularly scheduled class 10
+periods intended for instructional purposes.  Instructional purposes may 11
+include core subjects, elective subjects, lunch, study halls, music 12
+instruction and other classes that advance the academic instruction of 13
+pupils. Instructional purposes do not include athletic practices or 14
+extracurricular clubs and activities. 15
+2.  "Budget year" means the fiscal year for which the school 16
+district is budgeting and that immediately follows the current year. 17
+3.  "Common school district" means a political subdivision of this 18
+state offering instruction to students in programs for preschool children 19
+with disabilities and kindergarten programs and either: 20
+(a)  Grades one through eight. 21
+(b)  Grades one through nine pursuant to section 15-447.01. 22
+4.  "Current year" means the fiscal year in which a school district 23
+is operating. 24
+5.  "Daily attendance" means: 25
+(a)  For common schools, days in which a pupil: 26
+(i)  Of a kindergarten program or ungraded, but not group B children 27
+with disabilities, who is at least five, but under six, years of age by 28
+September 1 attends at least three-quarters of the instructional time 29
+scheduled for the day.  If the total instruction time scheduled for the 30
+year is at least three hundred fifty-six hours but is less than seven 31
+hundred twelve hours, such attendance shall be counted as one-half day of 32
+attendance.  If the instructional time scheduled for the year is at least 33
+six hundred ninety-two hours, "daily attendance" means days in which a 34
+pupil attends at least one-half of the instructional time scheduled for 35
+the day.  Such attendance shall be counted as one-half day of attendance.  36
+A school district or charter school may satisfy any of the time and hours 37
+requirements prescribed in this item in any manner prescribed in the 38
+school district's or charter school's instructional time model adopted 39
+under section 15-901.08. 40
+(ii)  Of the first, second or third grades attends more than 41
+three-quarters of the instructional time scheduled for the day.  A school 42
+district or charter school may satisfy any of the time and hours 43
+requirements prescribed in this item in any manner prescribed in the 44
+
+H.B. 2866
+
+school district's or charter school's instructional time model adopted 1
+under section 15-901.08. 2
+(iii)  Of the fourth, fifth or sixth grades attends more than 3
+three-quarters of the instructional time scheduled for the day, except as 4
+provided in section 15-797.  A school district or charter school may 5
+satisfy any of the time and hours requirements prescribed in this item in 6
+any manner prescribed in the school district's or charter school's 7
+instructional time model adopted under section 15-901.08. 8
+(iv)  Of the seventh or eighth grades attends more than 9
+three-quarters of the instructional time scheduled for the day, except as 10
+provided in section 15-797.  A school district or charter school may 11
+satisfy any of the time and hours requirements prescribed in this item in 12
+any manner prescribed in the school district's or charter school's 13
+instructional time model adopted under section 15-901.08. 14
+(b)  For common schools, the attendance of a pupil at three-quarters 15
+or less of the instructional time scheduled for the day shall be counted 16
+as follows, except as provided in section 15-797 and except that 17
+attendance for a fractional student shall not exceed the pupil's 18
+fractional membership: 19
+(i)  If attendance for all pupils in the school is based on quarter 20
+days, the attendance of a pupil shall be counted as one-fourth of a day's 21
+attendance for each one-fourth of full-time instructional time attended.  22
+A school district or charter school may satisfy any of the time and hours 23
+requirements prescribed in this item in any manner prescribed in the 24
+school district's or charter school's instructional time model adopted 25
+under section 15-901.08. 26
+(ii)  If attendance for all pupils in the school is based on half 27
+days, the attendance of at least three-quarters of the instructional time 28
+scheduled for the day shall be counted as a full day's attendance and 29
+attendance at a minimum of one-half but less than three-quarters of the 30
+instructional time scheduled for the day equals one-half day of 31
+attendance.  A school district or charter school may satisfy any of the 32
+time and hours requirements prescribed in this item in any manner 33
+prescribed in the school district's or charter school's instructional time 34
+model adopted under section 15-901.08. 35
+(c)  For common schools, the attendance of a preschool child with 36
+disabilities shall be counted as one-fourth day's attendance for each 37
+thirty-six minutes of attendance, except as provided in paragraph 1, 38
+subdivision (a), item (i) of this subsection for children with 39
+disabilities up to a maximum of three hundred sixty minutes each week.  A 40
+school district or charter school may satisfy any of the time and hours 41
+requirements prescribed in this subdivision in any manner prescribed in 42
+the school district's or charter school's instructional time model adopted 43
+under section 15-901.08. 44
+
+H.B. 2866
+
+(d)  For high schools, the attendance of a pupil shall not be 1
+counted as a full day unless the pupil is actually and physically in 2
+attendance and enrolled in and carrying four subjects, each of which, if 3
+taught each school day for the minimum number of days required in a school 4
+year, would meet a minimum of one hundred twenty-three hours a year, or 5
+the equivalent, that count toward graduation in a recognized high school 6
+except as provided in section 15-797 and subdivision (e) of this 7
+paragraph.  Attendance of a pupil carrying less than the load prescribed 8
+shall be prorated.  A school district or charter school may satisfy any of 9
+the time and hours requirements prescribed in this subdivision in any 10
+manner prescribed in the school district's or charter school's 11
+instructional time model adopted under section 15-901.08. 12
+(e)  For high schools, the attendance of a pupil may be counted as 13
+one-fourth of a day's attendance for each sixty minutes of instructional 14
+time in a subject that counts toward graduation, except that attendance 15
+for a pupil shall not exceed the pupil's full or fractional membership.  A 16
+school district or charter school may satisfy any of the time and hours 17
+requirements prescribed in this subdivision in any manner prescribed in 18
+the school district's or charter school's instructional time model adopted 19
+under section 15-901.08. 20
+(f)  For homebound or hospitalized, a full day of attendance may be 21
+counted for each day during a week in which the student receives at least 22
+four hours of instruction.  A school district or charter school may 23
+satisfy any of the time and hours requirements prescribed in this 24
+subdivision in any manner prescribed in the school district's or charter 25
+school's instructional time model adopted under section 15-901.08. 26
+(g)  For school districts that maintain school for an approved 27
+year-round school year operation, attendance shall be based on a 28
+computation, as prescribed by the superintendent of public instruction, of 29
+the one hundred eighty days' equivalency or two hundred days' equivalency, 30
+as applicable, of instructional time as approved by the superintendent of 31
+public instruction during which each pupil is enrolled.  A school district 32
+or charter school may satisfy any of the time and hours requirements 33
+prescribed in this subdivision in any manner prescribed in the school 34
+district's or charter school's instructional time model adopted under 35
+section 15-901.08. 36
+6.  "Daily route mileage" means the sum of: 37
+(a)  The total number of miles driven daily by all buses of a school 38
+district while transporting eligible students from their residence to the 39
+school of attendance and from the school of attendance to their residence 40
+on scheduled routes approved by the superintendent of public instruction. 41
+(b)  The total number of miles driven daily on routes approved by 42
+the superintendent of public instruction for which a private party, a 43
+political subdivision or a common or a contract carrier is reimbursed for 44
+bringing an eligible student from the place of the student's residence to 45
+
+H.B. 2866
+
+a school transportation pickup point or to the school of attendance and 1
+from the school transportation scheduled return point or from the school 2
+of attendance to the student's residence.  Daily route mileage includes 3
+the total number of miles necessary to drive to transport eligible 4
+students from and to their residence as provided in this paragraph. 5
+7.  "District support level" means the base support level plus the 6
+transportation support level. 7
+8.  "Eligible students" means: 8
+(a)  Students who are transported by or for a school district and 9
+who qualify as full-time students or fractional students, except students 10
+for whom transportation is paid by another school district or a county 11
+school superintendent, and: 12
+(i)  For common school students, whose place of actual residence 13
+within the school district is more than one mile from the school facility 14
+of attendance or students who are admitted pursuant to section 15-816.01 15
+and who meet the economic eligibility requirements established under the 16
+national school lunch and child nutrition acts (42 United States Code 17
+sections 1751 through 1793) for free or reduced-price lunches and whose 18
+actual place of residence outside the school district boundaries is more 19
+than one mile from the school facility of attendance. 20
+(ii)  For high school students, whose place of actual residence 21
+within the school district is more than one and one-half miles from the 22
+school facility of attendance or students who are admitted pursuant to 23
+section 15-816.01 and who meet the economic eligibility requirements 24
+established under the national school lunch and child nutrition acts 25
+(42 United States Code sections 1751 through 1793) for free or 26
+reduced-price lunches and whose actual place of residence outside the 27
+school district boundaries is more than one and one-half miles from the 28
+school facility of attendance. 29
+(b)  Kindergarten students, for purposes of computing the number of 30
+eligible students under subdivision (a), item (i) of this paragraph, shall 31
+be counted as full-time students, notwithstanding any other provision of 32
+law. 33
+(c)  Children with disabilities, as defined by section 15-761, who 34
+are transported by or for the school district or who are admitted pursuant 35
+to chapter 8, article 1.1 of this title and who qualify as full-time 36
+students or fractional students regardless of location or residence within 37
+the school district or children with disabilities whose transportation is 38
+required by the pupil's individualized education program. 39
+(d)  Students whose residence is outside the school district and who 40
+are transported within the school district on the same basis as students 41
+who reside in the school district. 42
+9.  "Enrolled" or "enrollment" means that a pupil is currently 43
+registered in the school district. 44
+
+H.B. 2866
+
+10.  "GDP price deflator" means the average of the four implicit 1
+price deflators for the gross domestic product reported by the United 2
+States department of commerce for the four quarters of the calendar year. 3
+11.  "High school district" means a political subdivision of this 4
+state offering instruction to students for grades nine through twelve or 5
+that portion of the budget of a common school district that is allocated 6
+to teaching high school subjects with permission of the state board of 7
+education. 8
+12.  "Instructional hours" or "instructional time" means hours or 9
+time spent pursuant to an instructional time model adopted under section 10
+15-901.08. 11
+13.  "Revenue control limit" means the base revenue control limit 12
+plus the transportation revenue control limit. 13
+14.  "Student count" means average daily membership as prescribed in 14
+this subsection for the fiscal year before the current year, except that 15
+for the purpose of budget preparation student count means average daily 16
+membership as prescribed in this subsection for the current year. 17
+15.  "Submit electronically" means submitted in a format and in a 18
+manner prescribed by the department of education. 19
+16.  "Total bus mileage" means the total number of miles driven by 20
+all buses of a school district during the school year. 21
+17.  "Total students transported" means all eligible students 22
+transported from their place of residence to a school transportation 23
+pickup point or to the school of attendance and from the school of 24
+attendance or from the school transportation scheduled return point to 25
+their place of residence. 26
+18.  "Unified school district" means a political subdivision of this 27
+state offering instruction to students in programs for preschool children 28
+with disabilities and kindergarten programs and grades one through twelve. 29
+B.  In this title, unless the context otherwise requires: 30
+1.  "Base" means the revenue level per student count specified by 31
+the legislature. 32
+2.  "Base level" means the following amounts plus the percentage 33
+increases INCREASE  to the base level as provided in sections SECTION  34
+15-902.04 and 15-952, except that if a school district or charter school 35
+is eligible for an increase in the base level as provided in two or more 36
+of these sections, the base level amount shall be calculated by 37
+compounding rather than adding the sum of one plus the percentage of the 38
+increase from those different sections: 39
+(a)  For fiscal year 2019-2020, $4,150.43. 40
+(b)  (a)  For fiscal year 2020-2021, $4,305.73. 41
+(c)  (b)  For fiscal year 2021-2022, $4,390.65. 42
+(c)  FOR FISCAL YEAR 2022-2023, $4,775.27. 43
+3.  "Base revenue control limit" means the base revenue control 44
+limit computed as provided in section 15-944. 45
+
+H.B. 2866
+
+4.  "Base support level" means the base support level as provided in 1
+section 15-943. 2
+5.  "Certified teacher" means a person who is certified as a teacher 3
+pursuant to the rules adopted by the state board of education, who renders 4
+direct and personal services to schoolchildren in the form of instruction 5
+related to the school district's educational course of study and who is 6
+paid from the maintenance and operation section of the budget. 7
+6.  "DD" means programs for children with developmental delays who 8
+are at least three years of age but under ten years of age.  A preschool 9
+child who is categorized under this paragraph is not eligible to receive 10
+funding pursuant to section 15-943, paragraph 2, subdivision (b). 11
+7.  "ED, MIID, SLD, SLI and OHI" means programs for children with 12
+emotional disabilities, mild intellectual disabilities, a specific 13
+learning disability, a speech/language impairment and other health 14
+impairments.  A preschool child who is categorized as SLI under this 15
+paragraph is not eligible to receive funding pursuant to section 15-943, 16
+paragraph 2, subdivision (b). 17
+8.  "ED-P" means programs for children with emotional disabilities 18
+who are enrolled in private special education programs as prescribed in 19
+section 15-765, subsection D, paragraph 1 or in an intensive school 20
+district program as provided in section 15-765, subsection D, paragraph 2. 21
+9.  "ELL" means English learners who do not speak English or whose 22
+native language is not English, who are not currently able to perform 23
+ordinary classroom work in English and who are enrolled in an English 24
+language education program pursuant to sections 15-751, 15-752 and 15-753. 25
+10.  "FRPL" MEANS STUDENTS WHO MEET THE ELIGIBILITY REQUIREMENTS 26
+ESTABLISHED UNDER THE NATIONAL SCHOOL LUNCH AND CHILD NUTRITION ACTS 27
+(42 UNITED STATES CODE SECTIONS 1751 THROUGH 1793) FOR FREE OR 28
+REDUCED-PRICE LUNCHES, OR AN EQUIVALENT MEASURE RECOGNIZED FOR 29
+PARTICIPATING IN THE FEDERAL FREE AND REDUCED-PRICE LUNCH PROGRAM AND 30
+OTHER SCHOOL PROGRAMS DEPENDENT ON A POVERTY MEASURE, INCLUDING THE 31
+COMMUNITY ELIGIBILITY PROVISION FOR WHICH FREE AND REDUCED-PRICE LUNCH 32
+DATA IS NOT AVAILABLE. 33
+11.  "Full-time equivalent certified teacher" or "FTE certified 34
+teacher" means for a certified teacher the following: 35
+(a)  If employed full time as defined in section 15-501, 1.00. 36
+(b)  If employed less than full time, multiply 1.00 by the 37
+percentage of a full school day, or its equivalent, or a full class load, 38
+or its equivalent, for which the teacher is employed as determined by the 39
+governing board. 40
+12.  "G" means educational programs for gifted pupils who score at 41
+or above the ninety-seventh percentile, based on national norms, on a test 42
+adopted by the state board of education. 43
+13.  "Group A" means educational programs for career exploration, a 44
+specific learning disability, an emotional disability, a mild intellectual 45
+
+H.B. 2866
+
+disability, remedial education, a speech/language impairment, 1
+developmental delay, homebound pupils, bilingual pupils and pupils with 2
+other health impairments. 3
+14.  "Group B" means educational improvements for pupils in 4
+kindergarten programs and grades one through three, educational programs 5
+for autism, a hearing impairment, a moderate intellectual disability, 6
+multiple disabilities, multiple disabilities with severe sensory 7
+impairment, orthopedic impairments, preschool severe delay, a severe 8
+intellectual disability and emotional disabilities for school age pupils 9
+enrolled in private special education programs or in school district 10
+programs for children with severe disabilities or visual impairment, 11
+English learners enrolled in a program to promote English language 12
+proficiency pursuant to section 15-752 AND STUDENTS WHO MEET THE 13
+ELIGIBILITY REQUIREMENTS ESTABLISHED UNDER THE NATIONAL SCHOOL LUNCH AND 14
+CHILD NUTRITION ACTS (42 UNITED STATES CODE SECTIONS 1751 THROUGH 1793) 15
+FOR FREE OR REDUCED-PRICE LUNCHES, OR AN EQUIVALENT MEASURE RECOGNIZED FOR 16
+PARTICIPATING IN THE FEDERAL FREE AND REDUCED-PRICE LUNCH PROGRAM AND 17
+OTHER SCHOOL PROGRAMS DEPENDENT ON A POVERTY MEASURE, INCLUDING THE 18
+COMMUNITY ELIGIBILITY PROVISION FOR WHICH FREE AND REDUCED-PRICE LUNCH 19
+DATA IS NOT AVAILABLE. 20
+15.  "HI" means programs for pupils with hearing impairment. 21
+16.  "Homebound" or "hospitalized" means a pupil who is capable of 22
+profiting from academic instruction but is unable to attend school due to 23
+illness, disease, accident or other health conditions, who has been 24
+examined by a competent medical doctor and who is certified by that doctor 25
+as being unable to attend regular classes for a period of not less than 26
+three school months or a pupil who is capable of profiting from academic 27
+instruction but is unable to attend school regularly due to chronic or 28
+acute health problems, who has been examined by a competent medical doctor 29
+and who is certified by that doctor as being unable to attend regular 30
+classes for intermittent periods of time totaling three school months 31
+during a school year.  The medical certification shall state the general 32
+medical condition, such as illness, disease or chronic health condition, 33
+that is the reason that the pupil is unable to attend school.  Homebound 34
+or hospitalized includes a student who is unable to attend school for a 35
+period of less than three months due to a pregnancy if a competent medical 36
+doctor, after an examination, certifies that the student is unable to 37
+attend regular classes due to risk to the pregnancy or to the student's 38
+health. 39
+17.  "K-3" means kindergarten programs and grades one through three. 40
+18.  "K-3 reading" means reading programs for pupils in kindergarten 41
+programs and grades one, two and three. 42
+19.  "MD-R, A-R and SID-R" means resource programs for pupils with 43
+multiple disabilities, autism and severe intellectual disability. 44
+
+H.B. 2866
+
+20.  "MD-SC, A-SC and SID-SC" means self-contained programs for 1
+pupils with multiple disabilities, autism and severe intellectual 2
+disability. 3
+21.  "MD-SSI" means a program for pupils with multiple disabilities 4
+with severe sensory impairment. 5
+22.  "MOID" means programs for pupils with moderate intellectual 6
+disability. 7
+23.  "OI-R" means a resource program for pupils with orthopedic 8
+impairments. 9
+24.  "OI-SC" means a self-contained program for pupils with 10
+orthopedic impairments. 11
+25.  "PSD" means preschool programs for children with disabilities 12
+as provided in section 15-771. 13
+26.  "P-SD" means programs for children who meet the definition of 14
+preschool severe delay as provided in section 15-771. 15
+27.  "Qualifying tax rate" means the qualifying tax rate specified 16
+in section 15-971 applied to the assessed valuation used for primary 17
+property taxes. 18
+28.  "Small isolated school district" means a school district that 19
+meets all of the following: 20
+(a)  Has a student count of fewer than six hundred in kindergarten 21
+programs and grades one through eight or grades nine through twelve. 22
+(b)  Contains no school that is fewer than thirty miles by the most 23
+reasonable route from another school, or, if road conditions and terrain 24
+make the driving slow or hazardous, fifteen miles from another school that 25
+teaches one or more of the same grades and is operated by another school 26
+district in this state. 27
+(c)  Is designated as a small isolated school district by the 28
+superintendent of public instruction. 29
+29.  "Small school district" means a school district that meets all 30
+of the following: 31
+(a)  Has a student count of fewer than six hundred in kindergarten 32
+programs and grades one through eight or grades nine through twelve. 33
+(b)  Contains at least one school that is fewer than thirty miles by 34
+the most reasonable route from another school that teaches one or more of 35
+the same grades and is operated by another school district in this state. 36
+(c)  Is designated as a small school district by the superintendent 37
+of public instruction. 38
+30.  "Transportation revenue control limit" means the transportation 39
+revenue control limit computed as prescribed in section 15-946. 40
+31.  "Transportation support level" means the support level for 41
+pupil transportation operating expenses as provided in section 15-945. 42
+32.  "VI" means programs for pupils with visual impairments.  43
+
+H.B. 2866
+
+Sec. 6.  Section 15-910, Arizona Revised Statutes, is amended to 1
+read: 2
+15-910.  School district budgets; excess utility costs; 3
+desegregation costs; tuition costs for bond issues; 4
+costs for registering warrants; report 5
+A.  The governing board may budget for the district's excess utility 6
+costs that are specifically exempt from the district's revenue control 7
+limit.  If approved by the qualified electors voting at a statewide 8
+general election, the exemption from the revenue control limit under this 9
+subsection expires at the end of the 2008-2009 budget year.  The uniform 10
+system of financial records shall specify expenditure items allowable as 11
+excess utility costs, which are limited to direct operational costs of 12
+heating, cooling, water and electricity, telephone communications and 13
+sanitation fees.  The department of education and the auditor general 14
+shall include in the maintenance and operation section of the budget 15
+format, as provided in section 15-903, a separate line for utility 16
+expenditures and a special excess utility cost category.  The special 17
+excess utility cost category shall contain budgeted expenditures for 18
+excess utility costs, determined as follows: 19
+1.  Determine the lesser of the total budgeted or total actual 20
+utility expenditures for fiscal year 1984-1985. 21
+2.  Multiply the amount in paragraph 1 of this subsection by the 22
+total percentage increase or decrease in the revenue control limit and the 23
+capital outlay revenue limit for the budget year over the revenue control 24
+limit and the capital outlay revenue limit for fiscal year 1984-1985 25
+excluding monies available from a teacher compensation program provided 26
+for in section 15-952. 27
+3.  The sum of the amounts in paragraphs 1 and 2 of this subsection 28
+is the amount budgeted in the utility expenditure line. 29
+4.  Additional expenditures for utilities are budgeted in the excess 30
+utility cost category. 31
+B.  The governing board shall apply the same percentage increase or 32
+decrease allowed in the revenue control limit and the capital outlay 33
+revenue limit as provided in section 15-905, subsection E to the utility 34
+expenditure line of the budget. 35
+C.  The governing board may expend from the excess utility cost 36
+category only after it has expended for utility purposes the full amount 37
+budgeted in the utility expenditure line of the budget. 38
+D.  The governing board, after notice is given and a public meeting 39
+is held as provided in section 15-905, subsection D, may revise at any 40
+time before May 15 the amount budgeted in the excess utility cost category 41
+for the current year.  Not later than May 18, the budget as revised shall 42
+be submitted electronically to the superintendent of public instruction. 43
+E.  If the revised excess utility cost category results in an 44
+expenditure of monies in excess of school district revenues for the 45
+
+H.B. 2866
+
+current year, the county school superintendent shall include within the 1
+revenue estimate for the budget year monies necessary to meet the 2
+liabilities incurred by the school district in the current year in excess 3
+of revenues received for the current year. 4
+F.  If a school district receives a refund of utility expenditures 5
+or a rebate on energy saving devices or services, the refund or rebate 6
+shall be applied against utility expenditures for the current year as a 7
+reduction of the expenditures, except that the reduction of expenditures 8
+shall not exceed the amount of actual utility expenditures. 9
+G.  The governing board may budget for expenses of complying with or 10
+continuing to implement activities that were required or permitted by a 11
+court order of desegregation or administrative agreement with the United 12
+States department of education office for civil rights directed toward 13
+remediating alleged or proven racial discrimination that are specifically 14
+exempt in whole or in part from the revenue control limit and district 15
+additional assistance.  This exemption applies only to expenses incurred 16
+for activities that are begun before the termination of the court order or 17
+administrative agreement.  If a district is levying a property tax on 18
+February 23, 2006 and using those monies to administer an English language 19
+learner program to remedy alleged or proven discrimination under title VI 20
+of the civil rights act of 1964 (42 United States Code section 2000d), the 21
+district may spend those monies to remedy a violation of the equal 22
+educational opportunities act of 1974 (20 United States Code section 23
+1703(f)).  Nothing in this subsection allows a school district to levy a 24
+property tax for violations of the equal educational opportunities act of 25
+1974 (20 United States Code section 1703(f)) in the absence of an alleged 26
+or proven discrimination under title VI of the civil rights act of 1964 27
+(42 United States Code section 2000d). 28
+H.  If a governing board chooses to budget monies outside of the 29
+revenue control limit as provided in subsection G of this section, the 30
+governing board may do one of the following: 31
+1.  Use monies from the maintenance and operation fund equal to any 32
+excess desegregation or compliance expenses beyond the revenue control 33
+limit before June 30 of the current year. 34
+2.  Notify the county school superintendent to include the cost of 35
+the excess expenses in the county school superintendent's estimate of the 36
+additional amount needed for the school district from the secondary 37
+property tax as provided in section 15-991. 38
+3.  Employ the provisions of both paragraphs 1 and 2 of this 39
+subsection, provided that the total amount transferred and included in the 40
+amount needed from property taxes does not exceed the total amount 41
+budgeted as prescribed in subsection J, paragraph 1 of this section. 42
+I.  If a governing board chooses to budget monies outside of 43
+district additional assistance as provided in subsection G of this 44
+section, the governing board may notify the county school superintendent 45
+
+H.B. 2866
+
+to include the cost of the excess expenses in the county school 1
+superintendent's estimate of the additional amount needed for the school 2
+district from the secondary property tax as provided in section 15-991. 3
+J.  A governing board using subsections G, H and I of this section: 4
+1.  Shall prepare and employ a separate maintenance and operation 5
+desegregation budget and capital outlay desegregation budget on a form 6
+prescribed by the superintendent of public instruction in conjunction with 7
+the auditor general.  The budget format shall be designed to allow a 8
+school district to plan and provide in detail for expenditures to be 9
+incurred solely as a result of compliance with or continuing to implement 10
+activities that were required or permitted by a court order of 11
+desegregation or administrative agreement with the United States 12
+department of education office for civil rights directed toward 13
+remediating alleged or proven racial discrimination. 14
+2.  Shall prepare as a part of the annual financial report a 15
+detailed report of expenditures incurred solely as a result of compliance 16
+with or continuing to implement activities that were required or permitted 17
+by a court order of desegregation or administrative agreement with the 18
+United States department of education office for civil rights directed 19
+toward remediating alleged or proven racial discrimination, in a format 20
+prescribed by the auditor general in conjunction with the Arizona 21
+department of education as provided by section 15-904. 22
+3.  On or before July 15 each year, shall collect and report data 23
+regarding activities related to a court order of desegregation or an 24
+administrative agreement with the United States department of education 25
+office for civil rights directed toward remediating alleged or proven 26
+racial discrimination in a format prescribed by the Arizona department of 27
+education.  The Arizona department of education shall compile and submit 28
+copies of the reports to the governor, the president of the senate, the 29
+speaker of the house of representatives and the chairpersons of the 30
+education committees of the senate and the house of representatives and 31
+shall submit a copy to the secretary of state.  A school district that 32
+becomes subject to a new court order of desegregation or a party to an 33
+administrative agreement with the United States department of education 34
+office for civil rights directed toward remediating alleged or proven 35
+racial discrimination shall submit these reports on or before July 15 or 36
+within ninety days of the date of the court order or administrative 37
+agreement, whichever occurs first.  The Arizona department of education, 38
+in consultation with the auditor general, shall develop reporting 39
+requirements to ensure that school districts submit at least the following 40
+information and documentation to the Arizona department of education: 41
+(a)  A district-wide budget summary and a budget summary on a 42
+school-by-school basis for each school in the school district that lists 43
+the sources and uses of monies that are designated for desegregation 44
+purposes. 45
+
+H.B. 2866
+
+(b)  A detailed list of desegregation activities on a district-wide 1
+basis and on a school-by-school basis for each school in the school 2
+district.  3
+(c)  The date that the school district was determined to be out of 4
+compliance with title VI of the civil rights act of 1964 (42 United States 5
+Code section 2000d) and the basis for that determination. 6
+(d)  The initial date that the school district began to levy 7
+property taxes to provide funding for desegregation expenses and any dates 8
+that these property tax levies were increased. 9
+(e)  If applicable, a current and accurate description of all magnet 10
+type programs that are in operation pursuant to the court order during the 11
+current school year on a district-wide basis and on a school-by-school 12
+basis.  This information shall contain the eligibility and attendance 13
+criteria of each magnet type program, the capacity of each magnet type 14
+program, the ethnic composition goals of each magnet type program, the 15
+actual attending ethnic composition of each magnet type program and the 16
+specific activities offered in each magnet type program. 17
+(f)  The number of pupils who participate in desegregation 18
+activities on a district-wide basis and on a school-by-school basis for 19
+each school in the school district. 20
+(g)  A detailed summary of the academic achievement of pupils on a 21
+district-wide basis and on a school-by-school basis for each school in the 22
+school district. 23
+(h)  The number of employees, including teachers and administrative 24
+personnel, on a district-wide basis and on a school-by-school basis for 25
+each school in the school district that is necessary to conduct 26
+desegregation activities. 27
+(i)  The number of employees, including teachers and administrative 28
+personnel, on a district-wide basis and on a school-by-school basis for 29
+each school in the school district and the number of employees at school 30
+district administrative offices that are funded in whole or in part with 31
+desegregation monies received pursuant to this section. 32
+(j)  The amount of monies that is not derived through a primary or 33
+secondary property tax levy and that is budgeted and spent on 34
+desegregation activities on a district-wide basis and on a 35
+school-by-school basis for each school in the school district. 36
+(k)  Verification that the desegregation funding will supplement and 37
+not supplant funding for other academic and extracurricular activities. 38
+(l)  Verification that the desegregation funding is educationally 39
+justifiable. 40
+(m)  Any documentation that supports the proposition that the 41
+requested desegregation funding is intended to result in equal education 42
+opportunities for all pupils in the school district. 43
+(n)  Verification that the desegregation funding will be used to 44
+promote systemic and organizational changes within the school district. 45
+
+H.B. 2866
+
+(o)  Verification that the desegregation funding will be used in 1
+accordance with the academic standards adopted by the state board of 2
+education pursuant to sections 15-701 and 15-701.01. 3
+(p)  Verification that the desegregation funding will be used to 4
+accomplish specific actions to remediate proven discrimination pursuant to 5
+title VI of the civil rights act of 1964 (42 United States Code section 6
+2000d) as specified in the court order or administrative agreement. 7
+(q)  An evaluation by the school district of the effectiveness of 8
+the school district's desegregation measures. 9
+(r)  An estimate of when the school district will be in compliance 10
+with the court order or administrative agreement and a detailed account of 11
+the steps that the school district will take to achieve compliance. 12
+(s)  Any other information that the Arizona department of education 13
+deems necessary to carry out the purposes of this paragraph. 14
+K.  If a school district governing board budgets for expenses of 15
+complying with a court order of desegregation or an administrative 16
+agreement with the United States department of education office for civil 17
+rights directed toward remediating alleged or proven racial 18
+discrimination, the governing board shall ensure that the desegregation 19
+expenses will: 20
+1.  Be educationally justifiable. 21
+2.  Result in equal education opportunities for all pupils in the 22
+school district. 23
+3.  Be used to promote systemic and organizational changes within 24
+the school district. 25
+4.  Be used in accordance with the academic standards adopted by the 26
+state board of education pursuant to sections 15-701 and 15-701.01. 27
+5.  Be used to accomplish specific actions to remediate proven 28
+discrimination pursuant to title VI of the civil rights act of 1964 29
+(42 United States Code section 2000d) as specified in the court order or 30
+administrative agreement. 31
+6.  Be used in accordance with a plan submitted to the department of 32
+education that includes an estimate of the amount of monies that will be 33
+required to bring the school district into compliance with the court order 34
+or administrative agreement and an estimate of when the school district 35
+will be in compliance with the court order or administrative agreement. 36
+7.  Each fiscal year, not exceed the amount budgeted by the school 37
+district for desegregation expenses in fiscal year 2008-2009. 38
+L.  Beginning in fiscal year 2018-2019, subsections G through K of 39
+this section apply only if the governing board uses revenues from 40
+secondary property taxes rather than primary property taxes to fund 41
+expenses of complying with or continuing to implement activities that were 42
+required or allowed by a court order of desegregation or administrative 43
+agreement with the United States department of education office for civil 44
+rights directed toward remediating alleged or proven racial discrimination 45
+
+H.B. 2866
+
+that are specifically exempt in whole or in part from the revenue control 1
+limit and district additional assistance.  Secondary property taxes levied 2
+pursuant to this subsection do not require voter approval, but shall be 3
+separately delineated on a property owner's property tax statement. 4
+M.  The governing board may budget for the bond issues portion of 5
+the cost of tuition charged the district as provided in section 15-824 for 6
+the pupils attending school in another school district, except that if the 7
+district is a common school district not within a high school district, 8
+the district may only include that part of tuition that is excluded from 9
+the revenue control limit and district support level as provided in 10
+section 15-951.  The bond issues portion of the cost of tuition charged is 11
+specifically exempt from the revenue control limit of the school district 12
+of residence, and the primary property tax rate set to fund this amount 13
+shall not be included in the computation of additional state aid for 14
+education as provided in section 15-972, except as provided in section 15
+15-972, subsection E.  The department of education and the auditor general 16
+shall include in the maintenance and operation section of the budget 17
+format, as provided in section 15-903, a separate category for the bond 18
+issues portion of the cost of tuition. 19
+N.  The governing board may budget for interest expenses it incurred 20
+for registering warrants drawn against a fund of the school district or 21
+net interest expense on tax anticipation notes as prescribed in section 22
+35-465.05, subsection C for the fiscal year preceding the current year if 23
+the county treasurer pooled all school district monies for investment as 24
+provided in section 15-996 for the fiscal year preceding the current year 25
+and, in those school districts that receive state aid, the school 26
+districts applied for an apportionment of state aid before the date set 27
+for the apportionment as provided in section 15-973 for the fiscal year 28
+preceding the current year.  The governing board may budget an amount for 29
+interest expenses for registering warrants or issuing tax anticipation 30
+notes equal to or less than the amount of the warrant interest expense or 31
+net interest expense on tax anticipation notes as prescribed in section 32
+35-465.05, subsection C for the fiscal year preceding the current year as 33
+provided in this subsection that is specifically exempt from the revenue 34
+control limit.  For the purposes of this subsection, "state aid" means 35
+state aid as determined in sections 15-971 and 15-972.  36
+Sec. 7.  Section 15-913.01, Arizona Revised Statutes, is amended to 37
+read: 38
+15-913.01.  Education program; county jails 39
+A.  Each county that operates a county jail shall offer an education 40
+program to serve all prisoners who are under eighteen years of age and 41
+prisoners with disabilities who are age  twenty-one  YEARS OF AGE  or 42
+younger, WHO DO NOT HAVE A HIGH SCHOOL DIPLOMA OR A GENERAL EQUIVALENCY 43
+DIPLOMA and who are confined in the county jail.  The county school 44
+
+H.B. 2866
+
+superintendent and the sheriff in each county shall agree on the method of 1
+delivery of the education program. 2
+B.  The county school superintendent shall develop policies and 3
+procedures for the TO transfer of THE educational records of any prisoner 4
+confined in a county jail who has been transferred from a juvenile 5
+detention center or from any other public agency that has provided 6
+educational services to that prisoner. 7
+C.  A county may operate its county jail education program through 8
+an accommodation school that provides alternative education services 9
+pursuant to section 15-308, except that each pupil enrolled in the 10
+accommodation school county jail education program shall be funded at an 11
+amount equal to seventy-two per cent PERCENT of the amount for that pupil 12
+if that pupil were enrolled in another accommodation school program. 13
+D.  If a county chooses not to operate its county jail education 14
+program through an accommodation school, the county school superintendent 15
+may establish a county jail education fund to provide financial support to 16
+the program.  The county jail education fund for each program shall 17
+consist of a base amount plus a variable amount.  For fiscal year 18
+1999-2000, the base amount is fourteen thousand four hundred dollars  19
+$14,400 and the variable amount shall be determined pursuant to subsection 20
+E of this section.  The base amount and variable amount for each county or 21
+counties served shall be funded with state general fund monies, subject to 22
+appropriation.  The county school superintendent must submit claims for 23
+payments to the state superintendent of public instruction. The county 24
+school superintendent shall deposit the payments into IN the RESPECTIVE 25
+county jail education fund.   26
+E.  The variable amount shall be determined as follows: 27
+1.  Determine the number of days in the prior fiscal year that each 28
+pupil who is a prisoner and who had been in the county jail for more than 29
+forty-eight hours received an instructional program of at least two 30
+hundred forty minutes.  No A school district may  NOT count a pupil as 31
+being in attendance in that school district on a day that the pupil is 32
+counted as a prisoner for the purposes of this paragraph. 33
+2.  Multiply the number of days determined under paragraph 1 of this 34
+subsection by the following amount: 35
+(a)  For fiscal year 1999-2000, ten dollars eighty cents $10.80. 36
+(b)  For fiscal year 2000-2001 and each year thereafter, the amount 37
+for the prior year adjusted by any growth rate prescribed by law, subject 38
+to legislative appropriation. 39
+3.  For each pupil who is a child with a disability as defined in 40
+section 15-761, who is a prisoner and who had been in the county jail for 41
+more than forty-eight hours: 42
+(a)  Determine the amount prescribed in section 15-1204, subsection 43
+E, paragraph 1 or 2, multiply the amount by .72 and add seventy-two 44
+dollars $72 for capital outlay costs. 45
+
+H.B. 2866
+
+(b)  Divide the sum determined under subdivision (a) of this 1
+paragraph by one hundred seventy-five. 2
+(c)  Subtract the amount prescribed in paragraph 2 of this 3
+subsection from the quotient determined in subdivision (b) of this 4
+paragraph. 5
+(d)  Determine the number of days in the prior fiscal year that the 6
+pupil received an instructional program of at least two hundred forty 7
+minutes. 8
+(e)  Multiply the amount determined in subdivision (d) of this 9
+paragraph by the difference determined in subdivision (c) of this 10
+paragraph. 11
+4.  Add the amounts determined in paragraph 3 of this subsection for 12
+all pupils with disabilities who are prisoners. 13
+5.  Add the sum determined in paragraph 4 of this subsection to the 14
+product determined in paragraph 2 of this subsection.  This sum is the 15
+variable amount. 16
+F.  If a county jail education program serves more than one county, 17
+the county school superintendents and the sheriffs of the counties being 18
+served shall agree on a county of jurisdiction.  The county school 19
+superintendent shall deposit into IN the county jail education fund of the 20
+county of jurisdiction monies that are received from the superintendent of 21
+public instruction pursuant to this section for all counties served by the 22
+county of jurisdiction. 23
+G.  If a county operated a county jail education program through an 24
+accommodation school in the year before it begins to operate its county 25
+jail education program as provided in subsection D of this section, for 26
+the first year of operation as provided in subsection D of this section, 27
+the student count of the accommodation school shall be reduced by the 28
+average daily membership attributable to the accommodation school's county 29
+jail EDUCATION program in its last fiscal year of operation.  30
+Sec. 8.  Section 15-943, Arizona Revised Statutes, is amended to 31
+read: 32
+15-943.  Base support level 33
+The base support level for each school district shall be computed as 34
+follows: 35
+1.  The following support level weights shall be used in 36
+paragraph 2, subdivision (a) of this section for the following school 37
+districts: 38
+(a)  For school districts whose student count in kindergarten 39
+programs and grades one through eight is classified in column 1 of this 40
+subdivision, the support level weight for kindergarten programs and grades 41
+one through eight is the corresponding support level weight prescribed in 42
+column 2 or 3 of this subdivision, whichever is appropriate: 43
+
+H.B. 2866
+
+ Column 1     Column 2      Column 3 1
+  Support Level Weight Support Level Weight 2
+   For Small Isolated      For Small 3
+   Student Count   School Districts   School Districts 4
+   1-99  1.559  1.399  5
+ 100-499 1.358 + [0.0005 x (500  1.278 + [0.0003 x (500  6
+  - student count)] - student count)]  7
+ 500-599 1.158 + [0.002 x (600  1.158 + [0.0012 x (600 8
+  - student count)] - student count)] 9
+(b)  For school districts whose student count in grades nine through 10
+twelve is classified in column 1 of this subdivision, the support level 11
+weight for grades nine through twelve is the corresponding support level 12
+weight prescribed in column 2 or 3 of this subdivision, whichever is 13
+appropriate: 14
+ Column 1     Column 2      Column 3 15
+  Support Level Weight Support Level Weight 16
+   For Small Isolated      For Small 17
+   Student Count   School Districts   School Districts 18
+   1-99  1.669  1.559  19
+ 100-499 1.468 + [0.0005 x (500  1.398 + [0.0004 x (500 20
+  - student count)] – student count)]  21
+ 500-599 1.268 + [0.002 x (600  1.268 + [0.0013 x (600 22
+  - student count)] – student count)] 23
+2.  Subject to paragraph 1  of this section, determine the weighted 24
+student count as follows: 25
+(a) 26
+      Support    Weighted 27
+      Level  Student  Student 28
+Grade Base  Group A Weight   Count   Count 29
+PSD 1.000 +  0.450  =  1.450 x          =           30
+K-8 1.000 +  0.158  =  1.158 x          =           31
+9-12 1.163 +  0.105  =  1.268 x          =           32
+             Subtotal A           33
+(b) 34
+ Support   Weighted 35
+Funding Level  Student  Student 36
+Category Weight  Count    Count 37
+HI 4.771 x         =               38
+K-3 0.060 x         =               39
+K-3 reading 0.040 x         =               40
+ELL  0.115 x _______ = ____________  41
+MD-R, A-R and 42
+   SID-R  6.024 x ________ = ____________  43
+
+H.B. 2866
+
+MD-SC, A-SC and 1
+   SID-SC  5.988 x         =               2
+MD-SSI  7.947 x         =               3
+OI-R  3.158 x         =               4
+OI-SC  6.773 x         =               5
+P-SD  3.595 x _______ = ____________ 6
+DD, ED, MIID, SLD, 7
+   SLI and OHI       0.093 0.292 x ________ = ____________ 8
+ED-P  4.822 x        _ =               9
+MOID  4.421 x ________ = ____________  10
+VI  4.806 x        _ =              11
+G  0.007 x        _ =               12
+FRPL  0.018 x ________ = ____________ 13
+   Subtotal B               14
+(c)  Total of subtotals A and B:                 15
+3.  Multiply the total determined in paragraph 2 of this section by 16
+the base level. 17
+4.  Multiply the teacher experience index of the district or 1.00, 18
+whichever is greater, by the product obtained in paragraph 3 of this 19
+section. 20
+5.  For the purposes of this section, the student count is the 21
+average daily membership as prescribed in section 15-901 for the current 22
+year, except that for the purposes of computing the base support level 23
+used in determining school district rollover allocations and school 24
+district budget override amounts, the student count is the average daily 25
+membership as prescribed in section 15-901 for the prior year.  26
+Sec. 9.  Section 15-945, Arizona Revised Statutes, is amended to 27
+read: 28
+15-945.  Transportation support level 29
+A.  The support level for to and from school for each school 30
+district for the current year shall be computed as follows: 31
+1.  Determine the approved daily route mileage of the school 32
+district for the fiscal year prior to the current year. 33
+2.  Multiply the figure obtained in paragraph 1 of this subsection 34
+by one hundred eighty, or for a school district that elects to provide two 35
+hundred days of instruction pursuant to section 15-902.04, multiply the 36
+figure obtained in paragraph 1 of this subsection by two hundred. 37
+3.  Determine the number of eligible students transported in the 38
+fiscal year prior to the current year. 39
+4.  Divide the amount determined in paragraph 1 of this subsection 40
+by the amount determined in paragraph 3 of this subsection to determine 41
+the approved daily route mileage per eligible student transported. 42
+5.  Determine the classification in column 1 of this paragraph for 43
+the quotient determined in paragraph 4 of this subsection.  Multiply the 44
+product obtained in paragraph 2 of this subsection by the corresponding 45
+
+H.B. 2866
+
+state support level for each route mile as provided in column 2 of this 1
+paragraph.  2
+ Column 1 Column 2 3
+Approved Daily Route State Support Level per 4
+Mileage per Eligible Route Mile for 5
+Student Transported Fiscal Year 2021-2022 2022-2023 6
+0.5 or less    2.77 2.83 7
+More than 0.5 through 1.0    2.27 2.32 8
+More than 1.0    2.77 2.83 9
+6.  Add the amount spent during the prior fiscal year for bus tokens 10
+and bus passes for students who qualify as eligible students as defined in 11
+section 15-901. 12
+B.  The support level for academic education, career and technical 13
+education, vocational education and athletic trips for each school 14
+district for the current year is computed as follows: 15
+1.  Determine the classification in column 1 of paragraph 2 of this 16
+subsection for the quotient determined in subsection A, paragraph 4 of 17
+this section. 18
+2.  Multiply the product obtained in subsection A, paragraph 5 of 19
+this section by the corresponding state support level for academic 20
+education, career and technical education, vocational education and 21
+athletic trips as provided in column 2, 3 or 4 of this paragraph, 22
+whichever is appropriate for the type of district. 23
+ Column 1 Column 2 Column 3 Column 4 24
+Approved Daily Route 25
+Mileage per Eligible  District Type District Type District Type 26
+Student Transported    02 or 03         04              05     27
+0.5 or less   0.15 0.10 0.25 28
+More than 0.5 through 1.0   0.15 0.10 0.25  29
+More than 1.0   0.18 0.12 0.30  30
+For the purposes of this paragraph, "district type 02" means a unified 31
+school district or an accommodation school that offers instruction in 32
+grades nine through twelve, "district type 03" means a common school 33
+district not within a high school district, "district type 04" means a 34
+common school district within a high school district or an accommodation 35
+school that does not offer instruction in grades nine through twelve and 36
+"district type 05" means a high school district. 37
+C.  The support level for extended school year services for pupils 38
+with disabilities is computed as follows: 39
+1.  Determine the sum of the following: 40
+(a)  The total number of miles driven by all buses of a school 41
+district while transporting eligible pupils with disabilities on scheduled 42
+routes from their residence to the school of attendance and from the 43
+school of attendance to their residence on routes for extended school year 44
+services in accordance with section 15-881. 45
+
+H.B. 2866
+
+(b)  The total number of miles driven on routes approved by the 1
+superintendent of public instruction for which a private party, a 2
+political subdivision or a common or a contract carrier is reimbursed for 3
+bringing an eligible pupil with a disability from the place of the pupil's 4
+residence to a school transportation pickup point or to the school 5
+facility of attendance and from the school transportation scheduled return 6
+point or from the school facility to the pupil's residence for extended 7
+school year services in accordance with section 15-881. 8
+2.  Multiply the sum determined in paragraph 1 of this subsection by 9
+the state support level for the district determined as provided in 10
+subsection A, paragraph 5 of this section. 11
+D.  The transportation support level for each school district for 12
+the current year is the sum of the support level for to and from school as 13
+determined in subsection A of this section, the support level for academic 14
+education, career and technical education, vocational education and 15
+athletic trips as determined in subsection B of this section and the 16
+support level for extended school year services for pupils with 17
+disabilities as determined in subsection C of this section. 18
+E.  The state support level for each approved route mile, as 19
+provided in subsection A, paragraph 5 of this section, shall be adjusted 20
+by the growth rate prescribed by law, subject to appropriation. 21
+F.  School districts must provide the odometer reading for each bus 22
+as of the end of the current year and the total bus mileage during the 23
+current year.  24
+Sec. 10.  Repeal 25
+Section 15-952, Arizona Revised Statutes, is repealed. 26
+Sec. 11.  Section 15-953, Arizona Revised Statutes, is amended to 27
+read: 28
+15-953.  Increases in the base level 29
+If a school district receives approval to calculate its budget using 30
+an increase in the base level as provided in section 15-918 or 15-952 or  31
+PURSUANT TO any other law for a given fiscal year, that increase in the 32
+base level applies only to the fiscal year for which approval was 33
+given.  In order to calculate its budget using an increase in the base 34
+level for any subsequent fiscal year the school district must receive 35
+specific approval to do so as prescribed by law.  36
+Sec. 12.  Section 15-961, Arizona Revised Statutes, is amended to 37
+read: 38
+15-961.  District additional assistance; growth rate 39
+A.  District additional assistance per student count is established 40
+as follows: 41
+1.  For school districts with a student count of less than one 42
+hundred for kindergarten programs and grades one through eight, five 43
+hundred forty-four dollars fifty-eight cents  $606.88 .  For school 44
+districts with a student count of one hundred or more and less than six 45
+
+H.B. 2866
+
+hundred for kindergarten programs and grades one through eight, multiply 1
+three hundred eighty-nine dollars twenty-five cents  $433.78 by the weight 2
+that corresponds to the student count for kindergarten programs and grades 3
+one through eight for the school district as provided in section 15-943, 4
+paragraph 1, subdivision (a), column 3.  For a school district with a 5
+student count of six hundred or more in kindergarten programs and grades 6
+one through eight, the limit is four hundred fifty dollars seventy-six 7
+cents $502.33. 8
+2.  For school districts with a student count of less than one 9
+hundred for grades nine through twelve, six hundred one dollars 10
+twenty-four cents $670.02.  For school districts with a student count of 11
+one hundred or more and less than six hundred for grades nine through 12
+twelve, multiply four hundred five dollars fifty-nine cents $451.99 by the 13
+weight that corresponds to the student count for grades nine through 14
+twelve for the school district as provided in section 15-943, paragraph 1, 15
+subdivision (b), column 3.  For a school district with a student count of 16
+six hundred or more in grades nine through twelve, the limit is four 17
+hundred ninety-two dollars ninety-four cents $549.33. 18
+3.  For programs for preschool children with disabilities, four 19
+hundred fifty dollars seventy-six cents $502.33. 20
+B.  District additional assistance for a school district shall be 21
+computed as follows: 22
+1.  Select the applicable district additional assistance per student 23
+count for the school district. 24
+2.  Multiply the amount or amounts selected in paragraph 1 of this 25
+subsection by the appropriate student count of the school district. 26
+3.  If a school district's student count used for the budget year is 27
+greater than one hundred five percent of the student count used for the 28
+current year's budget, increase the adjusted district additional 29
+assistance determined in paragraph 2 of this subsection by fifty percent  30
+of the actual percentage increase in the school district's student count. 31
+C.  An amount for the purchase of required textbooks and related 32
+printed subject matter materials shall be used to increase the district 33
+additional assistance for a school district as determined in subsection B, 34
+paragraph 2 or 3 of this section, whichever is applicable.  This amount 35
+shall equal the student count in grades nine through twelve multiplied  by 36
+sixty-nine dollars sixty-eight cents $77.65.  37
+Sec. 13.  Section 15-971, Arizona Revised Statutes, is amended to 38
+read: 39
+15-971.  Determination of equalization assistance payments 40
+from state funds for school districts 41
+A.  Equalization assistance for education is computed by determining 42
+the total of the following: 43
+1.  The lesser of a school district's revenue control limit or 44
+district support level as determined in section 15-947 or 15-951. 45
+
+H.B. 2866
+
+2.  District additional assistance of a school district as 1
+determined in section 15-951 or 15-961. 2
+B.  From the total of the amounts determined in subsection A of this 3
+section subtract: 4
+1.  The amount that would be produced by levying the applicable 5
+qualifying tax rate determined pursuant to section 41-1276 for a high 6
+school district or a common school district within a high school district 7
+that does not offer instruction in high school subjects as provided in 8
+section 15-447. 9
+2.  The amount that would be produced by levying the applicable 10
+qualifying tax rate determined pursuant to section 41-1276 for a unified 11
+school district, a common school district not within a high school 12
+district or a common school district within a high school district that 13
+offers instruction in high school subjects as provided in section 15-447. 14
+The qualifying tax rate shall be applied in the following manner: 15
+(a)  For the purposes of the amount determined in subsection A, 16
+paragraph 1 of this section: 17
+(i)  Determine separately the percentage that the weighted student 18
+count in preschool programs for children with disabilities, kindergarten 19
+programs and grades one through eight and the weighted student count in 20
+grades nine through twelve is to the weighted student count determined in 21
+subtotal A as provided in section 15-943, paragraph 2, subdivision (a). 22
+(ii)  Apply the percentages determined in item (i) of this 23
+subdivision to the amount determined in subsection A, paragraph 1 of this 24
+section. 25
+(b)  For the purposes of the amounts determined in subsection A, 26
+paragraph 2 of this section, determine separately the amount of the 27
+district additional assistance attributable to the student count in 28
+preschool programs for children with disabilities, kindergarten programs 29
+and grades one through eight and grades nine through twelve. 30
+(c)  From the amounts determined in subdivisions (a) and (b) of this 31
+paragraph, subtract the levy that would be produced by the current 32
+qualifying tax rate for a high school district or a common school district 33
+within a high school district that does not offer instruction in high 34
+school subjects as provided in section 15-447.  If the qualifying tax rate 35
+generates a levy that is in excess of the total determined in subsection A 36
+of this section, the school district shall IS not be eligible for 37
+equalization assistance.  For the purposes of this subsection, "assessed 38
+valuation" includes the values used to determine voluntary contributions 39
+collected pursuant to title 9, chapter 4, article 3 and title 48, chapter 40
+1, article 8 and the assessed value of all property subject to the 41
+government property lease excise tax pursuant to title 42, chapter 6, 42
+article 5. 43
+3.  The amount that would be produced by levying a qualifying tax 44
+rate in a career technical education district, which shall be five cents 45
+
+H.B. 2866
+
+$.05 per one hundred dollars  $100 assessed valuation unless the 1
+legislature sets a lower rate by law. 2
+C.  County aid for equalization assistance for education shall be 3
+computed as follows: 4
+1.  Determine the total equalization assistance for all school 5
+districts in the county as provided in subsections A and B of this 6
+section. 7
+2.  Determine the total amount of state equalization assistance 8
+collected for all school districts in the county as provided in section 9
+15-994. 10
+3.  Divide the amount determined in paragraph 2 of this subsection 11
+by the amount determined in paragraph 1 of this subsection. 12
+4.  Multiply the amount determined in subsections A and B of this 13
+section by the quotient determined in paragraph 3 of this subsection for 14
+each school district. 15
+5.  The amount determined in paragraph 4 of this subsection shall be 16
+the county aid for equalization assistance for education for a school 17
+district. 18
+D.  C.  State aid for equalization assistance for education for a 19
+school district shall be computed as follows: 20
+1.  Determine the equalization assistance for education for a school 21
+district as provided in subsections A and B of this section. 22
+2.  For each county, determine the levy that would be produced by 23
+the state equalization assistance property tax rate prescribed in section 24
+15-994, subsection A. 25
+3.  Prorate the amount determined in paragraph 2 of this subsection 26
+to each school district in the county as prescribed by subsection C of 27
+this section. 28
+4.  Subtract the amount determined in paragraph 3 of this subsection 29
+from the amount determined in paragraph 1 of this subsection. 30
+E.  D.  Equalization assistance for education shall be paid from 31
+appropriations for that purpose to the school districts as provided in 32
+section 15-973. 33
+F.  E.  A school district shall report expenditures on approved 34
+career and technical education and vocational education programs in the 35
+annual financial report according to un iform guidelines prescribed by the 36
+uniform system of financial records and in order to facilitate compliance 37
+with sections 15-255 and 15-904. 38
+G.  F.  The additional weight for state aid purposes given to 39
+special education as provided in section 15-943 shall be given to school 40
+districts only if special education programs comply with chapter 7, 41
+article 4 of this title and the conditions and standards prescribed by the 42
+superintendent of public instruction pursuant to rules of the state board 43
+of education for pupil identification and placement pursuant to sections 44
+15-766 and 15-767. 45
+
+H.B. 2866
+
+H.  G.  In addition to state general fund appropriations, all 1
+amounts received pursuant to section 37-521, subsection B, paragraph 3, 2
+section 42-5029, subsection E, paragraph 5 and SECTION 42-5029.02, 3
+subsection A, paragraph 5 and from any other source for the purposes of 4
+this section are appropriated for state aid to schools as provided in this 5
+section. 6
+I.  H.  The total amount of state monies that may be spent in any 7
+fiscal year for state equalization assistance shall not exceed the amount 8
+appropriated or authorized by section 35-173 for that purpose.  This 9
+section does not impose a duty on an officer, agent or employee of this 10
+state to discharge a responsibility or create any right in a person or 11
+group if the discharge or right would require an expenditure of state 12
+monies in excess of the expenditure authorized by legislative 13
+appropriation for that specific purpose.  14
+Sec. 14.  Repeal 15
+Section 15-994, Arizona Revised Statutes, is repealed. 16
+Sec. 15.  Section 15-1371, Arizona Revised Statutes, is amended to 17
+read: 18
+15-1371.  Equalization assistance for state educational system 19
+for committed youth; state education fund for 20
+committed youth 21
+A.  The superintendent of the state educational system for committed 22
+youth shall calculate a base support level as prescribed in section 15-943 23
+and district additional assistance as prescribed in section 15-961 for the 24
+educational system established pursuant to section 41-2831, except that: 25
+1.  Notwithstanding section 15-901: 26
+(a)  The student count shall be determined using the following 27
+definitions: 28
+(i)  "Daily attendance" means days in which a pupil attends an 29
+educational program for a minimum of two hundred forty minutes, not 30
+including meal and recess periods.  Attendance for one hundred twenty or 31
+more minutes but fewer than two hundred forty minutes shall be counted as 32
+one-half day's attendance. 33
+(ii)  "Fractional student" means a pupil who is enrolled in an 34
+educational program of one hundred twenty or more minutes but fewer than 35
+two hundred forty minutes a day, not including meal and recess periods.  A 36
+fractional student shall be counted as one-half of a full-time student. 37
+(iii)  "Full-time student" means a pupil who is enrolled in an 38
+educational program for a minimum of two hundred forty minutes a day, not 39
+including meal and recess periods. 40
+(b)  "Pupils with serious emotional disabilities enrolled in a 41
+school district program as provided in section 15-765" includes pupils 42
+with serious emotional disabilities enrolled in the department of juvenile 43
+corrections school system. 44
+
+H.B. 2866
+
+2.  All pupils shall be counted as if they were enrolled in grades 1
+nine through twelve. 2
+3.  The teacher experience index is 1.00. 3
+4.  The base support level shall be calculated using the base level 4
+multiplied by 1.0, except that the state educational system for committed 5
+youth is also eligible for additional teacher compensation monies as 6
+specified in section 15-952. 7
+5.  Section 15-943, paragraph 1 does not apply. 8
+B.  The superintendent may use section 15-855 in making the 9
+calculations prescribed in subsection A of this section.  The 10
+superintendent of the system and the department of education shall 11
+prescribe procedures for determining average daily membership. 12
+C.  Equalization assistance for the state educational system for 13
+committed youth for the budget year is determined by adding the amount of 14
+the base support level and district additional assistance for the budget 15
+year calculated as prescribed in subsection A of this section. 16
+D.  The state educational system for committed youth shall not 17
+receive twenty-five percent of the equalization assistance unless it is 18
+accredited by the north central association of colleges and secondary 19
+schools. 20
+E.  The state education fund for committed youth is established.  21
+Fund monies shall be used for the purposes of the state educational system 22
+for committed youth, and notwithstanding section 35-173, monies 23
+appropriated to the fund shall not be transferred to or used for any 24
+program that is not within the state educational system for committed 25
+youth.  State equalization assistance for the state educational system for 26
+committed youth as determined in subsection A of this section, other state 27
+and federal monies received from the department of education for the state 28
+educational system for committed youth and monies appropriated for the 29
+state educational system for committed youth, except monies appropriated 30
+pursuant to subsection F of this section, shall be deposited in the fund.  31
+The state treasurer shall maintain separate accounts for fund monies if 32
+the separate accounts are required by statute or federal law. 33
+F.  The department of juvenile corrections may seek appropriations 34
+for capital needs for land, buildings and improvements, including repairs 35
+and maintenance, that are required to maintain the state educational 36
+system for committed youth. 37
+G.  The state board of education shall apportion state aid and 38
+deposit it, pursuant to sections 35-146 and 35-147, in the state education 39
+fund for committed youth in an amount as determined by subsection A of 40
+this section.  The apportionments shall be as follows: 41
+1.  On July 1, one-third of the total amount to be apportioned 42
+during the fiscal year. 43
+2.  On October 15, one-twelfth of the total amount to be apportioned 44
+during the fiscal year. 45
+
+H.B. 2866
+
+3.  On December 15, one-twelfth of the total amount to be 1
+apportioned during the fiscal year. 2
+4.  On January 15, one-twelfth of the total amount to be apportioned 3
+during the fiscal year. 4
+5.  On February 15, one-twelfth of the total amount to be 5
+apportioned during the fiscal year. 6
+6.  On March 15, one-twelfth of the total amount to be apportioned 7
+during the fiscal year. 8
+7.  On April 15, one-twelfth of the total amount to be apportioned 9
+during the fiscal year. 10
+8.  On May 15, one-twelfth of the total amount to be apportioned 11
+during the fiscal year. 12
+9.  On June 15, one-twelfth of the total amount to be apportioned 13
+during the fiscal year. 14
+H.  In conjunction with the department of administration, the 15
+superintendent of the state educational system for committed youth shall 16
+establish procedures to account for the receipt and expenditure of state 17
+education fund for committed youth monies by modifying the current 18
+accounting system used for state agencies as necessary.  19
+Sec. 16.  Section 15-1372, Arizona Revised Statutes, is amended to 20
+read: 21
+15-1372.  Equalization assistance for state educational system 22
+for persons in the state department of 23
+corrections; fund 24
+A.  The state department of corrections shall provide educational 25
+services for pupils who are under the age of eighteen years and pupils 26
+with disabilities who are age twenty-one or younger who are committed to 27
+the state department of corrections.  The department of education shall 28
+provide technical assistance to the state department of corrections on 29
+request and shall assist the state department of corrections in 30
+establishing program and personnel standards. 31
+B.  The state education fund for correctional education is 32
+established. Subject to legislative appropriation, fund monies shall be 33
+used for the purposes of providing education to pupils as specified in 34
+subsection A of this section.  Notwithstanding section 35-173, monies 35
+appropriated to the fund shall not be transferred to or used for any 36
+program that is not directly related to the educational services required 37
+by this section.  State equalization assistance, other state and federal 38
+monies received from the department of education for which the pupils in 39
+correctional education programs qualify and monies appropriated for 40
+correctional education except monies appropriated pursuant to subsection C 41
+of this section shall be deposited in the fund.  The state treasurer shall 42
+maintain separate accounts for fund monies if the separate accounts are 43
+required by statute or federal law. 44
+
+H.B. 2866
+
+C.  The state department of corrections may seek appropriations for 1
+capital needs for land, buildings and improvements, including repairs and 2
+maintenance, that are required to maintain the educational services 3
+required by this section. 4
+D.  The state board of education shall apportion state aid and 5
+deposit it, pursuant to sections 35-146 and 35-147, in the state education 6
+fund for correctional education in an amount as determined by subsection E 7
+of this section.  The apportionments are as follows: 8
+1.  On July 1, one-third of the total amount to be apportioned 9
+during the fiscal year. 10
+2.  On October 15, one-twelfth of the total amount to be apportioned 11
+during the fiscal year. 12
+3.  On December 15, one-twelfth of the total amount to be 13
+apportioned during the fiscal year. 14
+4.  On January 15, one-twelfth of the total amount to be apportioned 15
+during the fiscal year. 16
+5.  On February 15, one-twelfth of the total amount to be 17
+apportioned during the fiscal year. 18
+6.  On March 15, one-twelfth of the total amount to be apportioned 19
+during the fiscal year. 20
+7.  On April 15, one-twelfth of the total amount to be apportioned 21
+during the fiscal year. 22
+8.  On May 15, one-twelfth of the total amount to be apportioned 23
+during the fiscal year. 24
+9.  On June 15, one-twelfth of the total amount to be apportioned 25
+during the fiscal year. 26
+E.  The director of the st ate department of corrections shall 27
+calculate a base support level as prescribed in section 15-943 and 28
+district additional assistance as prescribed in section 15-961 for the 29
+educational services required by this section, except that: 30
+1.  Notwithstanding section 15-901, the student count shall be 31
+determined using the following definitions: 32
+(a)  "Daily attendance" means days in which a pupil attends an 33
+educational program for a minimum of one hundred eighty minutes, not 34
+including meal and recess periods.  Attendance for ninety or more minutes 35
+but fewer than one hundred eighty minutes shall be counted as one-half 36
+day's attendance. 37
+(b)  "Fractional student" means a pupil who is enrolled in an 38
+educational program of ninety or more minutes but fewer than one hundred 39
+eighty minutes per day, not including meal and recess periods.  A 40
+fractional student shall be counted as one-half of a full-time student. 41
+(c)  "Full-time student" means a pupil who is enrolled in an 42
+educational program for a minimum of one hundred eighty minutes per day, 43
+not including meal and recess periods. 44
+
+H.B. 2866
+
+(d)  "Pupil with a disability" has the same meaning as child with a 1
+disability prescribed in section 15-761. 2
+2.  All pupils shall be counted as if they were enrolled in grades 3
+nine through twelve. 4
+3.  The teacher experience index is 1.00. 5
+4.  The calculation for additional teacher compensation monies as 6
+prescribed in section 15-952 is available. 7
+5.  4.  Section 15-943, paragraph 1 does not apply. 8
+6.  5.  The base support level and capital outlay amounts calculated 9
+pursuant to this section shall be multiplied by 0.67. 10
+7.  6.  The school year shall consist of a period of not less than 11
+two hundred eight days. 12
+F.  The director of the state department of corrections may use 13
+section 15-855 in making the calculations prescribed in subsection E of 14
+this section.  The director of the state department of corrections and the 15
+department of education shall prescribe procedures for calculating average 16
+daily membership. 17
+G.  Equalization assistance for correctional education programs 18
+provided for those pupils specified in subsection A of this section is 19
+determined by adding the amount of the base support level and district 20
+additional assistance for the budget year calculated as prescribed in 21
+subsection E of this section. 22
+H.  The director of the state department of corrections shall keep 23
+records and provide information as the department of education requires to 24
+determine the appropriate amount of equalization assistance.  Equalization 25
+assistance shall be used to provide educational services in this section. 26
+I.  The department of education and the state department of 27
+corrections shall enter into an intergovernmental agreement that 28
+establishes the necessary accountability between the two departments 29
+regarding the administrative and funding requirements contained in 30
+subsections A and B of this section.  The agreement shall: 31
+1.  Provide for appropriate education to all committed youths as 32
+required by state and federal law. 33
+2.  Provide financial information to meet requirements for 34
+equalization assistance. 35
+3.  Provide for appropriate pupil intake and assessment procedures. 36
+4.  Require pupil performance assessment and the reporting of 37
+results.  38
+Sec. 17.  Title 15, chapter 19, article 1, Arizona Revised Statutes, 39
+is amended by adding section 15-2405, to read: 40
+15-2405.  Arizona empowerment scholarship accounts parent 41
+oversight committee; membership; duties 42
+A.  THE ARIZONA EMPOWERMENT SCHOLARSHIP ACCOUNTS PARENT OVERSIGHT 43
+COMMITTEE IS ESTABLISHED CONSISTING OF SIX MEMBERS WHO ARE PARENTS OF 44
+
+H.B. 2866
+
+QUALIFIED STUDENTS WHO RECEIVE ARIZONA EMPOWERMENT SCHOLARSHIP ACCOUNT 1
+MONIES UNDER THIS CHAPTER.  THE MEMBERS SHALL BE APPOINTED AS FOLLOWS: 2
+1.  ONE MEMBER WHO IS APPOINTED BY THE PRESIDENT OF THE SENATE. 3
+2.  ONE MEMBER WHO IS APPOINTED BY THE SPEAKER OF THE HOUSE OF 4
+REPRESENTATIVES. 5
+3.  ONE MEMBER WHO IS APPOINTED BY THE MINORITY LEADER OF THE 6
+SENATE. 7
+4.  ONE MEMBER WHO IS APPOINTED BY THE MINORITY LEADER OF THE HOUSE 8
+OF REPRESENTATIVES. 9
+5.  TWO MEMBERS WHO ARE APPOINTED BY THE GOVERNOR. 10
+B.  AT A MINIMUM, THE MEMBERS APPOINTED PURSUANT TO SUBSECTION A, 11
+PARAGRAPHS 1, 2, 3 AND 4 OF THIS SECTION SHALL BE PARENTS OF QUALIFIED 12
+STUDENTS WHO BOTH: 13
+1.  MEET ANY OF THE CRITERIA SPECIFIED IN SECTION 15-2401, PARAGRAPH 14
+7, SUBDIVISION ( a), ITEM ( i), ( ii) OR ( iii) AS DETERMINED BY AN 15
+INDEPENDENT THIRD PARTY PURSUANT TO SECTION 15-2403, SUBSECTION I. 16
+2.  USE MONIES DEPOSITED IN THE QUALIFIED STUDENT'S ARIZONA 17
+EMPOWERMENT SCHOLARSHIP ACCOUNT FOR EXPENSES AS PRESCRIBED IN SECTION 18
+15-2402, SUBSECTION B, PARAGRAPH 4, SUBDIVISION (c). 19
+C.  THE MEMBERS OF THE COMMITTEE SHALL ANNUALLY ELECT A CHAIRPERSON 20
+FROM AMONG ITS MEMBERS. 21
+D.  THE COMMITTEE SHALL MEET AT LEAST ONCE EACH CALENDAR QUARTER. A 22
+MAJORITY OF THE MEMBERSHIP CONSTITUTES A QUORUM FOR THE TRANSACTION OF 23
+BUSINESS. 24
+E.  THE COMMITTEE SHALL COLLABORATE AND INTERACT WITH THE 25
+DEPARTMENT, THE STATE BOARD OF EDUCATION, THE ATTORNEY GENERAL AND, AS 26
+APPROPRIATE, THE AUDITOR GENERAL TO REVIEW ALL OF THE FOLLOWING: 27
+1.  THE IMPLEMENTATION OF POLICIES AND PROCEDURES RELATING TO THE 28
+ARIZONA EMPOWERMENT SCHOLARSHIP ACCOUNT PROGRAM UNDER THIS CHAPTER AND THE 29
+PROGRAM'S EFFECTIVENESS. 30
+2.  THE CONCERNS OF PARENTS OF QUALIFIED STUDENTS WHO RECEIVE 31
+ARIZONA EMPOWERMENT SCHOLARSHIP ACCOUNT MONIES UNDER THIS CHAPTER. 32
+3.  THE WORK OF THE OMBUDSMAN-CITIZENS AIDE ON COMPLAINTS ASSOCIATED 33
+WITH ADMINISTERING THE ARIZONA EMPOWERMENT SCHOLARSHIP ACCOUNT PROGRAM. 34
+F.  A PARENT MAY NOT SERVE ON THE COMMITTEE IF ANY OF THE FOLLOWING 35
+APPLIES: 36
+1.  THE PARENT IS AN EMPLOYEE OR THE RELATIVE OF AN EMPLOYEE OF THE 37
+DEPARTMENT. 38
+2.  THE PARENT RECEIVES MONIES OR COMPENSATION FROM OR IS OTHERWISE 39
+ASSOCIATED IN ANY MANNER WITH A LOBBYIST ORGANIZATION, A SCHOOL CHOICE 40
+ADVOCACY GROUP OR A PRIVATE FINANCIAL MANAGEMENT FIRM THAT MANAGES ARIZONA 41
+EMPOWERMENT SCHOLARSHIP ACCOUNTS PURSUANT TO SECTION 15-2403, SUBSECTION 42
+A. 43
+3.  THE PARENT PROVIDES GOODS OR SERVICES TO QUALIFIED STUDENTS THAT 44
+ARE PURCHASED PURSUANT TO SECTION 15-2402, SUBSECTION B, PARAGRAPH 4.  45
+
+H.B. 2866
+
+Sec. 18.  Section 37-521, Arizona Revised Statutes, is amended to 1
+read: 2
+37-521.  Permanent state school fund; composition; use 3
+A.  After any appropriation pursuant to section 37-527, the 4
+permanent state school fund shall consist of: 5
+1.  The proceeds of all lands granted to the THIS state by the 6
+United States for the support of common schools. 7
+2.  All property which accrues to the THIS state by escheat or 8
+forfeiture. 9
+3.  All property donated for the benefit of the common schools, 10
+unless the terms of the donation otherwise provide. 11
+4.  All unclaimed shares and dividends of any corporation 12
+incorporated under the laws of this state. 13
+5.  The proceeds of sale of timber, mineral, gravel or other natural 14
+products or property from school lands and state lands other than those 15
+granted for specific purposes. 16
+6.  The residue of the lands granted for payment of the bonds and 17
+accrued interest issued by Maricopa, Pima, Yavapai and Coconino counties, 18
+after the purpose of the grant has been satisfied, and the five per cent 19
+PERCENT of the proceeds of sales of public lands lying within this state 20
+sold by the United States subsequent to admission of this state into the 21
+union, as granted by the enabling act. 22
+B.  The fund shall be and remain a perpetual fund and distributions 23
+from the fund pursuant to article X, section 7, Constitution of Arizona, 24
+plus monies derived from the rental of the lands and property, interest 25
+and accrued rent for that year credited pursuant to section 37-295 and 26
+interest paid on installment sales, shall be used as follows: 27
+1.  If there are outstanding state school facilities revenue bonds 28
+pursuant to title 41, chapter 56, article 6, outstanding qualified zone 29
+academy bonds pursuant to title 41, chapter 56, article 7 or outstanding 30
+state school trust revenue bonds issued to correct existing deficiencies, 31
+the state treasurer and the state land department shall annually transfer 32
+to the state school facilities revenue bond debt service fund established 33
+in section 41-5754, the state school improvement revenue bond debt service 34
+fund established in section 41-5784 and the state school trust revenue 35
+bond debt service fund the amount that is necessary to pay that fiscal 36
+year's debt service on outstanding state school facilities revenue bonds, 37
+qualified zone academy bonds and state school trust revenue bonds, before 38
+transferring amounts for any other uses. 39
+2.  If there are no outstanding state school facilities revenue 40
+bonds pursuant to title 41, chapter 56, article 6 or if the amount of 41
+monies available under this subsection exceeds the amount required under 42
+paragraph 1 of this subsection, the monies are subject to legislative 43
+appropriation to the new school facilities fund established by section 44
+41-5741. 45
+
+H.B. 2866
+
+3.  If the amount of monies available under this subsection exceeds 1
+the amount required under paragraphs 1 and 2 of this subsection, the 2
+legislature may annually appropriate an amount to be used as provided in 3
+section 15-971, subsection H  G, except that the amount appropriated may 4
+not exceed the amount appropriated from the permanent state school fund 5
+and from the rent and interest paid on installment sales for this purpose 6
+in fiscal year 2000-2001. 7
+4.  Notwithstanding paragraphs 1, 2 and 3 of this subsection, from 8
+and after June 30, 2001, any expendable earnings under this subsection 9
+that exceed the fiscal year 2000-2001 expendable earnings shall be 10
+deposited in the classroom site fund established by section 15-977.  11
+Sec. 19.  Section 41-1276, Arizona Revised Statutes, as amended by 12
+Laws 2022, chapter 171, section 1, is amended to read: 13
+41-1276.  Truth in taxation levy for equalization assistance 14
+to school districts 15
+A.  On or before February 15 of each year, the joint legislative 16
+budget committee shall compute and transmit the truth in taxation rates 17
+for equalization assistance for school districts for the following fiscal 18
+year to: 19
+1.  The chairperson of the house of representatives ways and means 20
+committee and the senate finance committee, or their successor committees. 21
+2.  The chairperson of the appropriations committees of the senate 22
+and the house of representatives, or their successor committees. 23
+B.  The truth in taxation rates consist of the qualifying tax rate 24
+for a high school district or a common school district within a high 25
+school district that does not offer instruction in high school subjects 26
+pursuant to section 15-971, subsection B, paragraph 1 ,  AND a qualifying 27
+tax rate for a unified district, a common school district not within a 28
+high school district or a common school district within a high school 29
+district that offers instruction in high school subjects pursuant to 30
+section 15-971, subsection B, paragraph 2 and a state equalization 31
+assistance property tax rate pursuant to section 15-994  that will offset 32
+the change in net assessed valuation of property that was subject to tax 33
+in the prior year. 34
+C.  The joint legislative budget committee shall compute the truth 35
+in taxation rates as follows: 36
+1.  Determine the statewide net assessed value for the preceding tax 37
+year as provided in section 42-17151, subsection A, paragraph 3. 38
+2.  Determine the statewide net assessed value for the current tax 39
+year, excluding the net assessed value of property that was not subject to 40
+tax in the preceding year. 41
+3.  Divide the amount determined in paragraph 1 of this subsection 42
+by the amount determined in paragraph 2 of this subsection. 43
+4.  Adjust the qualifying tax rates and the state equalization 44
+assistance property tax rate for the current fiscal year by the percentage 45
+
+H.B. 2866
+
+determined in paragraph 3 of this subsection in order to offset the change 1
+in net assessed value. 2
+D.  Except as provided in subsections E and G of this section, the 3
+qualifying tax rate for a high school district or a common school district 4
+within a high school district that does not offer instruction in high 5
+school subjects ,  AND  the qualifying tax rate for a unified school 6
+district, a common school district not within a high school district or a 7
+common school district within a high school district that offers 8
+instruction in high school subjects and the state equalization assistance 9
+property tax rate  for the following fiscal year shall be the rate 10
+determined by the joint legislative budget committee pursuant to 11
+subsection C of this section.  The committee shall transmit the rates to 12
+the superintendent of public instruction and the county boards of 13
+supervisors by March 15 of each year. 14
+E.  If the legislature proposes either qualifying tax rates or a 15
+state equalization assistance property tax rate  that exceeds EXCEED the 16
+truth in taxation rate: 17
+1.  The house of representatives ways and means committee and the 18
+senate finance committee, or their successor committees, shall hold a 19
+joint hearing on or before February 28 and publish a notice of a truth in 20
+taxation hearing subject to the following requirements: 21
+(a)  The notice shall be published twice in a newspaper of general 22
+circulation in this state that is published at the state capital.  The 23
+first publication shall be at least fourteen but not more than twenty days 24
+before the date of the hearing.  The second publication shall be at least 25
+seven but not more than ten days before the date of the hearing. 26
+(b)  The notice shall be published in a location other than the 27
+classified or legal advertising section of the newspaper. 28
+(c)  The notice shall be at least one-fourth page in size and shall 29
+be surrounded by a solid black border at least one-eighth inch in width. 30
+(d)  The notice shall be in the following form, with the "truth in 31
+taxation hearing — notice of tax increase" headline in at least 32
+eighteen-point type: 33
+Truth in Taxation Hearing 34
+Notice of Tax Increase 35
+In compliance with section 41-1276, Arizona Revised 36
+Statutes, the state legislature is notifying property 37
+taxpayers in Arizona of the legislature's intention to raise 38
+the property tax levy over last year's level. 39
+The proposed tax increase will cause the taxes on a 40
+$100,000 home to be $(total proposed taxes including the tax 41
+increase).  Without the proposed tax increase, the total taxes 42
+that would be owed on a $100,000 home would have been 43
+$_______. 44
+
+H.B. 2866
+
+All interested citizens are invited to attend a public 1
+hearing on the tax increase that is scheduled to be held 2
+(date and time) at (location). 3
+(e)  For the purposes of computing the tax increase on a $100,000 4
+home as required by the notice, the joint meeting of the house of 5
+representatives ways and means committee and the senate finance committee, 6
+or their successor committees, shall consider the difference between the 7
+truth in taxation rate and the proposed increased rate. 8
+2.  The joint meeting of the house of representatives ways and means 9
+committee and the senate finance committee, or their successor committees, 10
+shall consider any motion to recommend the proposed tax rates to the full 11
+legislature by roll call vote. 12
+F.  In addition to publishing the truth in taxation notice under 13
+subsection E, paragraph 1 of this section, the joint meeting of the house 14
+of representatives ways and means committee and the senate finance 15
+committee, or their successor committees, shall issue a press release 16
+containing the truth in taxation notice. 17
+G.  Notwithstanding any other law, the legislature shall not adopt a 18
+state budget that provides for either qualifying tax rates pursuant to 19
+section 15-971 or a state equalization assistance property tax rate 20
+pursuant to section 15-994 that exceeds EXCEED the truth in taxation rates 21
+computed pursuant to subsection A of this section unless the rates are 22
+adopted by a concurrent resolution approved by an affirmative roll call 23
+vote of two-thirds of the members of each house of the legislature before 24
+the legislature enacts the general appropriations bill.  If the resolution 25
+is not approved by two-thirds of the members of each house of the 26
+legislature, the rates for the following fiscal year shall be the truth in 27
+taxation rates determined pursuant to subsection C of this section and 28
+shall be transmitted to the superintendent of public instruction and the 29
+county boards of supervisors. 30
+H.  Notwithstanding subsection C of this section and if approved by 31
+the qualified electors voting at a statewide general election, the 32
+legislature shall not set a qualifying tax rate that exceeds $2.1265 for a 33
+common or high school district or $4.253 for a unified school district. 34
+The legislature shall not set a county equalization assistance for 35
+education rate that exceeds $0.5123. 36
+I.  Pursuant to subsection C of this section, the qualifying tax 37
+rate in tax year 2021 2022 for a high school district or a common school 38
+district within a high school district that does not offer instruction in 39
+high school subjects as provided in section 15-447 is $1.7694 $1.7133 and 40
+for a unified school district, a common school district not within a high 41
+school district or a common school district within a high school district 42
+that offers instruction in high school subjects as provided in section 43
+15-447 is $3.5388 $3.4266.  The state equalization assistance property tax 44
+rate in tax year 2021 is $0.4263. 45
+
+H.B. 2866
+
+J.  The state equalization assistance property tax rate:  1
+1.  In tax year 2022 is $0.4128. 2
+2.  In tax year 2023 is $0.4009. 3
+3.  In tax year 2024 is $0.3909. 4
+4.  In tax year 2025 is $0.3824. 5
+5.  In tax year 2026 is $0.3295. 6
+6.  In tax year 2027 is $0.2871.  7
+Sec. 20.  Section 41-5731, Arizona Revised Statutes, is amended to 8
+read: 9
+41-5731.  Building renewal grant fund; rules; annual report; 10
+definitions 11
+A.  The building renewal grant fund is established consisting of 12
+monies appropriated to the fund by the legislature.  The division shall 13
+administer the fund and distribute monies to school districts for the 14
+purpose of maintaining the adequacy of existing school facilities.  Monies 15
+in the fund are exempt from the provisions of section 35-190 relating to 16
+lapsing of appropriations. 17
+B.  The division shall distribute monies from the building renewal 18
+grant fund based on grant requests from school districts to fund primary 19
+building renewal projects.  Project requests shall be prioritized by the 20
+division, with priority given to school districts that have provided 21
+routine preventive maintenance on the facility.  A school district must 22
+submit a preventive maintenance plan to the division to be eligible to 23
+receive monies from the building renewal grant fund.  The division shall 24
+approve only projects that will be completed within twelve months, unless 25
+similar projects on average take longer to complete.  A grant issued under 26
+this section expires twelve months after the grant request is approved 27
+unless the division issues an extension, except that if the division 28
+approves a project and determines that similar projects on average take 29
+longer than twelve months to complete, the division shall extend the grant 30
+expiration date based on the average amount of time that similar projects 31
+take to complete.  The division shall establish a process by which a 32
+school district may request an extension under this subsection.  On 33
+expiration of a grant, a school district shall return any building renewal 34
+grant fund monies that the school district has not spent to the division 35
+for deposit in the building renewal grant fund.  The division may spend 36
+monies from the fund for assessments to determine whether a grant from the 37
+fund is warranted under this section. 38
+C.  School districts that receive monies from the building renewal 39
+grant fund shall use these monies on projects for buildings or any part of 40
+a building in the division's database for any of the following: 41
+1.  Major renovations and repairs to a building that is used for 42
+student instruction or other academic purposes. 43
+2.  Upgrading systems and areas that will maintain or extend the 44
+useful life of the building. 45
+
+H.B. 2866
+
+3.  Infrastructure costs. 1
+D.  Monies received from the fund shall not be used for any of the 2
+following purposes: 3
+1.  New construction. 4
+2.  Remodeling interior space for aesthetic or preferential reasons. 5
+3.  Exterior beautification. 6
+4.  Demolition. 7
+5.  Routine preventive maintenance. 8
+6.  Any project in a building, or part of a building, that is being 9
+leased to another entity. 10
+E.  Accommodation schools are not eligible for monies from the 11
+building renewal grant fund. 12
+F.  If the division or a court of competent jurisdiction determines 13
+that a school district received monies from the building renewal grant 14
+fund that must be reimbursed to the division due to legal action 15
+associated with improper construction by a hired contractor, the school 16
+district shall reimburse the division an agreed-on amount for deposit into 17
+the building renewal grant fund. 18
+G.  The division shall categorize each project that is eligible for 19
+monies from the building renewal grant fund as either critical or 20
+noncritical.  The division shall adopt policies and procedures to 21
+prioritize critical projects and to designate critical projects as 22
+projects that immediately impact student safety or building closures or 23
+that result in operational disruptions.  Critical projects have priority 24
+over any previously approved noncritical projects. 25
+H.  If the division determines that sufficient monies are not 26
+available for a noncritical project that the division has approved, the 27
+division shall notify the school district that submitted the project 28
+request that monies will be distributed from the building renewal grant 29
+fund for the project only if the legislature appropriates sufficient 30
+monies.  If sufficient monies are not available in the fiscal year in 31
+which the project is awarded for a noncritical project, the noncritical 32
+project does not receive priority in the next fiscal year. 33
+I.  Building renewal grants pursuant to this section shall be used 34
+only for projects that serve an academic purpose. 35
+J.  The division shall do both of the following: 36
+1.  Implement policies and procedures to require a school district 37
+to report the preventive maintenance activities completed during the 38
+previous twelve months for the facility for which the monies are being 39
+requested. 40
+2.  Submit a monthly report to the school facilities oversight board 41
+that details how monies from the building renewal grant fund have been 42
+distributed. 43
+
+H.B. 2866
+
+K.  In addition to establishing a project eligibility assessment 1
+under section 41-5702, subsection A, paragraph 5, subdivision (b), the 2
+division shall adopt rules regarding both of the following: 3
+1.  The approval of building renewal grants pursuant to this 4
+section. 5
+2.  Time frames for the division regarding all of the following with 6
+respect to this section: 7
+(a)  Approving or denying grant requests for critical projects. 8
+(b)  Notifying an applicant if the applicant's application is 9
+incomplete.  10
+(c)  Providing regular updates to applicants regarding completed 11
+applications. 12
+(d)  Distributing monies from the building renewal grant fund. 13
+L.  The board shall review all policies and procedures that the 14
+division develops to administer this section. 15
+M.  The division may spend monies from the fund for assessments to 16
+determine if a grant from the fund is warranted under this section. 17
+N.  ON OR BEFORE JUNE 30 OF EACH YEAR, THE DIVISION SHALL SUBMIT A 18
+REPORT TO THE JOINT LEGISLATIVE BUDGET COMMITTEE AND THE GOVERNOR'S OFFICE 19
+OF STRATEGIC PLANNING AND BUDGETING ON ANY UNOBLIGATED MONIES IN THE 20
+BUILDING RENEWAL GRANT FUND.   21
+N.  O.  For the purposes of this section: 22
+1.  "Primary building renewal projects" means projects that are 23
+necessary for buildings owned by school districts that are required to 24
+meet the minimum adequacy standards for student capacity and that fall 25
+below the minimum school facility adequacy guidelines, as adopted by the 26
+board pursuant to section 41-5711, for school districts that have provided 27
+routine preventive maintenance to the school facility. 28
+2.  "Routine preventive maintenance" means services that are 29
+performed on a regular schedule at intervals ranging from four times a 30
+year to once every three years, or on the schedule of services recommended 31
+by the manufacturer of the specific building system or equipment, and that 32
+are intended to extend the useful life of a building system and reduce the 33
+need for major repairs. 34
+3.  "Student capacity" has the same meaning prescribed in section 35
+41-5711.  36
+Sec. 21.  Section 42-17051, Arizona Revised Statutes, is amended to 37
+read: 38
+42-17051.  Limit on county, municipal and community college 39
+primary property tax levy 40
+A.  In addition to any other limitation that may be imposed, a 41
+county, charter county, city, charter city, town or community college 42
+district shall not levy primary property taxes in any year in excess of an 43
+aggregate amount computed as follows: 44
+
+H.B. 2866
+
+1.  Determine the maximum allowable primary property tax levy limit 1
+for the jurisdiction for the preceding tax year. 2
+2.  Multiply the amount determined in paragraph 1 OF THIS SUBSECTION 3
+by 1.02. 4
+3.  Determine the assessed value for the current tax year of all 5
+property in the political subdivision that was subject to tax in the 6
+preceding tax year. 7
+4.  Divide the dollar amount determined in paragraph 3 OF THIS 8
+SUBSECTION by one hundred and then divide the dollar amount determined in 9
+paragraph 2 OF THIS SUBSECTION by the resulting quotient.  The result, 10
+rounded to four decimal places, is the maximum allowable tax rate for the 11
+political subdivision. 12
+5.  Determine the finally equalized valuation of all property, less 13
+exemptions, appearing on the tax roll for the current tax year including 14
+an estimate of the personal property tax roll determined pursuant to 15
+section 42-17053. 16
+6.  Divide the dollar amount determined in paragraph 5 OF THIS 17
+SUBSECTION by one hundred and then multiply the resulting quotient by the 18
+rate determined in paragraph 4  OF THIS SUBSECTION.  The resulting product 19
+is the maximum allowable primary property tax levy limit for the current 20
+year for all political subdivisions. 21
+7.  The allowable levy of primary property taxes for the current 22
+fiscal year for all political subdivisions is the maximum allowable 23
+primary property tax levy limit less any amounts required to reduce the 24
+levy pursuant to subsections B and C of this section. 25
+B.  Any monies that a polit ical subdivision received from primary 26
+property taxation in excess of the sum of the amount of taxes collectible 27
+pursuant to section 42-15054 42-15053, SUBSECTION G, PARAGRAPH 2  and the 28
+allowable levy determined under subsection A of this section shall be 29
+maintained in a separate fund and used to reduce the primary property tax 30
+levy in the following year.  Monies that are received and that are 31
+attributable to the payment of delinquent taxes that were properly 32
+assessed in prior years shall not be applied to reduce the levy in the 33
+following year. 34
+C.  If, pursuant to section 41-1279.07, the auditor general 35
+determines that in any fiscal year a county has exceeded its expenditure 36
+limitation, the allowable levy of primary property taxes of the county 37
+determined under subsection A of this section shall be reduced in the 38
+fiscal year following the auditor general's hearing by the amount of the 39
+expenditures that exceeded the county's expenditure limitation. 40
+D.  The limitations prescribed by this section do not apply to 41
+levies made pursuant to section 15-994 or article 5 of this chapter. 42
+E.  The levy limitation for a political subdivision is considered to 43
+be increased each year to the maximum permissible limit under subsection A 44
+
+H.B. 2866
+
+of this section regardless of whether the county, city, town or district 1
+actually levies taxes in any year up to the maximum permissible amount. 2
+F.  For purposes of determining a county's levy limit under this 3
+article, remote municipal property, as defined in section 42-15251, is 4
+considered to be taxable property in the county.  5
+Sec. 22.  Results-based funding; allocation formula; fiscal 6
+year 2022-2023 7
+Notwithstanding section 15-249.08, subsection B, paragraph 2, 8
+Arizona Revised Statutes, for fiscal year 2022-2023, the department of 9
+education shall distribute monies from the results-based funding fund 10
+established by section 15-249.08, Arizona Revised Statutes, as follows: 11
+1.  Each school operated by a school district or charter holder 12
+shall receive $225 per student count from the fund if both of the 13
+following apply: 14
+(a)  At the time the test prescribed in subdivision (b) of this 15
+paragraph was administered, fewer than sixty percent of the students who 16
+were enrolled in the school met the eligibility requirements established 17
+under the national school lunch and child nutrition acts (42 United States 18
+Code sections 1751 through 1793) for free or reduced-price lunches, or an 19
+equivalent measure recognized for participating in the federal free and 20
+reduced-price lunch program and other school programs dependent on a 21
+poverty measure, including the community eligibility provision for which 22
+free and reduced-price lunch data is not available. 23
+(b)  In results achieved during the spring of 2021, the school 24
+performed in the top thirteen percent of all schools statewide as 25
+demonstrated by the average percentage of students who obtained a passing 26
+score on the mathematics portions of the statewide assessment and the 27
+average percentage of students  who obtained a passing score on the 28
+language arts portions of the statewide assessment. 29
+2.  Each school operated by a school district or charter holder 30
+shall receive $400 per student count from the fund if both of the 31
+following apply: 32
+(a)  At the time the test prescribed in subdivision (b) of this 33
+paragraph was administered, sixty percent or more of the students who were 34
+enrolled in the school met the eligibility requirements established under 35
+the national school lunch and child nutrition acts (42 United States Code 36
+sections 1751 through 1793) for free or reduced-price lunches, or an 37
+equivalent measure recognized for participating in the federal free and 38
+reduced-price lunch program and other school programs dependent on a 39
+poverty measure, including the community eligibility provision for which 40
+free and reduced-price lunch data is not available. 41
+(b)  In results achieved during the spring of 2021, the school 42
+performed in the top thirteen percent of schools pursuant to subdivision 43
+(a) of this paragraph, as demonstrated by the average percentage of those 44
+students who obtained a passing score on the mathematics portions of the 45
+
+H.B. 2866
+
+statewide assessment and the average percentage of students who obtained a 1
+passing score on the language arts portions of the statewide assessment. 2
+3.  Each school operated by a school district or charter holder 3
+shall receive $225 per student count from the fund if both of the 4
+following apply: 5
+(a)  At the time the test prescribed in subdivision (b) of this 6
+paragraph was administered, sixty percent or more of the students who were 7
+enrolled in the school met the eligibility requirements established under 8
+the national school lunch and child nutrition acts (42 United States Code 9
+sections 1751 through 1793) for free or reduced-price lunches, or an 10
+equivalent measure recognized for participating in the federal free and 11
+reduced-price lunch program and other school programs dependent on a 12
+poverty measure, including the community eligibility provision for which 13
+free and reduced-price lunch data is not available. 14
+(b)  In results achieved during the spring of 2021, the school 15
+performed in the top twenty-seven percent but not in the top thirteen 16
+percent of schools pursuant to subdivision (a) of this paragraph, as 17
+demonstrated by the average percentage of those students who obtained a 18
+passing score on the mathematics portions of the statewide assessment and 19
+the average percentage of students who obtained a passing score on the 20
+language arts portions of the statewide assessment. 21
+4.  Each alternative high school shall receive $400 per student 22
+count from the fund if in the results achieved during testing conducted in 23
+the spring of 2021 the school performed in the top twenty-seven percent of 24
+schools identified pursuant to paragraph 3, subdivision (a) of this 25
+section, as demonstrated by the average percentage of those students who 26
+obtained a passing score on the mathematics portions of the statewide 27
+assessment and the average percentage of students who obtained a passing 28
+score on the language arts portions of the statewide assessment.  An 29
+alternative high school is eligible for funding under this paragraph only 30
+if it reports the average percentage of students who obtained a passing 31
+score on both the mathematics portions of the statewide assessment and the 32
+language arts portions of the st atewide assessment during testing 33
+conducted in the spring of 2021. 34
+Sec. 23.  School district budgets; fiscal year 2022-2023; 35
+retroactivity 36
+A.  Notwithstanding any other law, to account for legislative 37
+changes relating to K-12 funding that were enacted by the legislature 38
+after June 20, 2022, for fiscal year 2022-2023: 39
+1.  A school district may adopt a budget that is higher than its 40
+proposed budget.  The budget adoption hearing shall identify the 41
+differences between the proposed budget and the budget presented for 42
+adoption.  43
+2.  If a school district adopts a budget for fiscal year 2022-2023 44
+that does not take into consideration legislative changes relating to K-12 45
+
+H.B. 2866
+
+funding that were enacted by the Legislature after June 20, 2022, the 1
+district may revise its budget. 2
+3.  District budgets that are revised pursuant to paragraph 2 of 3
+this subsection on or before August 1, 2022 and district budgets that are 4
+adopted pursuant to paragraph 1 of this subsection shall be used for 5
+setting the amount that is required to be levied for each school district 6
+from both the primary property tax prescribed by section 15-992, Arizona 7
+Revised Statutes, and the secondary property tax for fiscal year 2022-8
+2023. 9
+B.  This section applies retroactively to from and after June 19, 10
+2022. 11
+Sec. 24.  Intent 12
+The governor and the legislature intend that school districts 13
+increase the total percentage of classroom spending over the previous 14
+year's percentages in the combined categories of instruction, student 15
+support and instructional support as prescribed by the auditor general. 16
+
+APPROVED BY THE GOVERNOR JUNE 28, 2022.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 28, 2022.
