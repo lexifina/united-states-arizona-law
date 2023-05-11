@@ -1,0 +1,208 @@
+# 2023 Ariz. Sess. Laws, 1R, ch. 141 (SB1728): human services; 2023-2024.
+
+Senate Engrossed
+
+human services; 2023-2024.
+
+State of Arizona
+Senate
+Fifty-sixth Legislature
+First Regular Session
+2023
+
+CHAPTER 141
+
+SENATE BILL 1728
+
+AN ACT
+
+RELATING TO HUMAN SERVICES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1728
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Extended foster care comprehensive service model 2
+fund; extended foster care success coaching 3
+program; quality review committee; reporting 4
+requirements; rules; definitions 5
+A.  The extended foster care comprehensive service model fund is 6
+established consisting of legislative appropriations.  The department 7
+shall administer the fund.  Monies in the fund are continuously 8
+appropriated and are exempt from the provisions of section 35-190, Arizona 9
+Revised Statutes, relating to lapsing of appropriations.  In fiscal year 10
+2023-2024, the department shall use monies in the fund for the purposes 11
+prescribed in this section.   12
+B.  Within ten days after the effective date of this act, for fiscal 13
+year 2023-2024, the department shall prepare a scope of work for an 14
+extended foster care comprehensive service model that includes supportive 15
+services and required case management provided by contracted community 16
+providers for young adults who participate in the extended foster care 17
+program.  The extended foster care comprehensive service model scope of 18
+work shall include: 19
+1.  Weekly engagement with each young adult. 20
+2.  Life skills training. 21
+3.  Mental and physical health and well-being. 22
+4.  Relational permanency. 23
+5.  Education and enrollment assistance. 24
+6.  Assistance with accessing safe housing attainment and stability 25
+for young adults. 26
+7.  Career and employment planning and readiness. 27
+8.  Assistance with accessing transportation services for young 28
+adults.   29
+C.  The extended foster care comprehensive service model shall 30
+include extended foster care success coaches for young adults in the 31
+extended foster care program.  Each extended foster care success coach 32
+shall have a caseload of not more than twenty young adults.  The extended 33
+foster care success coaching program shall be based on a practice that is 34
+youth driven and shall do the following: 35
+1.  Promote permanent connections. 36
+2.  Support the development of an educational foundation and skill 37
+set that enables young adults to gain and maintain employment to support 38
+their financial needs. 39
+3.  Ensure that young adults reside in safe, stable and secure 40
+housing. 41
+4.  Link young adults to appr opriate services that address physical 42
+and behavioral health needs.  43
+5.  Build skills for developing personal agency. 44
+
+S.B. 1728
+
+6.  Ensure that young adults have the cognitive  skills essential to 1
+survival. 2
+D.  The department shall supervise and monitor the success of the 3
+extended foster care success coaching program.   4
+E.  Each extended foster care success coach shall: 5
+1.  Successfully complete a department-administered foster care 6
+success coach training program. 7
+2.  Possess a bachelor's or associate's degree or have equivalent 8
+credits equal to an associate's degree.  The degree or credits shall be in 9
+the fields of social work, psychology, counseling, marriage and family 10
+therapy, behavioral health or education.  In lieu of a degree or credits, 11
+an extended foster care success coach may possess skills that the coach 12
+acquired through alternative routes such as relevant job training, 13
+community college attendance, military service or an apprenticeship.  14
+3.  Be at least twenty-six years of age. 15
+4.  Have experience working with youth or young adults who are 16
+fourteen through twenty-six years of age and who are involved in systems 17
+of care, which may include: 18
+(a)  Foster care. 19
+(b)  Juvenile justice. 20
+(c)  Runaway and homeless youth programs. 21
+5.  Exhibit the belief that all young adults have the capacity to be 22
+successful in life. 23
+F.  The extended foster care success coaching program shall: 24
+1.  Operate from an evidence-based framework. 25
+2.  Ensure that the young adults served are aware of their rights to 26
+normalcy. 27
+3.  Assist young adults to advocate with caregivers to experience 28
+activities and opportunities that meet individual interests. 29
+4.  Support caregivers in identifying root causes of behaviors that 30
+present barriers to transition and provide opportunities that assist young 31
+adults in healing and addressing underlying trauma. 32
+5.  Develop feedback that allows young adults to communicate their 33
+needs and satisfaction with provided services and that allows a young 34
+adult to request a different extended foster care success coach. 35
+6.  Deliver interventions that are tailored to each young adult's 36
+strengths and experiences. 37
+7.  Contract with a public university to evaluate the effectiveness 38
+of the vendor's delivery of the extended foster care success coaching 39
+program. 40
+G.  The department shall solicit agencies to administer the extended 41
+foster care comprehensive service model within thirty days after the 42
+effective date of this act and select an agency or agencies within ninety 43
+days after the effective date of this act.  The department shall implement 44
+
+S.B. 1728
+
+the extended foster care comprehensive service model within one hundred 1
+fifty days after the effective date of this act. 2
+H.  The department shall adopt rules to implement this act.  3
+I.  The department shall establish an extended foster care quality 4
+review committee within the department.  Members of the committee consist 5
+of department staff members.  The committee shall confirm that a young 6
+adult who participates in extended foster care meets all of the following: 7
+1.  Eligibility criteria. 8
+2.  Has connections to a permanent family and supportive adults who 9
+are actively involved in the young adult's life. 10
+3.  Has a person-centered case and transition plan that supports the 11
+young adult's identified goals and future planning. 12
+4.  Is acquiring individualized skills to develop the tools that are 13
+needed to thrive outside of the foster care program.  14
+J.  Within one hundred fifty days after the effective date of this 15
+act, the department shall submit to the joint legislative budget 16
+committee, the senate health and human services committee and the house of 17
+representatives health and human services committee a report on the 18
+extended foster care comprehensive service model developed pursuant to 19
+subsection B of this section.  The report shall include data and 20
+statistics on: 21
+1.  The support and services to be offered by the extended foster 22
+care comprehensive service model. 23
+2.  The extended foster care program's eligibility requirements. 24
+3.  The young adult's program responsibilities. 25
+4.  Case and transition planning opportunities. 26
+5.  Health insurance coverage for young adults in the extended 27
+foster care program. 28
+6.  Educational opportunities for young adults in the extended 29
+foster care program.  30
+7.  Opportunities for mentors through the extended foster care 31
+program. 32
+8.  Transportation services for young adults in the extended foster 33
+care program, including obtaining a driver license. 34
+9.  Housing, including semi-supervised living arrangements if such 35
+arrangements best meet the young adult's needs.  36
+K.  The department shall provide to the joint legislative budget 37
+committee a quarterly report that includes all of the following: 38
+1.  The number of young adults served in the extended foster care 39
+comprehensive service model. 40
+2.  The young adult's participation in regular reviews with extended 41
+foster care staff. 42
+3.  Other performance measures as updated by the extended foster 43
+care quality review committee established pursuant to subsection I of this 44
+
+S.B. 1728
+
+section and as determined by the chairperson of the joint legislative 1
+budget committee.   2
+L.  For the purposes of this section:  3
+1.  "Department" means the department of child safety. 4
+2.  "Young adult" means a person who is at least seventeen and 5
+one-half years of age and under twenty-one years of age and who 6
+participates or will participate in the extended foster care program 7
+established pursuant to section 8-521.02, Arizona Revised Statutes. 8
+Sec. 2.  Department of economic security; drug testing; TANF 9
+cash benefits recipients 10
+During fiscal year 2023-2024, the de partment of economic security 11
+shall screen and test each adult recipient who is otherwise eligible for 12
+temporary assistance for needy families cash benefits and who the 13
+department has reasonable cause to believe engages in the illegal use of 14
+controlled substances.  Any recipient who tests positive for the use of a 15
+controlled substance that was not prescribed for the recipient by a 16
+licensed health care provider is ineligible to receive benefits for a 17
+period of one year. 18
+Sec. 3.  Homeless shelter and services fund; annual report; 19
+delayed repeal 20
+A.  The homeless shelter and services fund is established consisting 21
+of legislative appropriations, other monies directed to be deposited in 22
+the fund and investment earnings on monies in the fund.  The Arizona 23
+department of housing shall administer the fund.  Monies in the fund are 24
+continuously appropriated. 25
+B.  In fiscal years 2023-2024, 2024-2025, 2025-2026 and 2026-2027, 26
+the Arizona department of housing shall use monies in the fund for the 27
+purposes prescribed in this section.  Monies in the fund shall be used to 28
+award grants pursuant to title 41, chapter 23, Arizona Revised Statutes, 29
+to counties, cities, towns, Indian tribes and nonprofit organizations for 30
+programs that provide shelter and services to unsheltered persons who are 31
+experiencing homelessness. 32
+C.  Monies in the fund are exempt from the provisions of section 33
+35-190, Arizona Revised Statutes, relating to lapsing of appropriations.  34
+D.  On or before December 31 of each fiscal year, the Arizona 35
+department of housing shall submit a report to the governor, the president 36
+of the senate and the speaker of the house of representatives describing 37
+all grants awarded in that year. 38
+E.  This section is repealed from and after September 30, 2027. 39
+
+APPROVED BY THE GOVERNOR MAY 11, 2023.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 12, 2023.
