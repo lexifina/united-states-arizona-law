@@ -1,0 +1,97 @@
+# 2023 Ariz. Sess. Laws, 1R, ch. 153 (HB2169): sexual conduct; minor; classification; sentence
+
+Senate Engrossed House Bill
+
+sexual conduct; minor; classification; sentence
+(now:  child sex doll; exploitation)
+
+State of Arizona
+House of Representatives
+Fifty-sixth Legislature
+First Regular Session
+2023
+
+CHAPTER 153
+
+HOUSE BILL 2169
+
+AN ACT
+
+AMENDING TITLE 13, CHAPTER 14, ARIZONA REVISED STATUTES, BY ADDING SECTION
+13-1429; AMENDING SECTION 13-3553, ARIZONA REVISED STATUTES; RELATING TO
+SEXUAL OFFENSES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2169
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 13, chapter 14, Arizona Revised Statutes, is 2
+amended by adding section 13-1429, to read: 3
+13-1429.  Possessing, trafficking or importing a child sex 4
+doll; classification; annual report; definition 5
+A.  A PERSON COMMITS POSSESSING A CHILD SEX DOLL BY INTENTIONALLY OR 6
+KNOWINGLY POSSESSING A CHILD SEX DOLL. 7
+B.  A PERSON COMMITS TRAFFICKING A CHILD SEX DOLL BY KNOWINGLY 8
+MANUFACTURING, DISTRIBUTING, SELLING, TRANSFERRING, OFFERING TO SELL, 9
+ADVERTISING, PROVIDING, SHIPPING, DELIVERING FOR SHIPMENT, OFFERING TO 10
+DELIVER FOR SHIPMENT OR POSSESSING WITH THE INTENT TO MANUFACTURE, 11
+DISTRIBUTE, SELL, SHIP OR TRANSFER A CHILD SEX DOLL. 12
+C.  A PERSON COMMITS IMPORTING A CHILD SEX DOLL BY KNOWINGLY 13
+TRANSPORTING A CHILD SEX DOLL INTO THIS STATE BY ANY MEANS WITH THE INTENT 14
+TO DISTRIBUTE, SELL OR TRANSFER THE CHILD SEX DOLL. 15
+D.  IN A PROSECUTION FOR A VIOLATION OF SUBSECTION B OF THIS 16
+SECTION, UNLESS SATISFACTORILY EXPLAINED, THE POSSESSION OF TWO OR MORE 17
+CHILD SEX DOLLS MAY GIVE RISE TO AN INFERENCE THAT A PERSON INTENDS TO 18
+COMMIT TRAFFICKING A CHILD SEX DOLL. 19
+E.  THIS SECTION DOES NOT APPLY TO A COMMON CARRIER TRANSPORTING A 20
+CONTAINER WITH A CHILD SEX DOLL IF THE COMMON CARRIER DOES NOT HAVE 21
+KNOWLEDGE OF THE CONTAINER'S CONTENTS. 22
+F.  ON OR BEFORE DECEMBER 31, 2024 AND EACH YEAR THEREAFTER, THE 23
+ADMINISTRATIVE OFFICE OF THE COURTS SHALL SUBMIT A REPORT TO THE PRESIDENT 24
+OF THE SENATE, THE SPEAKER OF THE HOUSE OF REPRESENTATIVES, THE MINORITY 25
+LEADER IN THE SENATE AND THE MINORITY LEADER IN THE HOUSE OF 26
+REPRESENTATIVES THAT LISTS, BY COUNTY, THE TOTAL NUMBER OF PERSONS WHO 27
+HAVE BEEN CONVICTED OF A VIOLATION OF THIS SECTION. 28
+G.  A VIOLATION OF THIS SECTION IS A CLASS 4 FELONY. 29
+H.  FOR THE PURPOSES OF THIS SECTION, "CHILD SEX DOLL" MEANS AN 30
+ANATOMICALLY CORRECT DOLL, MANNEQUIN OR ROBOT THAT BOTH: 31
+1.  HAS THE FEATURES OF OR FEATURES THAT RESEMBLE THOSE OF AN INFANT 32
+OR A CHILD WHO IS UNDER TWELVE YEARS OF AGE.  33
+2.  IS INTENDED TO BE USED FOR SEXUAL STIMULATION OR GRATIFICATION.  34
+Sec. 2.  Section 13-3553, Arizona Revised Statutes, is amended to 35
+read: 36
+13-3553.  Sexual exploitation of a minor; evidence; 37
+classification; definition 38
+A.  A person commits sexual exploitation of a minor by knowingly: 39
+1.  Recording, filming, photographing, developing or duplicating any 40
+visual depiction in which a minor is engaged in exploitive exhibition or 41
+other sexual conduct. 42
+
+H.B. 2169
+
+2.  Distributing, transporting, exhibiting, receiving, selling, 1
+purchasing, electronically transmitting, possessing or exchanging any 2
+visual depiction in which a minor is engaged in exploitive exhibition or 3
+other sexual conduct. 4
+3.  POSSESSING, MANUFACTURING, DISTRIBUTING, ADVERTISING, ORDERING, 5
+OFFERING TO SELL, SELLING OR PURCHASING A CHILD SEX DOLL THAT USES THE 6
+FACE, IMAGE OR LIKENESS OF A REAL INFANT OR MINOR WHO IS UNDER TWELVE 7
+YEARS OF AGE WITH THE INTENT TO REPLICATE THE PHYSICAL FEATURES OF THE 8
+REAL INFANT OR MINOR WHO IS UNDER TWELVE YEARS OF AGE. 9
+B.  If any visual depiction of sexual exploitation of a minor is 10
+admitted into evidence, the court shall seal that evidence at the 11
+conclusion of any grand jury proceeding, hearing or trial. 12
+C.  Sexual exploitation of a minor is a class 2 felony and if the 13
+minor is under fifteen years of age it is punishable pursuant to section 14
+13-705. 15
+D.  FOR THE PURPOSES OF THIS SECTION, "CHILD SEX DOLL" HAS THE SAME 16
+MEANING PRESCRIBED IN SECTION 13-1429.  17
+Sec. 3.  Emergency 18
+This act is an emergency measure that is necessary to preserve the 19
+public peace, health or safety and is operative immediately as provided by 20
+law. 21
+
+APPROVED BY THE GOVERNOR MAY 19, 2023.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 22, 2023.
