@@ -1,0 +1,133 @@
+# 2024 Ariz. Sess. Laws, 2R, ch. 66 (HB2245): narcotic drugs; fentanyl; sentencing
+
+House Engrossed
+
+narcotic drugs; fentanyl; sentencing
+
+State of Arizona
+House of Representatives
+Fifty-sixth Legislature
+Second Regular Session
+2024
+
+CHAPTER 66
+
+HOUSE BILL 2245
+
+AN ACT
+
+AMENDING SECTION 13-3408, ARIZONA REVISED STATUTES; RELATING TO DRUG
+OFFENSES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2245
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 13-3408, Arizona Revised Statutes, is amended to 2
+read: 3
+13-3408.  Possession, use, administration, acquisition, sale, 4
+manufacture or transportation of narcotic drugs; 5
+classification 6
+A.  Except as provided in section 36-2850, paragraph 16 19 , 7
+subdivision (b), section 36-2852 and section 36-2853, subsection C, a 8
+person shall not knowingly: 9
+1.  Possess or use a narcotic drug. 10
+2.  Possess a narcotic drug for sale. 11
+3.  Possess equipment or chemicals, or both, for the purpose of 12
+manufacturing a narcotic drug. 13
+4.  Manufacture a narcotic drug. 14
+5.  Administer a narcotic drug to another person. 15
+6.  Obtain or procure the administration of a narcotic drug by 16
+fraud, deceit, misrepresentation or subterfuge. 17
+7.  Transport for sale, import into this state, offer to transport 18
+for sale or import into this state, sell, transfer or offer to sell or 19
+transfer a narcotic drug. 20
+B.  A person who violates: 21
+1.  Subsection A, paragraph 1 of this section is guilty of a class 4 22
+felony. 23
+2.  Subsection A, paragraph 2 of this section is guilty of a class 2 24
+felony. 25
+3.  Subsection A, paragraph 3 of this section is guilty of a class 3 26
+felony. 27
+4.  Subsection A, paragraph 4 of this section is guilty of a class 2 28
+felony. 29
+5.  Subsection A, paragraph 5 of this section is guilty of a class 2 30
+felony. 31
+6.  Subsection A, paragraph 6 of this section is guilty of a class 3 32
+felony. 33
+7.  Subsection A, paragraph 7 of this section is guilty of a class 2 34
+felony. 35
+C.  A person who is convicted of a violation of subsection A, 36
+paragraph 1, 3 or 6 of this section and who has not previously been 37
+convicted of any felony or who has not been sentenced pursuant to section 38
+13-703, section 13-704, subsection A, B, C, D or E, section 13-706, 39
+subsection A, section 13-708, subsection D or any other provision of law 40
+making the convicted person ineligible for probation is eligible for 41
+probation. 42
+D.  If the aggregate amount of narcotic drugs involved in one 43
+offense or all of the offenses that are consolidated for trial equals or 44
+exceeds the statutory threshold amount, a person who is convicted of a 45
+
+H.B. 2245
+
+violation of subsection A, paragraph 2, 5 or 7 of this section is not 1
+eligible for suspension of sentence, probation, pardon or release from 2
+confinement on any basis until the person has served the sentence imposed 3
+by the court, the person is eligible for release pursuant to section 4
+41-1604.07 or the sentence is commuted. 5
+E.  A person who is convicted of a violation of subsection A, 6
+paragraph 4 of this section is not eligible for suspension of sentence, 7
+probation, pardon or release from confinement on any basis until the 8
+person has served the sentence imposed by the court, the person is 9
+eligible for release pursuant to section 41-1604.07 or the sentence is 10
+commuted. 11
+F.  IF THE PERSON IS CONVICTED OF A VIOLATION OF SUBSECTION A, 12
+PARAGRAPH 2 OR 7 OF THIS SECTION AND THE VIOLATION INVOLVES THE SALE TO 13
+ANOTHER PERSON OF FENTANYL IN AN AMOUNT OF AT LEAST TWO HUNDRED GRAMS, THE 14
+PERSON SHALL BE SENTENCED AS FOLLOWS: 15
+MINIMUM PRESUMPTIVE   MAXIMUM 16
+5 CALENDAR YEARS 10 CALENDAR YEARS  15 CALENDAR YEARS 17
+A PERSON WHO HAS PREVIOUSLY BEEN CONVICTED OF A VIOLATION OF 18
+SUBSECTION A, PARAGRAPH 2 OR 7 OF THIS SECTION INVOLVING THE SALE TO 19
+ANOTHER PERSON OF FENTANYL IN AN AMOUNT OF AT LEAST TWO HUNDRED GRAMS 20
+SHALL BE SENTENCED AS FOLLOWS: 21
+MINIMUM PRESUMPTIVE   MAXIMUM 22
+10 CALENDAR YEARS 15 CALENDAR YEARS  20 CALENDAR YEARS 23
+G.  THE PRESUMPTIVE TERM IMPOSED PURSUANT TO SUBSECTION F OF THIS 24
+SECTION MAY BE MITIGATED OR AGGRAVATED PURSUANT TO SECTION 13-701, 25
+SUBSECTIONS D AND E. 26
+F.  H.  In addition to any other penalty prescribed by this title, 27
+the court shall order a person who is convicted of a violation of this 28
+section to pay a fine of not less than $2,000 or three times the value as 29
+determined by the court of the narcotic drugs involved in or giving rise 30
+to the charge, whichever is greater, and not more than the maximum 31
+authorized by chapter 8 of this title.  A judge shall not suspend any part 32
+or all of the imposition of any fine required by this subsection. 33
+G.  I.  A person who is convicted of a violation of this section for 34
+which probation or release before the expiration of the sentence imposed 35
+by the court is authorized is prohibited from using any marijuana, 36
+dangerous drug, narcotic drug or prescription-only drug except as lawfully 37
+administered by a health care practitioner and as a condition of any 38
+probation or release shall be required to submit to drug testing 39
+administered under the supervision of the probation department of the 40
+county or the state department of corrections, as appropriate, during the 41
+duration of the term of probation or before the expiration of the sentence 42
+imposed. 43
+
+H.B. 2245
+
+H.  J.  If a person who is convicted of a violation of this section 1
+is granted probation, the court shall order that as a condition of 2
+probation the person perform not less than three hundred sixty hours of 3
+community restitution with an agency or organization that provides 4
+counseling, rehabilitation or treatment for alcohol or drug abuse, an 5
+agency or organization that provides medical treatment to persons who 6
+abuse controlled substances, an agency or organization that serves persons 7
+who are victims of crime or any other appropriate agency or organization.  8
+Sec. 2.  Short title 9
+This act may be cited as the "Ashley Dunn Act". 10
+
+APPROVED BY THE GOVERNOR APRIL 2, 2024.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 2, 2024.
