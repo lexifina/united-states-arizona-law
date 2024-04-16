@@ -1,0 +1,61 @@
+# 2024 Ariz. Sess. Laws, 2R, ch. 165 (SB1345): Arizona power authority; continuation
+
+Senate Engrossed
+
+Arizona power authority; continuation
+
+State of Arizona
+Senate
+Fifty-sixth Legislature
+Second Regular Session
+2024
+
+CHAPTER 165
+
+SENATE BILL 1345
+
+AN ACT
+
+REPEALING SECTION 41-3024.16, ARIZONA REVISED STATUTES; AMENDING TITLE 41,
+CHAPTER 27, ARTICLE 2, ARIZONA REVISED STATUTES, BY ADDING SECTION
+41-3032.16; RELATING TO THE ARIZONA POWER AUTHORITY.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1345
+
+Be it enacted by the Legislature of the State of Arizona: 1
+ Section 1.  Repeal 2
+Section 41-3024.16, Arizona Revised Statutes, is repealed. 3
+Sec. 2.  Title 41, chapter 27, article 2, Arizona Revised Statutes, 4
+is amended by adding section 41-3032.16, to read: 5
+41-3032.16.  Arizona power authority; conditional termination; 6
+July 1, 2032 7
+A.  THE ARIZONA POWER AUTHORITY TERMINATES ON JULY 1, 2032, AND 8
+TITLE 30, CHAPTER 1, ARTICLE 1 AND THIS SECTION ARE REPEALED ON JANUARY 1, 9
+2033, IF THE AUTHORITY:  10
+1.  HAS NO OUTSTANDING CONTRACTUAL OBLIGATIONS WITH THE UNITED 11
+STATES OR ANY UNITED STATES AGENCY. 12
+2.  HAS NO DEBTS OR OBLIGATIONS THAT WERE ISSUED TO FINANCE THE COST 13
+OF THE HOOVER POWER PLANT MODIFICATIONS PROJECT, THE HOOVER POWER PLANT 14
+UPRATING PROJECT OR OTHER FACILITIES RELATED TO THE BOULDER CANYON 15
+PROJECT.  16
+3.  HAS OTHERWISE PROVIDED FOR PAYING OR RETIRING THESE DEBTS OR 17
+OBLIGATIONS. 18
+B.  IF ANY CONTRACTUAL DEBT OR OBLIGATION LISTED IN SUBSECTION A OF 19
+THIS SECTION EXISTS AND A SATISFACTORY PROVISION HAS NOT BEEN MADE TO PAY 20
+OR RETIRE THE DEBT OR OBLIGATION, THE AUTHORITY, AND TITLE 30, CHAPTER 1, 21
+ARTICLE 1, SHALL CONTINUE IN EXISTENCE UNTIL THE DEBT OR OBLIGATION IS 22
+FULLY SATISFIED.  23
+Sec. 3.  Purpose 24
+Pursuant to section 41-2955, subsection B, Arizona Revised Statutes, 25
+the legislature continues the Arizona power authority to bargain for, take 26
+and receive electrical or other forms of energy and make these forms of 27
+energy available for the benefit of this state. 28
+Sec. 4.  Retroactivity 29
+Sections 1 and 2 of this act apply retroactively to from and after 30
+July 1, 2024. 31
+
+APPROVED BY THE GOVERNOR APRIL 16, 2024.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 16, 2024.
