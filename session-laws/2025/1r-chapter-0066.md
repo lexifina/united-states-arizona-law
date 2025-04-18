@@ -1,0 +1,988 @@
+# 2025 Ariz. Sess. Laws, 1R, ch. 66 (SB1308): sober living homes
+
+Senate Engrossed
+
+sober living homes
+
+State of Arizona
+Senate
+Fifty-seventh Legislature
+First Regular Session
+2025
+
+CHAPTER 66
+
+SENATE BILL 1308
+
+AN ACT
+
+AMENDING TITLE 9, CHAPTER 4, ARTICLE 6.1, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 9-462.14; AMENDING SECTIONS 13-3730, 36-2061 AND 36-2062,
+ARIZONA REVISED STATUTES; AMENDING TITLE 36, CHAPTER 18, ARTICLE 4,
+ARIZONA REVISED STATUTES, BY ADDING SECTION 36-2062.01; AMENDING SECTIONS
+36-2063, 36-2064, 36-2065, 36-2066 AND 36-2067, ARIZONA REVISED STATUTES;
+AMENDING TITLE 36, CHAPTER 18, ARTICLE 4, ARIZONA REVISED STATUTES, BY
+ADDING SECTIONS 36-2068 AND 36-2069; AMENDING SECTIONS 41-619.51, 41-1758
+AND 41-1758.01, ARIZONA REVISED STATUTES; RELATING TO SOBER LIVING HOMES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1308
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 9, chapter 4, article 6.1, Arizona Revised 2
+Statutes, is amended by adding section 9-462.14, to read: 3
+9-462.14.  Sober living homes; distance and operation 4
+requirements; deviation procedure; prohibition; 5
+definition 6
+A.  IF A MUNICIPALITY HAS A ZONING ORDINANCE THAT RESTRICTS THE 7
+DISTANCE BETWEEN SOBER LIVING HOMES OR THAT ENACTS BUILDING OR FIRE CODE 8
+REQUIREMENTS FOR THE OPERATION OF SOBER LIVING HOMES, THE MUNICIPALITY 9
+SHALL ESTABLISH A PROCEDURE BY WHICH A DEVIATION FROM THE REQUIREMENT MAY 10
+BE GRANTED AS A REASONABLE ACCOMMODATION UNDER THE FAIR HOUSING ACT 11
+(P.L. 90-284; 82 STAT. 81; 42 UNITED STATES CODE SECTION 3604). 12
+B.  A MUNICIPALITY MAY NOT RECLASSIFY A SINGLE-FAMILY HOME UNDER A 13
+LOCAL BUILDING OR FIRE CODE SOLELY BECAUSE THE SINGLE-FAMILY HOME IS THE 14
+SUBJECT OF A LICENSE APPLICATION FOR A SOBER LIVING HOME. 15
+C.  FOR THE PURPOSES OF THIS SECTION, "SOBER LIVING HOME" HAS THE 16
+SAME MEANING PRESCRIBED IN SECTION 36-2061.  17
+Sec. 2.  Section 13-3730, Arizona Revised Statutes, is amended to 18
+read: 19
+13-3730.  Unlawful patient brokering; classification; 20
+definition 21
+A.  It is unlawful for a person, including a health care provider, 22
+BEHAVIORAL HEALTH PROFESSIONAL, health care facility INSTITUTION or sober 23
+living home, when only providing or offering substance use disorder 24
+services, to offer, pay, solicit or receive any commission, bonus, rebate, 25
+kickback or bribe, directly or indirectly, in cash or in kind, or engage 26
+in any split-fee arrangement, in any form whatsoever, in return for 27
+either: 28
+1.  Referring patients or clients to or from a sober living home or 29
+a substance use disorder treatment facility. 30
+2.  Accepting or acknowledging the enrollment of a patient or client 31
+for substance use disorder services at a sober living home. 32
+B.  A violation of this section is: 33
+1.  A class 3 felony if the consideration has a value of one 34
+thousand dollars $1,000 or more. 35
+2.  A class 4 felony if the consideration has a value of more than 36
+one hundred dollars $100 but less than one thousand dollars $1,000. 37
+3.  A class 6 felony if the consideration has a value of one hundred 38
+dollars $100 or less. 39
+C.  For the purposes of this section, "sober living home" means any 40
+premises, place or building that provides alcohol-free or drug-free 41
+housing and that: 42
+1.  Promotes independent living and life skills development. 43
+
+S.B. 1308
+
+2.  May provide activities that are directed primarily toward 1
+recovery from substance use disorders. 2
+3.  Provides a supervised setting to a group of unrelated 3
+individuals who are recovering from substance use disorders. 4
+4.  Does not provide any medical or clinical services or medication 5
+administration on-site, except for verification of abstinence HAS THE SAME 6
+MEANING PRESCRIBED IN SECTION 36-2061.  7
+Sec. 3.  Section 36-2061, Arizona Revised Statutes, is amended to 8
+read: 9
+36-2061.  Definitions 10
+In this article, unless the context otherwise requires: 11
+1.  "ASSISTANCE OR ACTIVITY DIRECTED TOWARD RECOVERY FROM ANY 12
+SUBSTANCE USE DISORDER" INCLUDES A SUPERVISED, MONITORED OR PEER-LED 13
+ENVIRONMENT DIRECTED TOWARD RECOVERY FROM ANY SUBSTANCE USE DISORDER. 14
+1.  2.  "Certifying organization" means an organization that 15
+certifies homes as sober living homes and  THAT  is affiliated with a 16
+national organization recognized APPROVED by the department whose primary 17
+function is to improve access to and the quality of sober living 18
+residences through standards, education, research and advocacy. 19
+3.  "CLOSE FRIEND" MEANS ANY INDIVIDUAL WHOSE CLOSE ASSOCIATION WITH 20
+THE PERSON IS THE EQUIVALENT OF A FAMILY RELATIONSHIP. 21
+4.  "LICENSE" MEANS A LICENSE ISSUED BY THE DIRECTOR PURSUANT TO 22
+THIS ARTICLE. 23
+2.  5.  "Medication-assisted treatment" means the use of 24
+pharmacological medications that are approved by the United States food 25
+and drug administration, in combination with counseling and behavioral 26
+therapies, to provide a whole patient approach to the treatment of  27
+TREATING substance use disorders. 28
+3.  "Sober living home" means any premises, place or building that 29
+provides alcohol-free or drug-free housing and that: 30
+(a)  Promotes independent living and life skills development. 31
+(b)  May provide activities that are directed primarily toward 32
+recovery from substance use disorders. 33
+(c)  Provides a supervised setting to a group of unrelated 34
+individuals who are recovering from substance use disorders. 35
+(d)  Does not provide any medical or clinical services or medication 36
+administration on-site, except for verification of abstinence. 37
+6.  "SERVICE OR TREATMENT DIRECTED TOWARD RECOVERY FROM ANY 38
+SUBSTANCE USE DISORDER" INCLUDES PROVIDING OR ARRANGING TRANSPORTATION TO 39
+OR FROM ANY SERVICE, TREATMENT OR ACTIVITY DIRECTED TOWARD RECOVERY FROM 40
+ANY SUBSTANCE USE DISORDER. 41
+7.  "SOBER LIVING HOME": 42
+(a)  MEANS ANY PREMISES, PLACE OR DWELLING UNIT, OR ANY PERSON THAT 43
+PROVIDES ANY PREMISES, PLACE OR DWELLING UNIT, THAT MAY PROVIDE 44
+VERIFICATION OF ABSTINENCE AND THAT DOES AT LEAST ONE OF THE FOLLOWING: 45
+
+S.B. 1308
+
+(i)  PROVIDES ALCOHOL-FREE AND DRUG-FREE HOUSING IN A SUPERVISED, 1
+MONITORED OR PEER-LED ENVIRONMENT FOR INDIVIDUALS WHO ARE IN RECOVERY OR 2
+SEEKING RECOVERY FROM ANY SUBSTANCE USE DISORDER. 3
+(ii)  ADVERTISES, MARKETS, HOLDS ITSELF OUT OR OTHERWISE IMPLIES 4
+THROUGH ANY MEANS, INCLUDING ORAL, WRITTEN, ELECTRONIC OR PRINTED MEANS, 5
+THAT IT PROVIDES OR WILL PROVIDE A LIVING ENVIRONMENT DIRECTED TOWARD 6
+RECOVERY FROM ANY SUBSTANCE USE DISORDER, INCLUDING HOUSING THAT PROVIDES 7
+OR ARRANGES FOR RESIDENTS TO RECEIVE ANY ASSISTANCE OR ACTIVITY DIRECTED 8
+TOWARD RECOVERY FROM ANY SUBSTANCE USE DISORDER AND HOUSING THAT ARRANGES 9
+FOR RESIDENTS TO RECEIVE ANY SERVICE OR TREATMENT DIRECTED TOWARD RECOVERY 10
+FROM ANY SUBSTANCE USE DISORDER. 11
+(b)  DOES NOT INCLUDE: 12
+(i)  ANY PREMISES, PLACE OR DWELLING UNIT THAT IS LICENSED TO 13
+PROVIDE ON-SITE MEDICAL SERVICES, BEHAVIORAL HEALTH SERVICES OR MEDICATION 14
+ADMINISTRATION. 15
+(ii)  ANY PERSON WHO PROVIDES ANY PREMISES, PLACE OR DWELLING UNIT 16
+DIRECTED TOWARD RECOVERY FROM ANY SUBSTANCE ABUSE DISORDER EXCLUSIVELY TO 17
+RESIDENTS WHO ARE RELATED TO THE PERSON BY AFFINITY OR CONSANGUINITY OF 18
+THE FIRST OR SECOND DEGREE, A PERSON WHO IS A CLOSE FRIEND OF THE PERSON 19
+FOR WHOM THE PERSON SERVES AS A LEGAL GUARDIAN, AND THE PERSON IS NOT 20
+OPERATING THE PREMISES, PLACE OR DWELLING UNIT AS A BUSINESS AND DOES NOT 21
+REQUIRE, COLLECT OR RECEIVE ANY FORM OF COMPENSATION FOR PROFIT FROM THE 22
+RESIDENTS, INCLUDING INSURANCE OR RENT. 23
+(iii)  ANY HOUSING FOR PERSONS IN RECOVERY FROM SUBSTANCE USE 24
+DISORDERS THAT IS SELF-RUN, SELF-SUPPORTED, ALCOHOL AND DRUG FREE, 25
+CHARTERED AND MONITORED BY A NATIONALLY RECOGNIZED NONPROFIT CREDENTIALING 26
+ENTITY, ESTABLISHED IN ACCORDANCE WITH 42 UNITED STATES CODE SECTION 27
+300x-25 AND HELD TO THE STANDARDS OF THAT NATIONALLY RECOGNIZED NONPROFIT 28
+CREDENTIALING ENTITY.  29
+Sec. 4.  Section 36-2062, Arizona Revised Statutes, is amended to 30
+read: 31
+36-2062.  Licensure required; standards; administrative 32
+clearance from local jurisdiction; use of title 33
+A.  The director shall adopt rules to establish minimum standards 34
+and requirements for the licensure of sober living homes in this state 35
+necessary to ensure the public health, safety and welfare.  The director 36
+may use the current standards adopted by any recognized national 37
+organization approved by the department as guidelines in prescribing the 38
+minimum standards and requirements under this subsection.  The standards 39
+shall include: 40
+1.  A requirement that each sober living home to develop policies 41
+and procedures to allow individuals who are on medication-assisted 42
+treatment to continue to receive this treatment while living in the sober 43
+living home. 44
+
+S.B. 1308
+
+2.  Consistent and fair practices for drug and alcohol testing, 1
+including frequency, that promote the residents' recovery. 2
+3.  Policies and procedures for the residence  to MEET THE 3
+REQUIREMENT THAT THE SOBER LIVING HOME  maintain an environment that 4
+promotes THE RECOVERY, HEALTH AND SAFETY OF RESIDENTS AND  the safety of 5
+the surrounding neighborhood and the community at large. 6
+4.  Policies and procedures for discharge planning of persons living 7
+in the residence SOBER LIVING HOME  that do not negatively impact the 8
+surrounding community, INCLUDING POLICIES AND PROCEDURES TO BE IMPLEMENTED 9
+IF THE SOBER LIVING HOME'S LICENSE IS SUSPENDED OR REVOKED. 10
+5.  A good neighbor policy to address neighborhood concerns and 11
+complaints. 12
+6.  A requirement that the operator of each sober living home have 13
+available for emergency personnel an up-to-date list of current 14
+medications and medical conditions of each person living in the SOBER 15
+LIVING home. 16
+7.  A policy that ensures residents are informed of all sober living 17
+home rules, residency requirements and resident agreements. 18
+8.  Policies and procedures for the management of  MANAGING all 19
+monies received and spent by the sober living home in accordance with 20
+standard accounting practices, including monies received from residents of 21
+the sober living home. 22
+9.  A requirement that each sober living home post a statement of 23
+resident rights that includes the right to file a complaint about the 24
+residence SOBER LIVING HOME or provider and information about how to file 25
+a complaint. 26
+10.  Policies that promote recovery by requiring residents to 27
+participate in treatment, self-help groups or other recovery supports. 28
+11.  Policies requiring AND PROCEDURES THAT REQUIRE THE SOBER LIVING 29
+HOME TO MAINTAIN AN ENVIRONMENT THAT IS FREE FROM ALCOHOL AND ILLEGAL 30
+SUBSTANCES AT ALL TIMES AND THAT REQUIRE  abstinence from alcohol and 31
+illicit drugs. 32
+12.  Procedures regarding the appropriate use and security of 33
+medication by a resident. 34
+13.  Policies regarding the maintenance of sober living homes, 35
+including the installation of functioning smoke detectors, carbon monoxide 36
+detectors and fire extinguishers and compliance with local fire codes  AND 37
+RULES applicable to comparable dwellings occupied by single families. 38
+14.  Policies and procedures that prohibit a sober living home 39
+owner, employee or administrator from requiring a resident to sign any 40
+document for the purpose of relinquishing the resident's public assistance 41
+benefits, including medical assistance benefits, cash assistance and 42
+supplemental nutrition assistance program benefits. 43
+
+S.B. 1308
+
+15.  Policies and procedures for managing complaints about sober 1
+living homes. 2
+16.  Requirements POLICIES AND PROCEDURES  for the notification of  3
+NOTIFYING THE DEPARTMENT AND  a family member or other emergency contact 4
+designated by a resident under certain circumstances, including death, due 5
+to an PERMANENT OR SEVERE HARM AND overdose. 6
+17.  POLICIES AND PROCEDURES FOR PROVIDING ACTIVITIES THAT PROMOTE 7
+INDEPENDENT LIVING AND LIFE SKILLS DEVELOPMENT. 8
+18.  POLICIES AND PROCEDURES FOR PROVIDING ACTIVITIES DIRECTED 9
+PRIMARILY TOWARD RECOVERY FROM SUBSTANCE USE DISORDERS. 10
+B.  The licensure of a sober living home under this article is for 11
+one year.  A person operating a sober living home in this state that has 12
+failed to attain or maintain licensure of the sober living home shall pay 13
+a civil penalty of up to one thousand dollars for each violation. 14
+C.  To receive and maintain licensure, a sober living home must 15
+comply with all federal, state and local laws, including the Americans 16
+with disabilities act of 1990.  THE SOBER LIVING HOME SHALL OBTAIN AND 17
+MAINTAIN CURRENT DOCUMENTATION FROM THE LOCAL JURISDICTION VERIFYING 18
+COMPLIANCE WITH ALL LOCAL ZONING, BUILDING, FIRE AND LICENSING ORDINANCES 19
+AND RULES.  THE SOBER LIVING HOME SHALL PROVIDE DOCUMENTATION TO THE 20
+DEPARTMENT ON REQUEST, IN THE APPLICATION FOR AN INITIAL LICENSE AND WHEN 21
+REQUESTING APPROVAL FOR ANY PROPOSED CHANGE IN THE MAXIMUM NUMBER OF 22
+RESIDENTS OR ANY CONSTRUCTION OF OR MODIFICATION TO THE SOBER LIVING HOME.  23
+THE DEPARTMENT SHALL IDENTIFY ON EACH LICENSE THE MAXIMUM NUMBER OF 24
+RESIDENTS WHO ARE ALLOWED TO LIVE IN THE SOBER LIVING HOME, INCLUDING ANY 25
+MANAGER OR OTHER STAFF LIVING ON THE PREMISES. 26
+D.  A treatment facility that is licensed by the department for the 27
+treatment of TO TREAT substance use disorders and that has one or more 28
+sober living homes on the same campus as the facility's program shall 29
+obtain licensure for each sober living home pursuant to this article.  30
+E.  Once the director adopts the minimum standards as required in 31
+subsection A of this section, A person may SHALL not establish, conduct or 32
+maintain in this state a sober living home unless that person holds a 33
+current and valid license issued by the department or is certified as 34
+prescribed in section 36-2064 . The license is valid only for the 35
+establishment, operation and maintenance of the sober living home.  The 36
+licensee may SHALL not: 37
+1.  Imply by advertising ,  OR directory listing or otherwise IMPLY 38
+that the licensee is authorized to perform services more specialized or of 39
+a higher degree of care than is authorized by this article and the 40
+underlying ADOPTED rules for sober living homes. 41
+2.  Transfer or assign the license.  A license is valid only for the 42
+premises occupied by the sober living home at the time of its issuance.  43
+
+S.B. 1308
+
+Sec. 5.  Title 36, chapter 18, article 4, Arizona Revised Statutes, 1
+is amended by adding section 36-2062.01, to read: 2
+36-2062.01.  Legislative findings and intent; substantial 3
+compliance; definition 4
+A.  THE LEGISLATURE RECOGNIZES THE NEED TO PROTECT  BOTH PEOPLE WHO 5
+ARE IN RECOVERY AND THE PUBLIC FROM UNSCRUPULOUS AND INCOMPETENT OPERATORS 6
+OF SOBER LIVING HOMES AND THEREFORE FINDS AND DETERMINES THAT SUBSTANTIAL 7
+COMPLIANCE WITH AND ENFORCEMENT OF THE REQUIREMENTS PRESCRIBED IN SECTION 8
+36-2062 ARE NECESSARY AND REQUIRED TO ENSURE THE PUBLIC HEALTH, SAFETY AND 9
+WELFARE. 10
+B.  FOR THE PURPOSES OF THIS SECTION, "SUBSTANTIAL COMPLIANCE" MEANS 11
+THAT THE NATURE OR NUMBER OF VIOLATIONS REVEALED BY ANY TYPE OF INSPECTION 12
+OR INVESTIGATION OF A SOBER LIVING HOME DOES NOT POSE A DIRECT RISK TO THE 13
+LIFE, HEALTH OR SAFETY OF THE SOBER LIVING HOME'S RESIDENTS.  14
+Sec. 6.  Section 36-2063, Arizona Revised Statutes, is amended to 15
+read: 16
+36-2063.  Fees; licensure and renewal; inspections; 17
+complaints; investigations; penalties and 18
+sanctions; third-party contractors 19
+A.  The department shall establish fees for initial licensure and 20
+license renewal OF A SOBER LIVING HOME  and a fee for the late payment of 21
+licensing fees that includes a grace period.  The department shall 22
+deposit, pursuant to sections 35-146 and 35-147, ninety percent of the 23
+fees collected pursuant to this section in the health services licensing 24
+fund established by section 36-414 and ten percent of the fees collected 25
+pursuant to this section in the state general fund. 26
+B.  On a determination by the director that there is reasonable 27
+cause to believe a sober living home is not adhering to the licensing 28
+requirements of this article OR THE RULES ADOPTED PURSUANT TO THIS 29
+ARTICLE, the director and any duly designated employee or agent of the 30
+director may enter on and into the premises of any sober living home that 31
+is licensed or required to be licensed pursuant to this article at any 32
+reasonable time for the purpose of determining the state of compliance 33
+with this article, the rules adopted pursuant to this article and local 34
+fire ordinances or rules.  Any application for licensure OR LICENSE 35
+RENEWAL under this article constitutes permission for and complete 36
+acquiescence in any entry or inspection of the premises during the 37
+pendency of the LICENSE application OR LICENSE RENEWAL and, if licensed, 38
+during the term of the license.  If an inspection reveals that the sober 39
+living home is not adhering to the licensing requirements established 40
+pursuant to this article, the director may take action authorized by this 41
+article.  Any sober living home whose license has been suspended or 42
+revoked in accordance with this article is subject to inspection on 43
+application for relicensure or reinstatement of license. 44
+C.  The director may 45
+
+S.B. 1308
+
+C.  EXCEPT AS PROVIDED IN SECTION 36-2064, THE DEPARTMENT OR ITS 1
+THIRD-PARTY CONTRACTOR SHALL CONDUCT A PHYSICAL, ON-SITE INSPECTION OF A 2
+SOBER LIVING HOME TO VERIFY COMPLIANCE WITH THE REQUIREMENTS OF THIS 3
+ARTICLE AND THE RULES ADOPTED PURSUANT TO THIS ARTICLE AT THE FOLLOWING 4
+TIMES: 5
+1.  BEFORE ISSUING AN INITIAL LICENSE OR APPROVING ANY PROPOSED 6
+CHANGE IN THE MAXIMUM NUMBER OF RESIDENTS OR ANY CONSTRUCTION OF OR 7
+MODIFICATION TO A SOBER LIVING HOME.  APPLICANTS ARE NOT ALLOWED TO 8
+SELF-ATTEST TO COMPLIANCE IN LIEU OF THIS INSPECTION. 9
+2.  AT LEAST ANNUALLY FOR EACH SOBER LIVING HOME. 10
+3.  ON A DETERMINATION BY THE DIRECTOR THAT THERE IS REASONABLE 11
+CAUSE TO BELIEVE THAT A SOBER LIVING HOME IS NOT ADHERING TO THE 12
+REQUIREMENTS OF THIS ARTICLE OR THE RULES ADOPTED PURSUANT TO THIS 13
+ARTICLE. 14
+4.  ON NOTIFICATION BY A SOBER LIVING HOME PURSUANT TO SUBSECTION K 15
+OF THIS SECTION THAT THE SOBER LIVING HOME BELIEVES IT IS IN SUBSTANTIAL 16
+COMPLIANCE WITH THIS ARTICLE AND THE RULES ADOPTED PURSUANT TO THIS 17
+ARTICLE. 18
+D.  AFTER RECEIVING A COMPLAINT THAT IDENTIFIES AN ALLEGED VIOLATION 19
+OF THIS ARTICLE OR THE RULES ADOPTED PURSUANT TO THIS ARTICLE, THE 20
+DEPARTMENT OR ITS THIRD-PARTY CONTRACTOR SHALL INVESTIGATE THE SOBER 21
+LIVING HOME THAT IS THE SUBJECT OF THE COMPLAINT  AND SHALL CONDUCT A 22
+PHYSICAL INSPECTION IF REQUESTED BY LOCAL LAW ENFORCEMENT OR IF THE 23
+DIRECTOR DETERMINES THAT THERE IS REASONABLE CAUSE TO BELIEVE THE SOBER 24
+LIVING HOME IS NOT ADHERING TO THE REQUIREMENTS OF THIS ARTICLE OR THE 25
+RULES ADOPTED PURSUANT TO THIS ARTICLE. 26
+E.  IF AN INVESTIGATION OR INSPECTION OF A SOBER LIVING HOME REVEALS 27
+THAT A PERSON HAS VIOLATED THIS ARTICLE OR THE RULES ADOPTED PURSUANT TO 28
+THIS ARTICLE, THE DIRECTOR MAY  impose a civil penalty on a person that 29
+violates this article or the rules adopted pursuant to this article in an 30
+amount of not more than five hundred dollars  $1,000 for each violation , 31
+WHICH MAY BE ASSESSED FOR EACH RESIDENT OR PERSON WHO THE DEPARTMENT 32
+DETERMINES WAS IMPACTED BY THE VIOLATION .  A PERSON OPERATING A SOBER 33
+LIVING HOME IN THIS STATE THAT HAS FAILED TO OBTAIN OR MAINTAIN LICENSURE 34
+OF THE SOBER LIVING HOME SHALL PAY AN ADDITIONAL CIVIL PENALTY OF UP TO 35
+$1,000 FOR EACH VIOLATION.  Each day that a violation occurs constitutes a 36
+separate violation.  The director may issue a notice that includes the 37
+proposed amount of the civil penalty assessment.  If a person requests a 38
+hearing to appeal an assessment, the director may SHALL not take further 39
+action to enforce and collect the assessment until the hearing process is 40
+complete.  The director shall impose a civil penalty only for those days 41
+for which the violation has been documented by the department. 42
+D.  The department may impose sanctions and commence disciplinary 43
+actions against a licensed sober living home, including revoking the 44
+license.  A license may not be suspended or revoked under this article 45
+
+S.B. 1308
+
+without affording the licensee notice and an opportunity for a hearing as 1
+provided in title 41, chapter 6, article 10. 2
+F.  IN DETERMINING THE AMOUNT OF THE CIVIL PENALTY PURSUANT TO 3
+SUBSECTION E OF THIS SECTION, THE DEPARTMENT SHALL CONSIDER ALL OF THE 4
+FOLLOWING: 5
+1.  REPEATED VIOLATIONS OF STATUTES OR RULES. 6
+2.  PATTERNS OF NONCOMPLIANCE. 7
+3.  TYPES OF VIOLATIONS. 8
+4.  THE SEVERITY OF VIOLATIONS. 9
+5.  THE POTENTIAL FOR AND OCCURRENCES OF ACTUAL HARM, INCLUDING TO 10
+THE SOBER LIVING HOME'S STAFF OR RESIDENTS. 11
+6.  THREATS TO HEALTH AND SAFETY, INCLUDING TO THE SOBER LIVING 12
+HOME'S STAFF OR RESIDENTS. 13
+7.  THE NUMBER OF PERSONS AFFECTED BY THE VIOLATIONS. 14
+8.  THE NUMBER OF VIOLATIONS. 15
+9.  THE SIZE OF THE FACILITY. 16
+10.  THE LENGTH OF TIME THAT THE VIOLATIONS HAVE BEEN OCCURRING. 17
+G.  IF A LICENSED OR UNLICENSED SOBER LIVING HOME HAS A BUSINESS 18
+RELATIONSHIP WITH A PERSON OR ENTITY THAT IS FOUND TO BE ENGAGING IN 19
+FRAUDULENT, ABUSIVE OR MISLEADING HEALTH CARE-RELATED PRACTICES, THE SOBER 20
+LIVING HOME IS SUBJECT TO CIVIL PENALTIES PURSUANT TO THIS SECTION, 21
+INCLUDING LICENSE SUSPENSION OR REVOCATION.  EACH DAY A VIOLATION OCCURS 22
+CONSTITUTES A SEPARATE VIOLATION. 23
+H.  SUBJECT TO TITLE 41, CHAPTER 6, ARTICLE 10, EXCEPT AS PROVIDED 24
+IN SUBSECTION J OF THIS SECTION, THE DIRECTOR MAY DENY, REVOKE OR SUSPEND 25
+A SOBER LIVING HOME LICENSE IF ANY OWNER, OFFICER, AGENT OR EMPLOYEE OF 26
+THE SOBER LIVING HOME DOES ANY OF THE FOLLOWING: 27
+1.  VIOLATES THIS ARTICLE OR THE RULES ADOPTED PURSUANT TO THIS 28
+ARTICLE. 29
+2.  COMMITS A FELONY UNDER THE LAWS OF ANY STATE OR OF THE UNITED 30
+STATES ARISING OUT OF OR IN CONNECTION WITH THE OPERATION OF A SOBER 31
+LIVING HOME.  THE RECORD OF CONVICTION OR A COPY OF THE RECORD CERTIFIED 32
+BY THE CLERK OF THE COURT OR BY THE JUDGE WHO SENTENCED THE PERSON IS 33
+CONCLUSIVE EVIDENCE OF CONVICTION. 34
+3.  KNOWINGLY AIDS, ALLOWS OR ABETS THE SUBMISSION OF FALSE OR 35
+INACCURATE INFORMATION REQUIRED BY THIS ARTICLE OR THE RULES ADOPTED 36
+PURSUANT TO THIS ARTICLE. 37
+4.  VIOLATES THE REQUIREMENTS FOR LICENSURE OF THE SOBER LIVING HOME 38
+PURSUANT TO THIS ARTICLE. 39
+I.  IF A LICENSEE OR ANY OWNER, OFFICER, AGENT OR EMPLOYEE OF A 40
+SOBER LIVING HOME REFUSES TO ALLOW THE DEPARTMENT OR ITS EMPLOYEE OR AGENT 41
+TO INSPECT THE SOBER LIVING HOME'S PREMISES, THAT ACTION SHALL BE DEEMED 42
+REASONABLE CAUSE TO BELIEVE THAT A SUBSTANTIAL VIOLATION OF SUBSECTION H, 43
+PARAGRAPH 1 OF THIS SECTION EXISTS. 44
+
+S.B. 1308
+
+J.  IF THE DIRECTOR REASONABLY BELIEVES THAT A VIOLATION OF 1
+SUBSECTION H OF THIS SECTION HAS OCCURRED AND THAT THE LIFE OR SAFETY OF 2
+THE SOBER LIVING HOME'S RESIDENTS OR STAFF OR THE PUBLIC IS IMMEDIATELY 3
+THREATENED OR AFFECTED, ON WRITTEN NOTICE TO THE OWNER OR AGENT OF THE 4
+SOBER LIVING HOME, THE DIRECTOR MAY ORDER ONE OR MORE OF THE FOLLOWING 5
+INTERMEDIATE SANCTIONS UNTIL THE SOBER LIVING HOME IS IN SUBSTANTIAL 6
+COMPLIANCE WITH THIS ARTICLE AND THE RULES ADOPTED PURSUANT TO THIS 7
+ARTICLE: 8
+1.  THE IMMEDIATE RESTRICTION OF THE ACCEPTANCE AND REACCEPTANCE OF 9
+RESIDENTS TO THE SOBER LIVING HOME. 10
+2.  THE SELECTED TRANSFER OF RESIDENTS OUT OF THE SOBER LIVING HOME. 11
+3.  THE REDUCTION OF THE SOBER LIVING HOME'S CAPACITY. 12
+4.  THE TERMINATION OF ANY SPECIFIC SERVICE, POLICY, PROCEDURE OR 13
+PRACTICE OF THE SOBER LIVING HOME. 14
+K.  A SOBER LIVING HOME THAT IS SANCTIONED PURSUANT TO SUBSECTION J 15
+OF THIS SECTION SHALL NOTIFY THE DEPARTMENT IN WRITING WHEN THE SOBER 16
+LIVING HOME BELIEVES IT IS IN SUBSTANTIAL COMPLIANCE WITH THIS ARTICLE AND 17
+THE RULES ADOPTED PURSUANT TO THIS ARTICLE.  ON RECEIPT OF THIS 18
+NOTIFICATION THE DEPARTMENT SHALL CONDUCT AN INSPECTION.  IF THE 19
+DEPARTMENT DETERMINES THAT THE SOBER LIVING HOME IS IN SUBSTANTIAL 20
+COMPLIANCE, THE DIRECTOR SHALL IMMEDIATELY RESCIND THE SANCTION OR 21
+SANCTIONS.  IF THE DEPARTMENT DETERMINES THAT THE SOBER LIVING HOME IS NOT 22
+IN SUBSTANTIAL COMPLIANCE, THE SANCTION OR SANCTIONS SHALL REMAIN IN 23
+EFFECT.  AT LEAST FOURTEEN DAYS AFTER THE DATE OF THE INSPECTION, THE 24
+SOBER LIVING HOME MAY AGAIN NOTIFY THE DEPARTMENT THAT THE SOBER LIVING 25
+HOME IS IN SUBSTANTIAL COMPLIANCE AND THE DEPARTMENT SHALL CONDUCT ANOTHER 26
+INSPECTION.  IF THE DEPARTMENT DETERMINES ON THE REPEAT INSPECTION THAT 27
+THE SOBER LIVING HOME IS STILL NOT IN SUBSTANTIAL COMPLIANCE, THE SANCTION 28
+OR SANCTIONS SHALL REMAIN IN EFFECT.  THE SOBER LIVING HOME MAY NOTIFY THE 29
+DEPARTMENT OF SUBSTANTIAL COMPLIANCE NOT SOONER THAN THIRTY DAYS AFTER THE 30
+DATE OF THE LAST INSPECTION.  THE SOBER LIVING HOME SHALL MAKE ALL 31
+NOTIFICATIONS OF SUBSTANTIAL COMPLIANCE BY CERTIFIED MAIL.  THE DEPARTMENT 32
+SHALL CONDUCT ALL INSPECTIONS REQUIRED BY THIS SUBSECTION WITHIN FOURTEEN 33
+DAYS AFTER RECEIVING A NOTIFICATION OF SUBSTANTIAL COMPLIANCE.  IF THE 34
+DEPARTMENT DOES NOT CONDUCT AN INSPECTION WITHIN THIS TIME PERIOD, THE 35
+SANCTION OR SANCTIONS HAVE NO FURTHER EFFECT. 36
+L.  A LICENSEE THAT IS SUBJECT TO AN INTERMEDIATE SANCTION ORDERED 37
+BY THE DIRECTOR PURSUANT TO SUBSECTION J OF THIS SECTION MAY REQUEST A 38
+HEARING TO REVIEW THE DIRECTOR'S ACTION.  THE LICENSEE SHALL MAKE THIS 39
+REQUEST IN WRITING WITH THE OFFICE OF ADMINISTRATIVE HEARINGS WITHIN TEN 40
+DAYS AFTER RECEIVING NOTICE OF THE DIRECTOR'S ACTION.  THE OFFICE OF 41
+ADMINISTRATIVE HEARINGS SHALL CONDUCT AN ADMINISTRATIVE HEARING WITHIN 42
+SEVEN BUSINESS DAYS AFTER THE NOTICE OF APPEAL HAS BEEN FILED. 43
+
+S.B. 1308
+
+M.  IN ADDITION TO ANY OTHER REMEDIES PRESCRIBED IN THIS ARTICLE, 1
+THE DIRECTOR MAY ISSUE A CEASE AND DESIST ORDER AGAINST A SOBER LIVING 2
+HOME THAT DOES NOT HOLD A CURRENT OR VALID LICENSE OR THAT EXCEEDS THE 3
+SCOPE OF ACTIVITIES OR SERVICES AUTHORIZED BY A LICENSE ISSUED PURSUANT TO 4
+THIS ARTICLE.  THE ATTORNEY GENERAL OR A COUNTY ATTORNEY MAY BRING AN 5
+ACTION FOR AN INJUNCTION TO RESTRAIN THE VIOLATION OR TO ENJOIN THE FUTURE 6
+OPERATION OR MAINTENANCE OF THE SOBER LIVING HOME UNTIL THE SOBER LIVING 7
+HOME COMPLIES WITH THIS ARTICLE OR THE RULES ADOPTED PURSUANT TO THIS 8
+ARTICLE.  BEFORE ISSUING A CEASE AND DESIST ORDER OR BRINGING AN ACTION 9
+FOR AN INJUNCTION PURSUANT TO THIS SECTION, THE DEPARTMENT MAY ISSUE TO 10
+THE OWNER OR AGENT OF THE LICENSED OR UNLICENSED SOBER LIVING HOME A 11
+CERTIFIED LETTER THAT STATES THE FACTUAL BASIS FOR THE DEPARTMENT'S BELIEF 12
+THAT THE SOBER LIVING HOME IS OPERATING IN VIOLATION OF THIS ARTICLE OR 13
+THE RULES ADOPTED PURSUANT TO THIS ARTICLE.  THE DEPARTMENT MAY INCLUDE IN 14
+THE CERTIFIED LETTER A DESCRIPTION OF THE ENFORCEMENT OPTIONS AVAILABLE TO 15
+THE DEPARTMENT IF THE VIOLATION OR VIOLATIONS CONTINUE. 16
+N.  IF A POLITICAL SUBDIVISION OF THIS STATE REQUESTS AN UPDATE FROM 17
+THE DEPARTMENT ON THE STATUS OF THE INVESTIGATION OF A COMPLAINT FILED BY 18
+THE POLITICAL SUBDIVISION RELATING TO A SOBER LIVING HOME, THE DEPARTMENT 19
+SHALL NOTIFY THE POLITICAL SUBDIVISION OF THE STATUS WITHIN FIVE BUSINESS 20
+DAYS AFTER THE REQUEST.  IF REQUESTED BY THE POLITICAL SUBDIVISION, THE 21
+DEPARTMENT SHALL PROVIDE TO THE POLITICAL SUBDIVISION THE FINDINGS OF ITS 22
+INVESTIGATION, INCLUDING COPIES OF INVESTIGATIVE REPORTS WITHOUT PERSONAL 23
+IDENTIFYING INFORMATION OF THE SOBER LIVING HOME RESIDENTS. 24
+E.  O.  The department may contract with a third party to assist the 25
+department with licensure, INVESTIGATIONS and inspections, EXCEPT THAT THE 26
+DEPARTMENT SHALL NOT CONTRACT WITH ANY OWNER, OPERATOR, ADMINISTRATOR, 27
+ACCREDITING BODY OR ASSOCIATION OF SOBER LIVING HOMES.  THIRD-PARTY 28
+CONTRACTORS SHALL BE PAID FROM THE HEALTH SERVICES LICENSING FUND 29
+ESTABLISHED BY SECTION 36-414.  30
+Sec. 7.  Section 36-2064, Arizona Revised Statutes, is amended to 31
+read: 32
+36-2064.  Certified sober living homes; licensure; inspection 33
+waiver 34
+A.  Notwithstanding any other provision of this article,  A sober 35
+living home THAT IS LICENSED  in this state AND that is certified by a 36
+certifying organization may operate in this state and receive referrals 37
+pursuant to section 36-2065.  A sober living home certification is in lieu 38
+of licensure until the sober living home is licensed.  A certified sober 39
+living home shall apply to the department for licensure within ninety days 40
+after the department's initial licensure rules are final.  The department 41
+shall notify the certifying organization when the department's initial 42
+licensure rules are final. 43
+
+S.B. 1308
+
+B.  In lieu of an initial on-site licensure survey INSPECTION and 1
+any annual on-site survey INSPECTION, the department shall issue a license 2
+to a sober living home that submits an application prescribed by the 3
+department and that meets the following requirements: 4
+1.  Is currently certified as a sober living home by a certifying 5
+organization. 6
+2.  Meets all department licensure requirements. 7
+3.  DOES NOT RECEIVE ANY MONIES FROM THIS STATE OR THE FEDERAL 8
+GOVERNMENT. 9
+4.  HAS NOT BEEN SUBJECT TO AN ENFORCEMENT ACTION PURSUANT TO 10
+SECTION 36-2063 WITHIN THE PRECEDING YEAR. 11
+C.  THE DIRECTOR MAY ACCEPT PROOF THAT A SOBER LIVING HOME IS A 12
+CERTIFIED SOBER LIVING HOME IN LIEU OF ALL COMPLIANCE INSPECTIONS REQUIRED 13
+BY THIS ARTICLE IF THE DIRECTOR RECEIVES A COPY OF THE SOBER LIVING HOME'S 14
+CERTIFICATION REPORT FOR THE LICENSURE PERIOD AND THE SOBER LIVING HOME IS 15
+CERTIFIED BY A CERTIFYING ORGANIZATION.  IF THE CERTIFICATION REPORT IS 16
+NOT VALID FOR THE ENTIRE LICENSURE PERIOD, THE DEPARTMENT MAY CONDUCT A 17
+COMPLIANCE INSPECTION OF THE SOBER LIVING HOME DURING THE TIME PERIOD THE 18
+DEPARTMENT DOES NOT HAVE A VALID CERTIFICATION REPORT FOR THE SOBER LIVING 19
+HOME.  20
+Sec. 8.  Section 36-2065, Arizona Revised Statutes, is amended to 21
+read: 22
+36-2065.  Referrals; licensed sober living homes 23
+Beginning January 1, 2019: 24
+1.  A.  A state agency or a state-contracted vendor that directs 25
+substance abuse treatment shall refer a person only to a certified or 26
+licensed sober living home. 27
+2.  B.  Only a certified or licensed sober living home may be IS 28
+eligible for federal or state funding to deliver sober living home 29
+services in this state. 30
+3.  C.  Persons whose substance abuse treatment is funded with 31
+federal or state monies may be referred only to a certified or licensed 32
+sober living home. 33
+4.  D.  A state or county court shall give first consideration to a 34
+certified or  licensed sober living home when making residential 35
+recommendations for individuals under its supervision. 36
+5.  E.  A health care institution that provides substance abuse 37
+treatment and that is licensed by the department shall refer a patient or 38
+client only to a certified or licensed sober living home. 39
+6.  F.  A behavioral health provider OR A BEHAVIORAL HEALTH 40
+PROFESSIONAL who is licensed pursuant to title 32, chapter 33 shall refer 41
+a patient or client only to a certified or licensed sober living home.  42
+
+S.B. 1308
+
+Sec. 9.  Section 36-2066, Arizona Revised Statutes, is amended to 1
+read: 2
+36-2066.  Posting; confidential information; notification of 3
+local jurisdictions 4
+A.  The department shall post on its public website the name and 5
+telephone number of each certified and  licensed sober living home and 6
+shall update the list quarterly.  The department may SHALL not disclose 7
+the address of a certified or licensed sober living home, except THAT THE 8
+DEPARTMENT, ON REQUEST, SHALL DISCLOSE THE ADDRESS OF THE SOBER LIVING 9
+HOME to: 10
+1.  A local jurisdiction for zoning purposes. ,  11
+2.  Local law enforcement. and  12
+3.  Emergency personnel. 13
+4.  A THIRD-PARTY CONTRACTOR OF THE DEPARTMENT. 14
+B.  A sober living home's address is not a public record and is not 15
+subject to title 39, chapter 1, article 2.  THIS SECTION DOES NOT PROHIBIT 16
+A SOBER LIVING HOME FROM PUBLISHING OR OTHERWISE SELF-DISCLOSING ITS 17
+ADDRESS. 18
+C.  IF A LOCAL JURISDICTION PROVIDES ITS CONTACT INFORMATION  TO THE 19
+DEPARTMENT FOR NOTIFICATIONS RELATING TO SOBER LIVING HOMES, THE 20
+DEPARTMENT SHALL NOTIFY THE LOCAL JURISDICTION OF ALL INITIAL LICENSES 21
+ISSUED PURSUANT TO THIS ARTICLE IN THAT JURISDICTION IN THE PRECEDING 22
+MONTH.  THE DEPARTMENT IS NOT OBLIGATED TO PROVIDE THE NOTIFICATIONS UNDER 23
+THIS SUBSECTION TO A LOCAL JURISDICTION THAT DOES NOT PROVIDE THE LOCAL 24
+JURISDICTION'S CONTACT INFORMATION TO THE DEPARTMENT.  25
+Sec. 10.  Section 36-2067, Arizona Revised Statutes, is amended to 26
+read: 27
+36-2067.  Department; annual report 28
+A.  Beginning ON OR BEFORE January 2, 2020 and 31 OF each January 2 29
+thereafter YEAR, the department shall submit to the senate health and 30
+human services committee and the house of representatives health 31
+committee, or their successor committees, a report on licensed AND 32
+UNLICENSED sober living homes in this state that includes: 33
+1.  The number of licensed sober living homes in each city, town and 34
+county. 35
+2.  The number of sober living homes that are licensed each year. 36
+3.  The number of complaints against licensed sober living homes 37
+that RECEIVED BY the department investigates annually EACH YEAR. 38
+4.  THE NUMBER OF COMPLAINTS AGAINST LICENSED SOBER LIVING HOMES 39
+INVESTIGATED BY THE DEPARTMENT OR ITS THIRD-PARTY CONTRACTOR EACH YEAR. 40
+4.  5.  The number of enforcement actions TAKEN BY the department 41
+takes against licensed sober living homes annually EACH YEAR. 42
+6.  THE NUMBER OF COMPLAINTS AGAINST RESIDENCES, PLACES, DWELLING 43
+UNITS OR OTHER PREMISES SUSPECTED OF BEING UNLICENSED SOBER LIVING HOMES. 44
+
+S.B. 1308
+
+7.  THE NUMBER OF INVESTIGATIONS RESULTING FROM COMPLAINTS AGAINST 1
+UNLICENSED SOBER LIVING HOMES, INCLUDING HOW MANY OF THOSE INVESTIGATED 2
+MET THE LEGAL REQUIREMENTS FOR SOBER LIVING HOME LICENSURE AND HOW THE 3
+DEPARTMENT TOOK ACTION ON ITS FINDINGS. 4
+8.  THE NUMBER OF ENFORCEMENT ACTIONS TAKEN BY THE DEPARTMENT 5
+AGAINST UNLICENSED SOBER LIVING HOMES EACH YEAR. 6
+B.  The department shall provide a copy of the report  submitted 7
+pursuant to subsection A of this section to the secretary of state.  8
+Sec. 11.  Title 36, chapter 18, article 4, Arizona Revised Statutes, 9
+is amended by adding sections 36-2068 and 36-2069, to read: 10
+36-2068.  Legal action; licensure; change of ownership; 11
+definitions 12
+A.  THE DIRECTOR MAY CONTINUE TO PURSUE ANY COURT, ADMINISTRATIVE OR 13
+ENFORCEMENT ACTION AGAINST A LICENSEE EVEN IF THE SOBER LIVING HOME IS IN 14
+THE PROCESS OF BEING SOLD OR TRANSFERRED OR HAS CLOSED. 15
+B.  THE DEPARTMENT MAY REVOKE OR SUSPEND A SOBER LIVING HOME LICENSE 16
+OR DENY AN APPLICATION FOR A SOBER LIVING HOME LICENSE IF: 17
+1.  THE APPLICANT, THE LICENSEE OR A CONTROLLING PERSON HAS A SOBER 18
+LIVING HOME OR HEALTH CARE INSTITUTION LICENSE THAT IS IN AN ENFORCEMENT 19
+ACTION OR COURT ACTION RELATED TO THE HEALTH AND SAFETY OF THE RESIDENTS 20
+OR PATIENTS. 21
+2.  THE DEPARTMENT HAS DETERMINED FOR REASONS OTHER THAN THOSE 22
+SPECIFIED IN PARAGRAPH 1 OF THIS SUBSECTION THAT THE ISSUANCE OF A LICENSE 23
+IS LIKELY TO JEOPARDIZE RESIDENT SAFETY. 24
+3.  THE APPLICANT, THE LICENSEE OR A CONTROLLING PERSON HAS HAD IN 25
+ANY STATE OR JURISDICTION AN APPLICATION OR LICENSE TO OPERATE A SOBER 26
+LIVING HOME OR A HEALTH CARE INSTITUTION DENIED, SUSPENDED OR REVOKED, 27
+UNLESS THE DENIAL WAS BASED ON THE FAILURE TO COMPLETE THE LICENSING 28
+PROCESS OR TO PAY A REQUIRED LICENSING FEE WITHIN THE REQUIRED TIME FRAME. 29
+4.  THE APPLICANT, THE LICENSEE OR A CONTROLLING PERSON HAS HAD IN 30
+ANY STATE OR JURISDICTION A HEALTH PROFESSIONAL LICENSE OR CERTIFICATE 31
+DENIED, SUSPENDED OR REVOKED. 32
+5.  THE APPLICANT, THE LICENSEE OR A CONTROLLING PERSON PROVIDES 33
+FALSE OR MISLEADING INFORMATION TO THE DEPARTMENT. 34
+C.  THE DEPARTMENT MAY DENY THE APPROVAL OF A CHANGE IN OWNERSHIP OF 35
+A CURRENTLY LICENSED SOBER LIVING HOME IF THE DEPARTMENT DETERMINES THAT 36
+THE TRANSFER OF OWNERSHIP, WHETHER INVOLVING A DIRECT OWNER OR INDIRECT 37
+OWNER, MAY JEOPARDIZE RESIDENT SAFETY. 38
+D.  FOR THE PURPOSES OF THIS SECTION: 39
+1.  "CONTROLLING PERSON" MEANS A PERSON WHO, WITH RESPECT TO A 40
+BUSINESS ORGANIZATION: 41
+(a)  HAS THE POWER TO VOTE AT LEAST TEN PERCENT OF THE OUTSTANDING 42
+VOTING SECURITIES OF THE BUSINESS ORGANIZATION. 43
+
+S.B. 1308
+
+(b)  IF THE BUSINESS ORGANIZATION IS A PARTNERSHIP, IS A GENERAL 1
+PARTNER OR IS A LIMITED PARTNER WHO HOLDS AT LEAST TEN PERCENT OF THE 2
+VOTING RIGHTS OF THE PARTNERSHIP. 3
+(c)  IF THE BUSINESS ORGANIZATION IS A CORPORATION, ASSOCIATION OR 4
+LIMITED LIABILITY COMPANY, IS THE PRESIDENT, THE CHIEF EXECUTIVE OFFICER, 5
+THE INCORPORATOR, AN AGENT OR ANY PERSON WHO OWNS OR CONTROLS AT LEAST TEN 6
+PERCENT OF THE VOTING SECURITIES. 7
+(d)  HOLDS A BENEFICIAL INTEREST IN TEN PERCENT OR MORE OF THE 8
+LIABILITIES OF THE BUSINESS ORGANIZATION. 9
+2.  "DIRECT OWNER" MEANS A PERSON THAT HAS AN OWNERSHIP OR CONTROL 10
+INTEREST IN THE SOBER LIVING HOME TOTALING FIFTY-ONE PERCENT OR MORE. 11
+3.  "INDIRECT OWNER": 12
+(a)  MEANS A PERSON THAT HAS AN OWNERSHIP OR CONTROL INTEREST IN A 13
+DIRECT OWNER TOTALING FIFTY-ONE PERCENT OR MORE. 14
+(b)  INCLUDES AN OWNERSHIP OR CONTROL INTEREST IN AN INDIRECT OWNER 15
+TOTALING FIFTY-ONE PERCENT OR MORE AND A COMBINATION OF DIRECT OWNERSHIP 16
+AND INDIRECT OWNERSHIP OR CONTROL INTERESTS TOTALING FIFTY-ONE PERCENT OR 17
+MORE IN THE SOBER LIVING HOME.  18
+36-2069.  Fingerprinting requirements; definitions 19
+A.  EXCEPT AS PROVIDED IN SUBSECTION E OR F OF THIS SECTION, AS A 20
+CONDITION OF LICENSURE OR CONTINUED LICENSURE OF A SOBER LIVING HOME THAT 21
+RECEIVES REFERRALS PURSUANT TO SECTION 36-2065, SUBSECTION A OR C, THE 22
+LICENSEE AND EACH PAID STAFF MEMBER OF A SOBER LIVING HOME SHALL HAVE A 23
+VALID FINGERPRINT CLEARANCE CARD THAT IS ISSUED PURSUANT TO TITLE 41, 24
+CHAPTER 12, ARTICLE 3.1 OR SHALL APPLY FOR A FINGERPRINT CLEARANCE CARD 25
+WITHIN TWENTY WORKING DAYS AFTER BEGINNING EMPLOYMENT OR CONTRACTED WORK. 26
+B.  A LICENSEE SHALL MAKE A DOCUMENTED, GOOD FAITH EFFORT TO VERIFY 27
+THE CURRENT STATUS OF EACH PAID STAFF MEMBER'S FINGERPRINT CLEARANCE CARD. 28
+C.  THE LICENSEE OR THE PAID STAFF MEMBER, OR THE LICENSEE ON BEHALF 29
+OF THE PAID STAFF MEMBER, SHALL SUBMIT A COMPLETED APPLICATION THAT IS 30
+PROVIDED BY THE DEPARTMENT OF PUBLIC SAFETY WITHIN TWENTY DAYS AFTER THE 31
+DATE THE PERSON BEGINS EMPLOYMENT OR CONTRACTED WORK. 32
+D.  EXCEPT AS PROVIDED IN SUBSECTION E OR F OF THIS SECTION, A SOBER 33
+LIVING HOME SHALL NOT ALLOW A PAID STAFF MEMBER TO CONTINUE EMPLOYMENT OR 34
+CONTRACTED WORK IF THE PERSON HAS BEEN DENIED A FINGERPRINT CLEARANCE CARD 35
+PURSUANT TO TITLE 41, CHAPTER 12, ARTICLE 3.1 OR HAS HAD A FINGERPRINT 36
+CLEARANCE CARD SUSPENDED OR REVOKED. 37
+E.  THE LICENSEE OR THE PAID STAFF MEMBER OF A SOBER LIVING HOME WHO 38
+IS ELIGIBLE PURSUANT TO SECTION 41-1758.07, SUBSECTION C TO PETITION THE 39
+BOARD OF FINGERPRINTING FOR A GOOD CAUSE EXCEPTION AND WHO PROVIDES 40
+DOCUMENTATION OF HAVING APPLIED FOR A GOOD CAUSE EXCEPTION PURSUANT TO 41
+SECTION 41-619.55 BUT WHO HAS NOT YET RECEIVED A DECISION IS EXEMPT FROM 42
+THE FINGERPRINTING REQUIREMENTS OF THIS SECTION UNTIL A DECISION IS MADE. 43
+
+S.B. 1308
+
+F.  A SOBER LIVING HOME MAY EMPLOY OR CONTINUE TO EMPLOY A PAID 1
+STAFF MEMBER WHO IS DENIED A FINGERPRINT CLEARANCE CARD IF THE PAID STAFF 2
+MEMBER DOES BOTH OF THE FOLLOWING: 3
+1.  SUCCESSFULLY COMPLETES TREATMENT FOR SUBSTANCE USE OR, IF 4
+APPLICABLE, RECIDIVISM REDUCTION AS PRESCRIBED BY RULE. 5
+2.  PASSES A BACKGROUND AND SCREENING EVALUATION CONDUCTED BY THE 6
+SOBER LIVING HOME THAT DEMONSTRATES THAT THE INDIVIDUAL IS NOT A THREAT TO 7
+THE HEALTH OR SAFETY OF THE RESIDENTS OF THE SOBER LIVING HOME.  A 8
+BACKGROUND AND SCREENING EVALUATION INCLUDES PRIOR EMPLOYMENT OR PERSONAL 9
+REFERENCE CHECKS. 10
+G.  FOR THE PURPOSES OF THIS SECTION: 11
+1.  "LICENSEE" MEANS THE INDIVIDUAL OR BUSINESS ORGANIZATION TO 12
+WHICH THE DEPARTMENT HAS ISSUED A LICENSE TO OPERATE A SOBER LIVING HOME. 13
+2.  "MONETARY COMPENSATION" MEANS SALARY OR WAGES. 14
+3.  "PAID STAFF MEMBER": 15
+(a)  MEANS AN EMPLOYEE WHO PROVIDES MONITORING, SUPERVISION OR 16
+ASSISTANCE OR OTHER SERVICES TO RESIDENTS AT A SOBER LIVING HOME AND WHO 17
+RECEIVES MONETARY COMPENSATION FROM THE SOBER LIVING HOME. 18
+(b)  INCLUDES A PERSON WHO PROVIDES JANITORIAL, MAINTENANCE, 19
+HOUSEKEEPING OR TRANSPORTATION SERVICES, WHETHER AS A CONTRACTOR OR 20
+EMPLOYEE OF THE SOBER LIVING HOME. 21
+(c)  DOES NOT INCLUDE A RESIDENT OF THE SOBER LIVING HOME UNLESS THE 22
+RESIDENT RECEIVES MONETARY COMPENSATION TO PROVIDE MONITORING, SUPERVISION 23
+OR ASSISTANCE OR OTHER SERVICES TO THE RESIDENTS OF THE SOBER LIVING HOME.  24
+Sec. 12.  Section 41-619.51, Arizona Revised Statutes, is amended to 25
+read: 26
+41-619.51.  Definitions 27
+In this article, unless the context otherwise requires: 28
+1.  "Agency" means the supreme court, the department of economic 29
+security, the department of child safety, the department of education, the 30
+department of health services, the department of juvenile corrections, the 31
+department of emergency and military affairs, the department of public 32
+safety, the department of transportation, the state real estate 33
+department, the department of insurance and financial institutions, the 34
+Arizona game and fish department, the Arizona department of agriculture, 35
+the board of examiners of nursing care institution administrators and 36
+assisted living facility managers, the state board of dental examiners, 37
+the Arizona state board of pharmacy, the board of physical therapy, the 38
+state board of psychologist examiners, the board of athletic training, the 39
+board of occupational therapy examiners, the state board of podiatry 40
+examiners, the acupuncture board of examiners , the state board of 41
+technical registration, or the board of massage therapy or the Arizona 42
+department of housing. 43
+2.  "Board" means the board of fingerprinting. 44
+
+S.B. 1308
+
+3.  "Central registry exception" means notification to the 1
+department of economic security, the department of child safety or the 2
+department of health services, as appropriate, pursuant to section 3
+41-619.57 that the person is not disqualified because of a central 4
+registry check conducted pursuant to section 8-804. 5
+4.  "Expedited review" means an examination, in accordance with 6
+board rule, of the documents an applicant submits by the board or its 7
+hearing officer without the applicant being present. 8
+5.  "Good cause exception" means the issuance of a fingerprint 9
+clearance card to an employee pursuant to section 41-619.55. 10
+6.  "Person" means a person who is required to be fingerprinted 11
+pursuant to this article or who is subject to a central registry check and 12
+any of the following: 13
+(a)  Section 3-314. 14
+(b)  Section 8-105. 15
+(c)  Section 8-322. 16
+(d)  Section 8-463. 17
+(e)  Section 8-509. 18
+(f)  Section 8-802. 19
+(g)  Section 8-804. 20
+(h)  Section 15-183. 21
+(i)  Section 15-503. 22
+(j)  Section 15-512. 23
+(k)  Section 15-534. 24
+(l)  Section 15-763.01. 25
+(m)  Section 15-782.02. 26
+(n)  Section 15-1330. 27
+(o)  Section 15-1881. 28
+(p)  Section 17-215. 29
+(q)  Section 28-3228. 30
+(r)  Section 28-3413. 31
+(s)  Section 32-122.02. 32
+(t)  Section 32-122.05. 33
+(u)  Section 32-122.06. 34
+(v)  Section 32-823. 35
+(w)  Section 32-1232. 36
+(x)  Section 32-1276.01. 37
+(y)  Section 32-1284. 38
+(z)  Section 32-1297.01. 39
+(aa)  Section 32-1904. 40
+(bb)  Section 32-1941. 41
+(cc)  Section 32-1982. 42
+(dd)  Section 32-2022. 43
+(ee)  Section 32-2063. 44
+(ff)  Section 32-2108.01. 45
+
+S.B. 1308
+
+(gg)  Section 32-2123. 1
+(hh)  Section 32-2371. 2
+(ii)  Section 32-3430. 3
+(jj)  Section 32-3620. 4
+(kk)  Section 32-3668. 5
+(ll)  Section 32-3669. 6
+(mm)  Section 32-3922. 7
+(nn)  Section 32-3924. 8
+(oo)  Section 32-4222. 9
+(pp)  Section 32-4128. 10
+(qq)  Section 36-113. 11
+(rr)  Section 36-207. 12
+(ss)  Section 36-411. 13
+(tt)  Section 36-425.03. 14
+(uu)  Section 36-446.04. 15
+(vv)  Section 36-594.01. 16
+(ww)  Section 36-594.02. 17
+(xx)  Section 36-766.01. 18
+(yy)  Section 36-882. 19
+(zz)  Section 36-883.02. 20
+(aaa)  Section 36-897.01. 21
+(bbb)  Section 36-897.03. 22
+(ccc)  SECTION 36-2069. 23
+(ccc)  (ddd)  Section 36-3008. 24
+(ddd)  (eee)  Section 41-619.53. 25
+(eee)  (fff)  Section 41-1964. 26
+(fff)  (ggg)  Section 41-1967.01. 27
+(ggg)  (hhh)  Section 41-1968. 28
+(hhh)  (iii)  Section 41-1969. 29
+(iii)  (jjj)  Section 41-2814. 30
+(jjj)  (kkk)  Section 41-4025. 31
+(kkk)  (lll)  Section 46-141, subsection A or B. 32
+(lll)  (mmm)  Section 46-321. 33
+Sec. 13.  Section 41-1758, Arizona Revised Statutes, is amended to 34
+read: 35
+41-1758.  Definitions 36
+In this article, unless the context otherwise requires: 37
+1.  "Agency" means the supreme court, the department of economic 38
+security, the department of child safety, the department of education, the 39
+department of health services, the department of juvenile corrections, the 40
+department of emergency and military affairs, the department of public 41
+safety, the department of transportation, the state real estate 42
+department, the department of insurance and financial institutions, the 43
+board of fingerprinting, the Arizona game and fish department, the Arizona 44
+department of agriculture, the board of examiners of nursing care 45
+
+S.B. 1308
+
+institution administrators and assisted living facility managers, the 1
+state board of dental examiners, the Arizona state board of pharmacy, the 2
+board of physical therapy, the state board of psychologist examiners, the 3
+board of athletic training, the board of occupational therapy examiners, 4
+the state board of podiatry examiners, the acupuncture board of examiners, 5
+the state board of technical registration, the board of massage therapy or 6
+the Arizona department of housing. 7
+2.  "Division" means the fingerprinting division in the department 8
+of public safety. 9
+3.  "Electronic or internet-based fingerprinting services" means a 10
+secure system for digitizing applicant fingerprints and transmitting the 11
+applicant data and fingerprints of a person or entity submitting 12
+fingerprints to the department of public safety for any authorized purpose 13
+under this title.  For the purposes of this paragraph, "secure system" 14
+means a system that complies with the information technology security 15
+policy approved by the department of public safety. 16
+4.  "Good cause exception" means the issuance of a fingerprint 17
+clearance card to an applicant pursuant to section 41-619.55. 18
+5.  "Person" means a person who is required to be fingerprinted 19
+pursuant to any of the following: 20
+(a)  Section 3-314. 21
+(b)  Section 8-105. 22
+(c)  Section 8-322. 23
+(d)  Section 8-463. 24
+(e)  Section 8-509. 25
+(f)  Section 8-802. 26
+(g)  Section 15-183. 27
+(h)  Section 15-503. 28
+(i)  Section 15-512. 29
+(j)  Section 15-534. 30
+(k)  Section 15-763.01. 31
+(l)  Section 15-782.02. 32
+(m)  Section 15-1330. 33
+(n)  Section 15-1881. 34
+(o)  Section 17-215. 35
+(p)  Section 28-3228. 36
+(q)  Section 28-3413. 37
+(r)  Section 32-122.02. 38
+(s)  Section 32-122.05. 39
+(t)  Section 32-122.06. 40
+(u)  Section 32-823. 41
+(v)  Section 32-1232. 42
+(w)  Section 32-1276.01. 43
+(x)  Section 32-1284. 44
+(y)  Section 32-1297.01. 45
+
+S.B. 1308
+
+(z)  Section 32-1904. 1
+(aa)  Section 32-1941. 2
+(bb)  Section 32-1982. 3
+(cc)  Section 32-2022. 4
+(dd)  Section 32-2063. 5
+(ee)  Section 32-2108.01. 6
+(ff)  Section 32-2123. 7
+(gg)  Section 32-2371. 8
+(hh)  Section 32-3430. 9
+(ii)  Section 32-3620. 10
+(jj)  Section 32-3668. 11
+(kk)  Section 32-3669. 12
+(ll)  Section 32-3922. 13
+(mm)  Section 32-3924. 14
+(nn)  Section 32-4128. 15
+(oo)  Section 32-4222. 16
+(pp)  Section 36-113. 17
+(qq)  Section 36-207. 18
+(rr)  Section 36-411. 19
+(ss)  Section 36-425.03. 20
+(tt)  Section 36-446.04. 21
+(uu)  Section 36-594.01. 22
+(vv)  Section 36-594.02. 23
+(ww)  Section 36-766.01. 24
+(xx)  Section 36-882. 25
+(yy)  Section 36-883.02. 26
+(zz)  Section 36-897.01. 27
+(aaa)  Section 36-897.03. 28
+(bbb)  SECTION 36-2069. 29
+(bbb)  (ccc)  Section 36-3008. 30
+(ccc)  (ddd)  Section 41-619.52. 31
+(ddd)  (eee)  Section 41-619.53. 32
+(eee)  (fff)  Section 41-1964. 33
+(fff)  (ggg)  Section 41-1967.01. 34
+(ggg)  (hhh)  Section 41-1968. 35
+(hhh)  (iii)  Section 41-1969. 36
+(iii)  (jjj)  Section 41-2814. 37
+(jjj)  (kkk)  Section 41-4025. 38
+(kkk)  (lll)  Section 46-141, subsection A or B. 39
+(lll)  (mmm)  Section 46-321. 40
+6.  "Rap back services" has the same meaning prescribed in section 41
+41-1750. 42
+7.  "Vulnerable adult" has the same meaning prescribed in section 43
+13-3623.  44
+
+S.B. 1308
+
+Sec. 14.  Section 41-1758.01, Arizona Revised Statutes, is amended 1
+to read: 2
+41-1758.01.  Fingerprinting division; powers and duties 3
+A.  The fingerprinting division is established in the department of 4
+public safety and shall: 5
+1.  Conduct fingerprint background checks for persons and applicants 6
+who are seeking licenses from state agencies, employment with licensees, 7
+contract providers and state agencies or employment or educational 8
+opportunities with agencies that require fingerprint background checks 9
+pursuant to sections 3-314, 8-105, 8-322, 8-463, 8-509, 8-802, 15-183, 10
+15-503, 15-512, 15-534, 15-763.01, 15-782.02, 15-1330, 15-1881, 17-215, 11
+28-3228, 28-3413, 32-122.02, 32-122.05, 32-122.06, 32-823, 32-1232, 12
+32-1276.01, 32-1284, 32-1297.01, 32-1904, 32-1941, 32-1982, 32-2022, 13
+32-2063, 32-2108.01, 32-2123, 32-2371, 32-3430, 32-3620, 32-3668, 32-3669,  14
+32-3922, 32-3924, 32-4128, 32-4222, 36-113, 36-207, 36-411, 36-425.03, 15
+36-446.04, 36-594.01, 36-594.02, 36-766.01, 36-882, 36-883.02, 36-897.01, 16
+36-897.03, 36-2069, 36-3008, 41-619.52, 41-619.53, 41-1964, 41-1967.01, 17
+41-1968, 41-1969, 41-2814,  AND 41-4025, section 46-141, subsection A or B 18
+and section 46-321. 19
+2.  Issue fingerprint clearance cards.  On issuance, a fingerprint 20
+clearance card becomes the personal property of the cardholder and the 21
+cardholder shall retain possession of the fingerprint clearance card. 22
+3.  On submission of an application for a fingerprint clearance 23
+card, collect the fees established by the board of fingerprinting pursuant 24
+to section 41-619.53 and deposit, pursuant to sections 35-146 and 35-147, 25
+the monies collected in the board of fingerprinting fund. 26
+4.  Inform in writing each person who submits fingerprints for a 27
+fingerprint background check of the right to petition the board of 28
+fingerprinting for a good cause exception pursuant to section 41-1758.03, 29
+41-1758.04 or 41-1758.07. 30
+5.  If after conducting a state and federal criminal history records 31
+check the division determines that it is not authorized to issue a 32
+fingerprint clearance card to a person, inform the person in writing that 33
+the division is not authorized to issue a fingerprint clearance card.  The 34
+notice shall include the criminal history information on which the denial 35
+was based.  This criminal history information is subject to dissemination 36
+restrictions pursuant to section 41-1750 and Public Law 92-544. 37
+6.  Notify the person in writing if the division suspends, revokes 38
+or places a driving restriction notation on a fingerprint clearance card 39
+pursuant to section 41-1758.04.  The notice shall include the criminal 40
+history information on which the suspension, revocation or placement of 41
+the driving restriction notation was based.  This criminal history 42
+information is subject to dissemination restrictions pursuant to section 43
+41-1750 and Public Law 92-544. 44
+7.  Administer and enforce this article. 45
+
+S.B. 1308
+
+B.  The fingerprinting division may contract for electronic or 1
+internet-based fingerprinting services through an entity or entities for 2
+the acquisition and transmission of applicant fingerprint and data 3
+submissions to the department, including identity verified fingerprints 4
+pursuant to section 15-106.  The entity or entities contracted by the 5
+department of public safety may charge the applicant a fee for services 6
+provided pursuant to this article.  The entity or entities contracted by 7
+the department of public safety shall comply with: 8
+1.  All information privacy and security measures and submission 9
+standards established by the department of public safety. 10
+2.  The information technology security policy approved by the 11
+department of public safety. 12
+Sec. 15.  Effective date 13
+Section 36-2069, Arizona Revised Statutes, as added by this act, is 14
+effective six months after the effective date of this act. 15
+
+APPROVED BY THE GOVERNOR APRIL 18, 2025.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 21, 2025.
