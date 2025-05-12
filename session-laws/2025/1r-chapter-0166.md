@@ -1,0 +1,162 @@
+# 2025 Ariz. Sess. Laws, 1R, ch. 166 (HB2179): marijuana; advertising; restrictions
+
+Senate Engrossed House Bill
+
+marijuana; advertising; restrictions
+
+State of Arizona
+House of Representatives
+Fifty-seventh Legislature
+First Regular Session
+2025
+
+CHAPTER 166
+
+HOUSE BILL 2179
+
+AN ACT
+
+AMENDING SECTION 36-2859, ARIZONA REVISED STATUTES; RELATING TO MARIJUANA.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2179
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Subject to the requirements of article IV, part 1, 2
+section 1, Constitution of Arizona, section 36-2859, Arizona Revised 3
+Statutes, is amended to read: 4
+36-2859.  Advertising; restrictions; warning; enforcement; 5
+civil penalty; exception 6
+A.  A MARIJUANA ESTABLISHMENT OR NONPROFIT MEDICAL MARIJUANA 7
+DISPENSARY MAY ADVERTISE OR AUTHORIZE ADVERTISING FOR MARIJUANA OR 8
+MARIJUANA PRODUCTS IN ACCORDANCE WITH RESTRICTIONS IMPOSED BY THIS 9
+SECTION. 10
+B.  AN INDIVIDUAL OR ENTITY THAT SELLS MARIJUANA PARAPHERNALIA MAY 11
+ADVERTISE OR AUTHORIZE ADVERTISING FOR MARIJUANA PARAPHERNALIA IN 12
+ACCORDANCE WITH RESTRICTIONS IMPOSED BY THIS SECTION. 13
+A.  C.  A marijuana establishment, or A nonprofit medical marijuana 14
+dispensary OR AN INDIVIDUAL OR ENTITY THAT SELLS MARIJUANA PARAPHERNALIA  15
+may engage in advertising BUT MAY NOT DO ANY OF THE FOLLOWING: 16
+1.  ADVERTISE MARIJUANA OR MARIJUANA PRODUCTS, INCLUDING MARIJUANA 17
+PARAPHERNALIA, TO INDIVIDUALS WHO ARE UNDER TWENTY-ONE YEARS OF AGE, 18
+INCLUDING ADVERTISING: 19
+(a)  WITH NAMES THAT RESEMBLE OR IMITATE FOOD OR DRINK BRANDS THAT 20
+ARE MARKETED TO CHILDREN. 21
+(b)  WITH IMAGES OR LIKENESSES OF TOYS, CARTOONS OR ANIMATED OR 22
+FICTIONAL CHARACTERS, INCLUDING SANTA CLAUS, THAT ARE DESIGNED TO APPEAL 23
+TO OR ENCOURAGE INDIVIDUALS WHO ARE UNDER TWENTY-ONE YEARS OF AGE TO 24
+CONSUME MARIJUANA OR MARIJUANA PRODUCTS. 25
+(c)  WITH IMAGES OR VISUAL REPRESENTATIONS OF THE CONSUMPTION OF 26
+MARIJUANA OR MARIJUANA PRODUCTS. 27
+(d)  WITH THE POTENCY OR TETRAHYDROCANNABINOL LEVELS OF THE 28
+MARIJUANA OR MARIJUANA PRODUCT. 29
+(e)  IN A MEDIUM THAT SPECIFICALLY APPEALS TO INDIVIDUALS WHO ARE 30
+UNDER TWENTY-ONE YEARS OF AGE SUCH THAT THE ADVERTISING HAS A SPECIAL 31
+ATTRACTIVENESS TO INDIVIDUALS WHO ARE UNDER TWENTY-ONE YEARS OF AGE BEYOND 32
+GENERAL ATTRACTIVENESS FOR INDIVIDUALS WHO ARE AT LEAST TWENTY-ONE YEARS 33
+OF AGE. 34
+2.  ADVERTISE AT, ON OR WITHIN PUBLIC AIRPORTS, PUBLIC 35
+TRANSPORTATION SHELTERS, PUBLIC BUSES, PUBLIC TRAINS, PUBLIC SHUTTLES OR 36
+PUBLIC TRAMS. 37
+3.  ADVERTISE ELECTRONICALLY, VIA SOCIAL MEDIA OR ON A WEBSITE, 38
+UNLESS AT LEAST 73.6 PERCENT OF THE AUDIENCE IS EXPECTED TO BE AT LEAST 39
+TWENTY-ONE YEARS OF AGE. 40
+4.  ADVERTISE ANY HEALTH-RELATED STATEMENT OR STATEMENT REGARDING 41
+THE EFFECTS OF MARIJUANA CONSUMPTION ON HEALTH THAT IS KNOWN TO BE UNTRUE. 42
+5.  SPONSOR ANY SPORTING EVENT  UNLESS AT LEAST 73.6 PERCENT OF THE 43
+AUDIENCE IS EXPECTED TO BE AT LEAST TWENTY-ONE YEARS OF AGE OR THE 44
+SPONSORED ORGANIZATION PROVIDES WRITTEN APPROVAL.  ANY SPONSORSHIP 45
+
+H.B. 2179
+
+ACKNOWLEDGEMENT SHALL BE IN ACCORDANCE WITH RESTRICTIONS IMPOSED BY THIS 1
+SECTION. 2
+D.  ALL ADVERTISING PURSUANT TO THIS SECTION  MUST CONTAIN THE 3
+FOLLOWING CONSPICUOUS AND LEGIBLE WARNING:  "DO NOT USE MARIJUANA IF YOU 4
+ARE UNDER TWENTY-ONE YEARS OF AGE OR PREGNANT.  KEEP MARIJUANA OUT OF 5
+REACH OF CHILDREN."  ALL PRINTED WARNINGS MUST OCCUPY AT LEAST TEN PERCENT 6
+OF THE ADVERTISING AREA AND MUST BE IN BLACK FONT ON A WHITE BACKGROUND, 7
+EXCEPT THAT BILLBOARD ADVERTISEMENT WARNINGS SHALL BE IN A TYPE SIZE THAT 8
+IS AT LEAST TEN PERCENT OF THE LARGEST TYPE USED IN THE ADVERTISEMENT. 9
+E.  A BILLBOARD ADVERTISEMENT UNDER THIS SECTION IS PROHIBITED 10
+WITHIN ONE THOUSAND RADIAL FEET OF ANY CHILD CARE CENTER, CHURCH, 11
+SUBSTANCE ABUSE RECOVERY FACILITY, PUBLIC PARK, PUBLIC PLAYGROUND OR 12
+PUBLIC OR PRIVATE SCHOOL THAT PROVIDES INSTRUCTION TO STUDENTS IN 13
+PRESCHOOL OR KINDERGARTEN PROGRAMS OR ANY OF GRADES ONE THROUGH 14
+TWELVE.  AN INDIVIDUAL OR ENTITY THAT VIOLATES THIS SUBSECTION, ON 15
+NOTIFICATION BY THE ATTORNEY GENERAL'S OFFICE, HAS THIRTY DAYS TO COMPLY 16
+WITH THESE REQUIREMENTS.  FOR CIRCUMSTANCES BEYOND THE CONTROL OF THE 17
+BILLBOARD OPERATOR THAT MAY PREVENT REMOVAL WITHIN THE PRESCRIBED TIME 18
+FRAME, THE ADVERTISEMENT MUST BE REMOVED AS SOON AS SAFELY AND LEGALLY 19
+PRACTICABLE.  AN INDIVIDUAL OR ENTITY THAT DOES NOT COMPLY WITH THIS 20
+SUBSECTION IS SUBJECT TO THE CIVIL PENALTIES AND DISCIPLINARY ACTION 21
+PRESCRIBED IN THIS SECTION. 22
+B.  F.  An advertising platform may host advertising only if all of 23
+the following apply: 24
+1.  The advertising is authorized by a marijuana establishment or 25
+nonprofit medical marijuana dispensary. 26
+2.  The advertising accurately and legibly identifies the marijuana 27
+establishment or nonprofit medical marijuana dispensary responsible for 28
+the content of the advertising by name and license number or registration 29
+number. 30
+3.  THE ADVERTISING CONTAINS A PRINTED WARNING THAT COMPLIES WITH 31
+SUBSECTION D OF THIS SECTION. 32
+C.  G.  Any advertising under this chapter involving direct, 33
+individualized communication or dialogue shall use a method of age 34
+affirmation to verify that the recipient is AT LEAST twenty-one years of 35
+age or older before engaging in that communication or dialogue.  For the 36
+purposes of this subsection, that method of age affirmation may include 37
+user confirmation, birth date disclosure or other similar registration 38
+methods. 39
+D.  H.  It is unlawful for an individual or entity other than a 40
+marijuana establishment or dual licensee to do any of the following in a 41
+manner that is not authorized by this chapter or rules adopted by the 42
+department pursuant to this chapter: 43
+1.  Facilitate the delivery of marijuana or marijuana products. 44
+
+H.B. 2179
+
+2.  Solicit or accept orders for marijuana or marijuana products or 1
+operate a platform that solicits or accepts orders for marijuana or 2
+marijuana products. 3
+3.  Operate a listing service related to the sale or delivery of 4
+marijuana or marijuana products. 5
+I.  A MARIJUANA ESTABLISHMENT, A NONPROFIT MEDICAL MARIJUANA 6
+DISPENSARY OR AN INDIVIDUAL OR ENTITY THAT SELLS MARIJUANA PARAPHERNALIA 7
+AND THAT VIOLATES THIS SECTION, ON NOTIFICATION BY THE DEPARTMENT OR 8
+ATTORNEY GENERAL'S OFFICE, HAS FOURTEEN DAYS TO COMPLY WITH THE 9
+REQUIREMENTS OF THIS SECTION. 10
+E.  J.  A marijuana establishment that violates IS FOUND TO BE IN 11
+VIOLATION OF  this section BY THE ATTORNEY GENERAL  is subject to 12
+disciplinary action by the department pursuant to section 36-2854, 13
+subsection B.  A nonprofit medical marijuana dispensary that violates IS 14
+FOUND TO BE IN VIOLATION OF  this section BY THE ATTORNEY GENERAL  is 15
+subject to disciplinary action by the department pursuant to section 16
+36-2816. 17
+F.  K.  In addition to any other penalty imposed by law, an 18
+individual or entity other than a marijuana establishment or nonprofit 19
+medical marijuana dispensary that advertises marijuana or marijuana 20
+products, INCLUDING MARIJUANA PARAPHERNALIA, in violation of this section 21
+or otherwise violates this section shall pay a civil penalty of $20,000 22
+per violation to the smart and safe Arizona fund established by section 23
+36-2856. 24
+L.  This subsection may SECTION SHALL be enforced by the attorney 25
+general. 26
+M.  FOR THE PURPOSES OF THIS SECTION, ADVERTISING DOES NOT INCLUDE A 27
+COMMUNICATION OF A MARIJUANA ESTABLISHMENT OR NONPROFIT MEDICAL MARIJUANA 28
+DISPENSARY THAT IS TARGETED ONLY TO THE ESTABLISHED CUSTOMER BASE OR THAT 29
+IS REQUESTED BY A CUSTOMER OR POTENTIAL CUSTOMER PURSUANT TO AN OPT-IN 30
+WITH AN AGE AFFIRMATION.  31
+Sec. 2.  Effective date 32
+Section 36-2859, Arizona Revised Statutes, as amended by this act, 33
+is effective from and after June 30, 2026. 34
+Sec. 3.  Requirements for enactment; three-fourths vote 35
+Pursuant to article IV, part 1, section 1, Constitution of Arizona, 36
+section 36-2859, Arizona Revised Statutes, as amended by this act, is 37
+effective only on the affirmative vote of at least three-fourths of the 38
+members of each house of the legislature. 39
+
+APPROVED BY THE GOVERNOR MAY 12, 2025.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE MAY 12, 2025.
