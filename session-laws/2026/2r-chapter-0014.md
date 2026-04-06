@@ -1,0 +1,51 @@
+# 2026 Ariz. Sess. Laws, 2R, ch. 14 (SB1247): assisted living centers; occupants
+
+Senate Engrossed
+
+assisted living centers; occupants
+(now:  assisted living; occupants)
+
+State of Arizona
+Senate
+Fifty-seventh Legislature
+Second Regular Session
+2026
+
+CHAPTER 14
+
+SENATE BILL 1247
+
+AN ACT
+
+AMENDING TITLE 36, CHAPTER 4, ARTICLE 1, ARIZONA REVISED STATUTES, BY
+ADDING SECTION 36-407.04; RELATING TO HEALTH CARE INSTITUTIONS.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1247
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 36, chapter 4, article 1, Arizona Revised 2
+Statutes, is amended by adding section 36-407.04, to read: 3
+36-407.04.  Assisted living centers; assisted living homes; 4
+occupants; prohibitions 5
+NOTWITHSTANDING SECTION 36-407, SUBSECTION A AND IF ALLOWED BY AN 6
+ASSISTED LIVING CENTER OR AN ASSISTED LIVING HOME, AN INDIVIDUAL WHO DOES 7
+NOT RECEIVE SUPERVISORY CARE SERVICES, PERSONAL CARE SERVICES OR DIRECTED 8
+CARE SERVICES MAY LIVE WITH A RESIDENT IN THE ASSISTED LIVING CENTER OR 9
+ASSISTED LIVING HOME IN THE RESIDENT'S UNIT OR MAY LIVE IN ANY OTHER UNIT 10
+WITHIN THE ASSISTED LIVING CENTER OR ASSISTED LIVING HOME.  THE DEPARTMENT 11
+MAY NOT: 12
+1.  PLACE ANY REQUIREMENT ON THAT INDIVIDUAL WITH WHICH A RESIDENT 13
+WOULD NOT NEED TO COMPLY. 14
+2.  REQUIRE THAT INDIVIDUAL TO HAVE A SERVICE PLAN OR TO RECEIVE 15
+SUPERVISORY CARE SERVICES, PERSONAL CARE SERVICES OR DIRECTED CARE 16
+SERVICES.  17
+Sec. 2.  Emergency 18
+This act is an emergency measure that is necessary to preserve the 19
+public peace, health or safety and is operative immediately as provided by 20
+law. 21
+
+APPROVED BY THE GOVERNOR APRIL 6, 2026.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE APRIL 6, 2026.
