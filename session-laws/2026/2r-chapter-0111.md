@@ -1,0 +1,132 @@
+# 2026 Ariz. Sess. Laws, 2R, ch. 111 (HB2756): utilities; high load factor customers
+
+Senate Engrossed House Bill
+
+utilities; high load factor customers
+
+State of Arizona
+House of Representatives
+Fifty-seventh Legislature
+Second Regular Session
+2026
+
+CHAPTER 111
+
+HOUSE BILL 2756
+
+AN ACT
+
+AMENDING TITLE 30, ARIZONA REVISED STATUTES, BY ADDING CHAPTER 2;
+REPEALING TITLE 30, CHAPTER 2, ARIZONA REVISED STATUTES; AMENDING TITLE
+40, CHAPTER 2, ARTICLE 1, ARIZONA REVISED STATUTES, BY ADDING SECTION
+40-207; REPEALING SECTION 40-207, ARIZONA REVISED STATUTES; RELATING TO
+PUBLIC UTILITIES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+H.B. 2756
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Title 30, Arizona Revised Statutes, is amended by adding 2
+chapter 2, to read: 3
+CHAPTER 2 4
+PUBLIC POWER ENTITIES 5
+ARTICLE 1.  GENERAL PROVISIONS 6
+30-301.  Public power entities; new extra high load factor 7
+customers; semiannual reports 8
+A.  A PUBLIC POWER ENTITY THAT SERVES MORE THAN ONE MILLION 9
+CONNECTIONS IN THIS STATE SHALL FILE WITH THE GOVERNING BODY OF THE PUBLIC 10
+POWER ENTITY SEMIANNUAL REPORTS REGARDING NEW EXTRA HIGH LOAD FACTOR 11
+CUSTOMERS, AS DEFINED BY THE PUBLIC POWER ENTITY, THAT INCLUDE BOTH OF THE 12
+FOLLOWING WITH RESPECT TO THE IMMEDIATELY PRECEDING SIX-MONTH PERIOD:  13
+1.  THE NUMBER OF REQUESTS FOR INTERCONNECTION. 14
+2.  THE NUMBER OF COMPLETED INTERCONNECTIONS. 15
+B.  BEGINNING TWO YEARS AFTER THE EFFECTIVE DATE OF THIS SECTION, 16
+THE GOVERNING BODY OF THE PUBLIC POWER ENTITY MAY SUSPEND THE SEMIANNUAL 17
+REPORT REQUIREMENT BY A MAJORITY VOTE OF THE GOVERNING BODY IF THE NUMBERS 18
+REPORTED BY THE PUBLIC POWER ENTITY PURSUANT TO SUBSECTION A OF THIS 19
+SECTION ARE ZERO FOR AT LEAST TWO CONSECUTIVE SIX-MONTH PERIODS.  THE 20
+GOVERNING BODY MAY VOTE TO REINSTATE THE SEMIANNUAL REPORT REQUIREMENT AT 21
+ANY TIME.  22
+Sec. 2.  Delayed repeal 23
+Title 30, chapter 2, Arizona Revised Statutes, as added by this act, 24
+is repealed from and after December 31, 2033. 25
+Sec. 3.  Title 40, chapter 2, article 1, Arizona Revised Statutes, 26
+is amended by adding section 40-207, to read: 27
+40-207.  Electric service corporations; new extra high load 28
+factor customers; semiannual reports; rules; 29
+exemption 30
+A.  AN ELECTRIC PUBLIC SERVICE CORPORATION OPERATING IN THIS STATE 31
+SHALL FILE WITH THE CORPORATION COMMISSION SEMIANNUAL REPORTS REGARDING 32
+NEW EXTRA HIGH LOAD FACTOR CUSTOMERS, AS DEFINED BY THE CORPORATION 33
+COMMISSION, THAT INCLUDE BOTH OF THE FOLLOWING WITH RESPECT TO THE 34
+IMMEDIATELY PRECEDING SIX-MONTH PERIOD: 35
+1.  THE NUMBER OF REQUESTS FOR INTERCONNECTION. 36
+2.  THE NUMBER OF COMPLETED INTERCONNECTIONS. 37
+B.  BEGINNING TWO YEARS AFTER THE EFFECTIVE DATE OF THIS SECTION, 38
+THE CORPORATION COMMISSION MAY SUSPEND THE SEMIANNUAL REPORT REQUIREMENT 39
+BY A MAJORITY VOTE IF THE NUMBERS REPORTED BY THE ELECTRIC PUBLIC SERVICE 40
+CORPORATION PURSUANT TO SUBSECTION A OF THIS SECTION ARE ZERO FOR AT LEAST 41
+TWO CONSECUTIVE SIX-MONTH PERIODS.  THE CORPORATION COMMISSION MAY VOTE TO 42
+REINSTATE THE SEMIANNUAL REPORT REQUIREMENT AT ANY TIME. 43
+
+H.B. 2756
+
+C.  THE CORPORATION COMMISSION MAY, PURSUANT TO ARTICLE XV, SECTION 1
+3, CONSTITUTION OF ARIZONA, ESTABLISH REQUIRED CHARACTERISTICS THAT GOVERN 2
+THE TERMS FOR ELECTRIC SERVICE THAT IS PROVIDED TO EXTRA HIGH LOAD FACTOR 3
+CUSTOMERS THAT ARE NOT OTHERWISE PROVIDED SERVICE UNDER A PREEXISTING 4
+ELECTRIC PUBLIC SERVICE CORPORATION TARIFF.  THE REQUIRED CHARACTERISTICS 5
+MAY INCLUDE ALL OF THE FOLLOWING AND ENSURE FLEXIBILITY FOR AN ELECTRIC 6
+PUBLIC SERVICE CORPORATION TO DEFINE SPECIFIC TERMS FOR EACH TRANSACTION 7
+ON A CASE-BY-CASE BASIS:  8
+1.  PROVISIONS FOR MINIMUM BILLING REQUIREMENTS.  9
+2.  MINIMUM CONTRACT LENGTH.  10
+3.  PROVISIONS THAT GOVERN EARLY EXIT OR TERMINATION OF SERVICE 11
+BEFORE THE TERM OF A CONTRACT CONCLUDES.   12
+4.  REQUIREMENTS FOR CUSTOMER-PROVIDED SECURITY, GUARANTEES OR 13
+COLLATERAL TO SUPPORT SERVICE CONTRACT OBLIGATIONS.  14
+5.  REQUIREMENTS FOR EXTRA HIGH LOAD FACTOR CUSTOMER PAYMENTS TO 15
+COVER THE COSTS OF ANY INFRASTRUCTURE IMPROVEMENTS, ADDITIONS OR 16
+EXPANSIONS THAT ARE NECESSARY TO FACILITATE SERVICE TO THE CUSTOMER, WHICH 17
+SHALL BE SUPPORTED BY SCHEDULES THAT ARE FILED BY THE ELECTRIC PUBLIC 18
+SERVICE CORPORATION THAT DEMONSTRATE THE PROTECTION OF NON-EXTRA HIGH LOAD 19
+FACTOR CUSTOMERS FROM SUBSIDIZING EXTRA-HIGH LOAD FACTOR CUSTOMERS. 20
+D.  THIS SECTION DOES NOT APPLY TO MEMBER-OWNED ELECTRIC 21
+COOPERATIVES OR ELECTRIC PUBLIC SERVICE CORPORATIONS THAT SERVE FORTY 22
+THOUSAND CONNECTIONS OR LESS.  23
+Sec. 4.  Delayed repeal 24
+Section 40-207, Arizona Revised Statutes, as added by this act, is 25
+repealed from and after December 31, 2033. 26
+Sec. 5.  Cost-of-service studies; exemption 27
+Within one hundred eighty days after the effective date of this act: 28
+1.  On the corporation commission's request, an electric public 29
+service corporation operating in this state shall file with the 30
+corporation commission a cost-of-service study that shows the cost 31
+allocation of serving new extra high load factor customers.  This 32
+paragraph does not apply to member-owned electric cooperatives or electric 33
+public service corporations that serve forty thousand connections or less. 34
+2.  On the governing body's request, a public power entity that 35
+services more than one million connections in this state shall file with 36
+the governing body of the public power entity a cost-of-service study that 37
+shows the cost allocation of serving new extra high load factor customers. 38
+Sec. 6.  Legislative findings 39
+The legislature finds that this act: 40
+1.  Is necessary pursuant to article XV, section 3, Constitution of 41
+Arizona, "for the convenience, comfort, and safety, and the preservation 42
+of the health, of patrons of such corporations". 43
+
+H.B. 2756
+
+2.  Does not attempt to set or establish any specific rates or 1
+charges to be made or collected by public service corporations or require 2
+the corporation commission to set or adopt any specific rates or charges 3
+to be made or collected by a public service corporation.  4
+3.  Supports policies that establish new customer classes, rate 5
+designs and cost allocation formulas for extra high load factor customers 6
+that are reasonable and necessary to prevent cost shifts to residential 7
+customers from extra high load factor customers. 8
+
+APPROVED BY THE GOVERNOR JUNE 4, 2026.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 5, 2026.
