@@ -1,0 +1,1329 @@
+# 2026 Ariz. Sess. Laws, 2R, ch. 159 (SB1235): EMS reciprocity; compact.
+
+House Engrossed Senate Bill
+
+EMS reciprocity; compact.
+
+State of Arizona
+Senate
+Fifty-seventh Legislature
+Second Regular Session
+2026
+
+CHAPTER 159
+
+SENATE BILL 1235
+
+AN ACT
+
+AMENDING SECTIONS 36-2202, 36-2220 AND 36-2245, ARIZONA REVISED STATUTES;
+AMENDING TITLE 36, CHAPTER 21.1, ARIZONA REVISED STATUTES, BY ADDING
+ARTICLE 2.1; AMENDING SECTIONS 41-619.51 , 41-1758 AND 41-1758.01, ARIZONA
+REVISED STATUTES; RELATING TO EMERGENCY MEDICAL SERVICES.
+
+(TEXT OF BILL BEGINS ON NEXT PAGE)
+
+S.B. 1235
+
+Be it enacted by the Legislature of the State of Arizona: 1
+Section 1.  Section 36-2202, Arizona Revised Statutes, is amended to 2
+read: 3
+36-2202.  Duties of the director; qualifications of medical 4
+director 5
+A.  The director shall: 6
+1.  Appoint a medical director of the emergency medical services and 7
+trauma system. 8
+2.  Adopt standards and criteria for the denial or granting of 9
+certification and recertification of emergency medical care technicians. 10
+These standards shall allow the department to certify qualified emergency 11
+medical care technicians who have completed statewide standardized 12
+training required under section 36-2204, paragraph 1 and a standardized 13
+certification test required under section 36-2204, paragraph 2, who hold 14
+valid certification with a national certification organization or who have 15
+completed training and testing by the United States armed forces at a 16
+level comparable to the national standards for emergency medical care 17
+technicians.  Before the director may consider approving a statewide 18
+standardized training or a standardized certification test, or both, each 19
+of these must first be recommended by the medical direction commission and 20
+the emergency medical services council to ensure that the standardized 21
+training content is consistent with na tional education standards and that 22
+the standardized certification test examines comparable material to that 23
+examined in the tests of a national certification organization.  BEGINNING 24
+ON THE EFFECTIVE DATE OF THIS AMENDMENT TO THIS SECTION OR ON APPROVAL 25
+FROM THE FEDERAL BUREAU OF INVESTIGATION, A PERSON APPLYING FOR INITIAL 26
+CERTIFICATION AS AN EMERGENCY MEDICAL CARE TECHNICIAN PURSUANT TO THE 27
+EMERGENCY MEDICAL SERVICES PERSONNEL LICENSURE INTERSTATE COMPACT AND IN 28
+COMPLIANCE WITH THE REQUIREMENTS OF SECTION 36-2259 SHALL POSSESS A VALID 29
+FINGERPRINT CLEARANCE CARD PURSUANT TO TITLE 41, CHAPTER 12, ARTICLE 3.1. 30
+3.  Adopt standards and criteria that pertain to the quality of 31
+emergency care pursuant to section 36-2204. 32
+4.  Adopt rules necessary to carry out this chapter.  Each rule 33
+shall identify all sections and subsections of this chapter under which 34
+the rule was formulated. 35
+5.  Adopt reasonable medical equipment, supply, staffing and safety 36
+standards, criteria and procedures to issue a certificate of registration 37
+to operate an ambulance. 38
+6.  Maintain a state system for recertifying emergency medical care 39
+technicians, except as otherwise provided by section 36-2202.01, that is 40
+independent from any national certification organization recertification 41
+process.  This system shall allow emergency medical care technicians to 42
+choose to be recertified under the state or the national certification 43
+organization recertification system subject to subsection H of this 44
+section. 45
+
+S.B. 1235
+
+B.  Emergency medical technicians who choose the state 1
+recertification process shall recertify in one of the following ways: 2
+1.  Successfully completing an emergency medical technician 3
+refresher course approved by the department. 4
+2.  Successfully completing an emergency medical technician 5
+challenge course approved by the department. 6
+3.  For emergency medical care technicians who are currently 7
+certified at the emergency medical technician level by the department, 8
+attesting on a form provided by the department that the applicant holds a 9
+valid and current cardiopulmonary resuscitation certification, has and 10
+will maintain documented proof of a minimum of twenty-four hours of 11
+continuing medical education within the last two years consistent with 12
+department rules and has functioned in the capacity of an emergency 13
+medical technician for at least two hundred forty hours during the last 14
+two years. 15
+C.  After consultation with the emergency medical services council, 16
+the director may authorize pilot programs designed to improve the safety 17
+and efficiency of ambulance inspections for governmental or 18
+quasi-governmental entities that provide emergency medical services in 19
+this state. 20
+D.  The rules, standards and criteria adopted by the director 21
+pursuant to subsection A, paragraphs 2, 3, 4 and 5 of this section shall 22
+be adopted in accordance with title 41, chapter 6, except that the 23
+director may adopt on an emergency basis pursuant to section 41-1026 rules 24
+relating to the regulation of ambulance services in this state necessary 25
+to protect the public peace, health and safety in advance of adopting 26
+rules, standards and criteria as otherwise provided by this subsection. 27
+E.  The director may waive the requirement for compliance with a 28
+protocol adopted pursuant to section 36-2205 if the director determines 29
+that the techniques, drug formularies or training makes the protocol 30
+inconsistent with contemporary medical practices. 31
+F.  The director may suspend a protocol adopted pursuant to 32
+section 36-2205 if the director does all of the following: 33
+1.  Determines that the rule is not in the public's best interest. 34
+2.  Initiates procedures pursuant to title 41, chapter 6 to repeal 35
+the rule. 36
+3.  Notifies all interested parties in writing of the director's 37
+action and the reasons for that action.  Parties interested in receiving 38
+notification shall submit a written request to the director. 39
+G.  To be eligible for appointment as the medical director of the 40
+emergency medical services and trauma system, the person shall be 41
+qualified in emergency medicine and shall be licensed as a physician in 42
+one of the states of the United States. 43
+H.  Applicants for certification shall apply to the director for 44
+certification.  Emergency medical care technicians shall apply for 45
+
+S.B. 1235
+
+recertification to the director every two years.  The director may extend 1
+the expiration date of an em ergency medical care technician's certificate 2
+for thirty days.  The department shall establish a fee for this extension 3
+by rule.  Emergency medical care technicians shall pass an examination 4
+administered by the department as a condition for recertification only if 5
+required to do so by the advanced life support base hospital's medical 6
+director or the emergency medical care technician's medical director.  7
+I.  The medical director of the emergency medical services and 8
+trauma system is exempt from title 41, chapter 4, articles 5 and 6 and is 9
+entitled to receive compensation pursuant to section 38-611, subsection A. 10
+J.  The standards, criteria and procedures adopted by the director 11
+pursuant to subsection A, paragraph 5 of this section shall require that 12
+ambulance services: 13
+1.  Providing interfacility transportation in any certificate of 14
+necessity area of this state have one ambulance attendant as defined in 15
+section 36-2201, paragraph 6, subdivision (a), (c), (d) or (e) and one 16
+ambulance attendant as defined in section 36-2201, paragraph 6, 17
+subdivision (a), (b), (c), (d), or (e) staffing an ambulance while 18
+transporting a patient. If an ambulance attendant as defined in section 19
+36-2201, paragraph 6, subdivision (b) is staffing the ambulance pursuant 20
+to this paragraph, that ambulance attendant may exclusively drive the 21
+ambulance. 22
+2.  Serving a rural or wilderness certificate of necessity area with 23
+a population of less than ten thousand persons have at least one ambulance 24
+attendant as defined in section 36-2201, paragraph 6, subdivision (a), 25
+(c), (d) or (e) and one ambulance attendant as defined in section 36-2201, 26
+paragraph 6, subdivision (a) or (b) staffing an ambulance while 27
+transporting a patient.  28
+3.  Serving a population of ten thousand persons or more have at 29
+least one ambulance attendant as defined in section 36-2201, paragraph 6, 30
+subdivision (a) and one ambulance attendant as defined in section 36-2201, 31
+paragraph 6, subdivision (a), (c), (d) or (e) staffing an ambulance while 32
+transporting a patient. 33
+K.  If the department determines there is not a qualified 34
+administrative medical director, the department shall ensure the provision 35
+of administrative medical direction for an emergency medical technician if 36
+the emergency medical technician meets all of the following criteria: 37
+1.  Is employed by a nonprofit or governmental provider employing 38
+less than twelve full-time emergency medical technicians. 39
+2.  Stipulates to the inability to secure a physician who is willing 40
+to provide administrative medical direction. 41
+3.  Stipulates that the provider agency does not provide 42
+administrative medical direction for its employees. 43
+
+S.B. 1235
+
+Sec. 2.  Section 36-2220, Arizona Revised Statutes, is amended to 1
+read: 2
+36-2220.  Records; confidentiality; definition 3
+A.  Information developed, records kept and data collected by the 4
+department or a political subdivision of this state for the purpose of 5
+administering or evaluating the Arizona emergency medical services system 6
+or for the trauma system are available to the public except: 7
+1.  Any patient record, including clinical records, prehospital care 8
+records, medical reports, laboratory statements and reports, any file, 9
+film, record or report or oral statement relating to diagnostic findings, 10
+treatment or outcome of patients, whether written or recorded, and any 11
+information from which a patient, the patient's family or the patient's 12
+health care provider or facility might be identified except records, files 13
+and information are available to the patient, the patient's guardian or 14
+the patient's agent. 15
+2.  Information obtained and data collected for purposes of chapter 16
+25 or chapter 4, article 5 of this title. 17
+B.  Unless otherwise provided by law, all medical records developed 18
+and kept by a prehospital component of the statewide trauma system and 19
+information contained in these records are confidential and may not be 20
+released to the public without written authorization by the patient, the 21
+patient's guardian or the patient's agent. 22
+C.  Notwithstanding subsection B of this section, a prehospital 23
+incident history report completed and kept by a nonhospital political 24
+subdivision of this state is available to the public except for 25
+information in that report that is protected from disclosure by the laws 26
+of this state or federal law, including confidential patient treatment 27
+information. 28
+D.  Patient records and medical records covered by this section may 29
+be obtained pursuant to section 12-2294.01. 30
+E.  Information, documents and records received by the department or 31
+prepared by the department in connection with an investigation that is 32
+conducted pursuant to this article and that relates to emergency medical 33
+care technicians are confidential and are not subject to public inspection 34
+or civil discovery.   The results of the investigation and the decision of 35
+the department are available to the public after the investigation is 36
+completed and the investigation file is closed.  THIS SUBSECTION DOES NOT 37
+PREVENT THE DEPARTMENT FROM SUBMITTING INFORMATION IN COMPLIANCE WITH THE 38
+EMERGENCY MEDICAL SERVICES PERSONNEL LICENSURE INTERSTATE COMPACT AS 39
+REQUIRED BY SECTION 36-2259. 40
+F.  For the purposes of this section, "prehospital incident history 41
+report" means a record of the prehospital response, nature of the incident 42
+and transportation of an emergency medical services patient that is 43
+documented on a prehospital incident history report. 44
+
+S.B. 1235
+
+Sec. 3.  Section 36-2245, Arizona Revised Statutes, is amended to 1
+read: 2
+36-2245.  Investigations; complaints; informal interviews; 3
+hearings; stipulations; judicial review; civil 4
+penalty; confidentiality 5
+A.  The department may conduct an investigation into the operation 6
+of ambulances and ambulance services. 7
+B.  Proceedings under this section may be initiated by the 8
+department. 9
+C.  If the department receives a written and signed statement of 10
+dissatisfaction or dispute of charges or any matter relating to the 11
+regulation of ambulance services, the customer is deemed to have filed an 12
+informal complaint against the ambulance service. Within fifteen days of 13
+receipt of AFTER RECEIVING the complaint, a designated representative of 14
+the department shall inform the ambulance service that an informal 15
+complaint has been filed, state the nature of the allegations made, 16
+specify the purported rule violation and identify specific records 17
+relating to the purported rule violation that the ambulance service shall 18
+provide to the department.  The ambulance service shall comply with the 19
+request for records in a timely manner. 20
+D.  Within forty-five days of receipt of  AFTER RECEIVING the 21
+records, the department shall determine if WHETHER the complaint is 22
+nonsubstantive or substantive. 23
+E.  If the department determines that a complaint filed pursuant to 24
+this section is nonsubstantive, it THE DEPARTMENT shall render a written 25
+decision to all parties within five days of AFTER that determination.  The 26
+complainant may make a formal complaint to the department if the 27
+complainant disagrees with the department's decision. If the 28
+nonsubstantive complaint involves rates and charges, a designated 29
+representative of the department shall attempt to resolve the dispute by 30
+correspondence or telephone with the ambulance service and the customer. 31
+F.  If the department determines that a complaint filed pursuant to 32
+this section is substantive, the complaint becomes a formal complaint.  33
+The department shall inform the ambulance service that the initial 34
+investigation was substantive in nature and may warrant action pursuant to 35
+this article.  The department shall inform the ambulance service of the 36
+specific rule violation and shall allow the ambulance service thirty days 37
+to answer the complaint in writing. 38
+G.  The department may issue a written request for an informal 39
+interview with the ambulance service if the department believes that the 40
+evidence indicates that grounds for action exist.  The request shall state 41
+the reasons for the interview and shall schedule an INFORMAL interview at 42
+least ten days from AFTER the date that the department sends the request 43
+for an interview. 44
+
+S.B. 1235
+
+H.  If the department determines that evidence warrants action or if 1
+the ambulance service refuses to attend the informal interview, the 2
+director shall institute formal proceedings and hold a hearing pursuant to 3
+title 41, chapter 6, article 10. 4
+I.  If the department believes that a lesser disciplinary action is 5
+appropriate, the department may enter into a stipulated agreement with the 6
+ambulance service. This stipulation may include a civil penalty as 7
+provided under subsection J of this section. 8
+J.  In addition to other disciplinary action provided under this 9
+section, the director may impose a civil penalty of not more than three 10
+hundred fifty dollars  $350 for each violation of this chapter that 11
+constitutes grounds to suspend or revoke a certificate of necessity.  This 12
+penalty shall not exceed fifteen thousand dollars $15,000.  Each day that 13
+a violation occurs constitutes a separate offense.  The director shall 14
+deposit, pursuant to sections 35-146 and 35-147, all monies collected 15
+under this subsection in the emergency medical services operating fund 16
+established under BY section 36-2218. 17
+K.  The director may suspend a certificate of necessity without 18
+holding a hearing if the director determines that the certificate holder 19
+has failed to pay a civil penalty imposed under this section. The director 20
+shall reinstate the certificate of necessity when the certificate holder 21
+pays the penalty in full. 22
+L.  Except as provided in section 41-1092.08, subsection H, a final 23
+decision of the department pursuant to this section is subject to judicial 24
+review pursuant to title 12, chapter 7, article 6. 25
+M.  Information, documents and records received by the department or 26
+prepared by the department in connection with an investigation that is 27
+conducted pursuant to this article and that relates to emergency medical 28
+care technicians are confidential and are not subject to public inspection 29
+or civil discovery.  When the investigation has been completed and the 30
+investigation file has been closed, the results of the investigation and 31
+the decision of the department shall be available to the public.  THIS 32
+SUBSECTION DOES NOT PREVENT THE DEPARTMENT FROM SUBMITTING INFORMATION IN 33
+COMPLIANCE WITH THE EMERGENCY MEDICAL SERVICES PERSONNEL LICENSURE 34
+INTERSTATE COMPACT AS REQUIRED BY SECTION 36-2259. 35
+Sec. 4.  Title 36, chapter 21.1, Arizona Revised Statutes, is 36
+amended by adding article 2.1, to read: 37
+ARTICLE 2.1.  EMERGENCY MEDICAL SERVICES PERSONNEL  38
+LICENSURE INTERSTATE COMPACT 39
+36-2259.  Emergency medical services licensure interstate 40
+compact 41
+SECTION 1.  PURPOSE 42
+THE PURPOSE OF THIS COMPACT IS TO PROTECT THE PUBLIC THROUGH 43
+VERIFICATION OF COMPETENCY AND TO ENSURE ACCOUNTABILITY FOR PATIENT 44
+CARE-RELATED ACTIVITIES OF ALL STATES' LICENSED EMERGENCY MEDICAL SERVICES 45
+
+S.B. 1235
+
+(EMS) PERSONNEL, SUCH AS EMERGENCY MEDICAL TECHNICIANS (EMT s), ADVANCED 1
+EMERGENCY MEDICAL TECHNICIANS (AEMTS) AND PARAMEDICS.  THIS COMPACT IS 2
+INTENDED TO FACILITATE THE DAY-TO-DAY MOVEMENT OF EMS PERSONNEL ACROSS 3
+STATE BOUNDARIES IN THE PERFORMANCE OF THEIR EMS DUTIES AS ASSIGNED BY AN 4
+APPROPRIATE AUTHORITY AND TO AUTHORIZE STATE EMS OFFICES TO AFFORD 5
+IMMEDIATE LEGAL RECOGNITION TO EMS PERSONNEL WHO ARE LICENSED IN A MEMBER 6
+STATE.  THIS COMPACT RECOGNIZES THAT STATES HAVE A VESTED INTEREST IN 7
+PROTECTING THE PUBLIC'S HEALTH AND SAFETY THROUGH THEIR LICENSING AND 8
+REGULATION OF EMS PERSONNEL AND THAT SUCH STATE REGULATION SHARED AMONG 9
+THE MEMBER STATES WILL BEST PROTECT THE PUBLIC HEALTH AND SAFETY.  THIS 10
+COMPACT IS DESIGNED TO ACHIEVE THE FOLLOWING PURPOSES AND OBJECTIVES: 11
+1.  INCREASE PUBLIC ACCESS TO EMS PERSONNEL. 12
+2.  ENHANCE THE STATES' ABILITY TO PROTECT THE PUBLIC'S HEALTH AND 13
+SAFETY, ESPECIALLY PATIENT SAFETY. 14
+3.  ENCOURAGE THE COOPERATION OF MEMBER STATES IN THE AREAS OF EMS 15
+PERSONNEL LICENSURE AND REGULATION. 16
+4.  SUPPORT THE LICENSING OF MILITARY MEMBERS WHO ARE SEPARATING 17
+FROM AN ACTIVE DUTY TOUR AND THE SPOUSES OF THOSE MILITARY MEMBERS. 18
+5.  FACILITATE THE EXCHANGE OF INFORMATION BETWEEN MEMBER STATES 19
+REGARDING EMS PERSONNEL LICENSURE, ADVERSE ACTIONS AND SIGNIFICANT 20
+INVESTIGATORY INFORMATION. 21
+6.  PROMOTE COMPLIANCE WITH THE LAWS GOVERNING EMS PERSONNEL 22
+PRACTICE IN EACH MEMBER STATE. 23
+7.  INVEST ALL MEMBER STATES WITH THE AUTHORITY TO HOLD EMS 24
+PERSONNEL ACCOUNTABLE THROUGH THE MUTUAL RECOGNITION OF MEMBER STATE 25
+LICENSES. 26
+SECTION 2.  DEFINITIONS 27
+IN THIS COMPACT, UNLESS THE CONTEXT OTHERWISE REQUIRES: 28
+1.  "ADVANCED EMERGENCY MEDICAL TECHNICIAN" OR "AEMT" MEANS AN 29
+INDIVIDUAL WHO IS LICENSED WITH COGNITIVE KNOWLEDGE AND A SCOPE OF 30
+PRACTICE THAT CORRESPONDS TO THAT LEVEL IN THE NATIONAL EMS EDUCATION 31
+STANDARDS AND NATIONAL EMS SCOPE OF PRACTICE MODEL. 32
+2.  "ADVERSE ACTION" MEANS: 33
+(a)  ANY ADMINISTRATIVE, CIVIL, EQUITABLE OR CRIMINAL ACTION ALLOWED 34
+BY A STATE'S LAWS THAT MAY BE IMPOSED AGAINST LICENSED EMS PERSONNEL BY A 35
+STATE EMS AUTHORITY OR STATE COURT.  36
+(b)  INCLUDES ACTIONS AGAINST AN INDIVIDUAL'S LICENSE SUCH AS 37
+REVOCATION, SUSPENSION, PROBATION, A CONSENT AGREEMENT, MONITORING OR 38
+ANOTHER LIMITATION OR ENCUMBRANCE ON THE INDIVIDUAL'S PRACTICE, A LETTER 39
+OF REPRIMAND OR ADMONITION, A FINE, A CRIMINAL CONVICTION AND A STATE 40
+COURT JUDGMENT ENFORCING ADVERSE ACTIONS BY THE STATE EMS AUTHORITY. 41
+3.  "ALTERNATIVE PROGRAM" MEANS A VOLUNTARY, NONDISCIPLINARY 42
+SUBSTANCE ABUSE RECOVERY PROGRAM THAT IS APPROVED BY A STATE EMS 43
+AUTHORITY. 44
+
+S.B. 1235
+
+4.  "CERTIFICATION" MEANS THE SUCCESSFUL VERIFICATION OF ENTRY-LEVEL 1
+COGNITIVE AND PSYCHOMOTOR COMPETENCY USING A RELIABLE, VALIDATED AND 2
+LEGALLY DEFENSIBLE EXAMINATION. 3
+5.  "COMMISSION" MEANS THE NATIONAL ADMINISTRATIVE BODY OF WHICH ALL 4
+STATES THAT HAVE ENACTED THIS COMPACT ARE MEMBERS. 5
+6.  "EMERGENCY MEDICAL TECHNICIAN" OR "EMT" MEANS AN INDIVIDUAL WHO 6
+IS LICENSED WITH COGNITIVE KNOWLEDGE AND A SCOPE OF PRACTICE THAT 7
+CORRESPONDS TO THAT LEVEL IN THE NATIONAL EMS EDUCATION STANDARDS AND 8
+NATIONAL EMS SCOPE OF PRACTICE MODEL. 9
+7.  "HOME STATE" MEANS A MEMBER STATE WHERE AN INDIVIDUAL IS 10
+LICENSED TO PRACTICE EMERGENCY MEDICAL SERVICES. 11
+8.  "LICENSE" MEANS THE AUTHORIZATION BY A STATE FOR AN INDIVIDUAL 12
+TO PRACTICE AS AN EMT, AEMT OR PARAMEDIC OR AT A LEVEL IN BETWEEN EMT AND 13
+PARAMEDIC. 14
+9.  "MEDICAL DIRECTOR" MEANS A PHYSICIAN WHO IS LICENSED IN A MEMBER 15
+STATE AND WHO IS ACCOUNTABLE FOR THE CARE DELIVERED BY EMS PERSONNEL. 16
+10.  "MEMBER STATE" MEANS A STATE THAT HAS ENACTED THIS COMPACT. 17
+11.  "PARAMEDIC" MEANS AN INDIVIDUAL WHO IS LICENSED WITH COGNITIVE 18
+KNOWLEDGE AND A SCOPE OF PRACTICE THAT CORRESPONDS TO THAT LEVEL IN THE 19
+NATIONAL EMS EDUCATION STANDARDS AND NATIONAL EMS SCOPE OF PRACTICE MODEL. 20
+12.  "PRIVILEGE TO PRACTICE" MEANS AN INDIVIDUAL'S AUTHORITY TO 21
+DELIVER EMERGENCY MEDICAL SERVICES IN REMOTE STATES AS AUTHORIZED UNDER 22
+THIS COMPACT. 23
+13.  "REMOTE STATE" MEANS A MEMBER STATE IN WHICH AN INDIVIDUAL IS 24
+NOT LICENSED. 25
+14.  "RESTRICTED" MEANS THE OUTCOME OF AN ADVERSE ACTION THAT LIMITS 26
+A LICENSE OR THE PRIVILEGE TO PRACTICE. 27
+15.  "RULE" MEANS A WRITTEN STATEMENT OF THE COMMISSION THAT IS 28
+PROMULGATED PURSUANT TO SECTION 12 OF THIS COMPACT AND THAT: 29
+(a)  IS OF GENERAL APPLICABILITY. 30
+(b)  IMPLEMENTS, INTERPRETS OR PRESCRIBES A POLICY OR PROVISION OF 31
+THIS COMPACT. 32
+(c)  IS AN ORGANIZATIONAL, PROCEDURAL OR PRACTICE REQUIREMENT OF THE 33
+COMMISSION AND HAS THE FORCE AND EFFECT OF STATUTORY LAW IN A MEMBER 34
+STATE.  35
+(d)  INCLUDES THE AMENDMENT, REPEAL OR SUSPENSION OF AN EXISTING 36
+RULE. 37
+16.  "SCOPE OF PRACTICE" MEANS DEFINED PARAMETERS OF VARIOUS DUTIES 38
+OR SERVICES THAT MAY BE PROVIDED BY AN INDIVIDUAL WITH SPECIFIC 39
+CREDENTIALS AND THAT, WHETHER REGULATED BY RULE, STATUTE OR COURT 40
+DECISION, TEND TO REPRESENT THE LIMITS OF SERVICES THE INDIVIDUAL MAY 41
+PERFORM. 42
+17.  "SIGNIFICANT INVESTIGATORY INFORMATION" MEANS EITHER: 43
+(a)  INVESTIGATIVE INFORMATION THAT A STATE EMS AUTHORITY, AFTER A 44
+PRELIMINARY INQUIRY THAT INCLUDES NOTIFICATION AND AN OPPORTUNITY TO 45
+
+S.B. 1235
+
+RESPOND IF REQUIRED BY STATE LAW, HAS REASON TO BELIEVE, IF PROVED TRUE, 1
+WOULD RESULT IN THE IMPOSITION OF AN ADVERSE ACTION ON A LICENSE OR 2
+PRIVILEGE TO PRACTICE. 3
+(b)  INVESTIGATIVE INFORMATION THAT INDICATES THAT AN INDIVIDUAL 4
+REPRESENTS AN IMMEDIATE THREAT TO PUBLIC HEALTH AND SAFETY REGARDLESS OF 5
+WHETHER THE INDIVIDUAL HAS BEEN NOTIFIED AND HAD AN OPPORTUNITY TO 6
+RESPOND. 7
+18.  "STATE" MEANS ANY STATE, COMMONWEALTH, DISTRICT OR TERRITORY OF 8
+THE UNITED STATES. 9
+19.  "STATE EMS AUTHORITY" MEANS THE BOARD, OFFICE OR OTHER AGENCY 10
+WITH THE LEGISLATIVE MANDATE TO LICENSE EMS PERSONNEL. 11
+SECTION 3.  HOME STATE LICENSURE 12
+A.  ANY MEMBER STATE IN WHICH AN INDIVIDUAL HOLDS A CURRENT LICENSE 13
+IS DEEMED A HOME STATE FOR THE PURPOSES OF THIS COMPACT. 14
+B.  ANY MEMBER STATE MAY REQUIRE AN INDIVIDUAL TO OBTAIN AND RETAIN 15
+A LICENSE TO BE AUTHORIZED TO PRACTICE IN THE MEMBER STATE UNDER 16
+CIRCUMSTANCES NOT AUTHORIZED BY THE PRIVILEGE TO PRACTICE UNDER THE TERMS 17
+OF THIS COMPACT. 18
+C.  A HOME STATE'S ISSUANCE OF A LICENSE AUTHORIZES AN INDIVIDUAL TO 19
+PRACTICE IN A REMOTE STATE UNDER THE PRIVILEGE TO PRACTICE ONLY IF THE 20
+HOME STATE MEETS ALL OF THE FOLLOWING: 21
+1.  CURRENTLY REQUIRES THE USE OF THE NATIONAL REGISTRY OF EMERGENCY 22
+MEDICAL TECHNICIANS (NREMT) EXAMINATION AS A CONDITION OF ISSUING INITIAL 23
+LICENSES AT THE EMT AND PARAMEDIC LEVELS. 24
+2.  HAS A MECHANISM IN PLACE FOR RECEIVING AND INVESTIGATING 25
+COMPLAINTS ABOUT INDIVIDUALS. 26
+3.  NOTIFIES THE COMMISSION, IN COMPLIANCE WITH THE TERMS PRESCRIBED 27
+IN THIS COMPACT, OF ANY ADVERSE ACTION OR SIGNIFICANT INVESTIGATORY 28
+INFORMATION REGARDING AN INDIVIDUAL. 29
+4.  NOT LATER THAN FIVE YEARS AFTER ACTIVATION OF THIS COMPACT, 30
+REQUIRES A CRIMINAL BACKGROUND CHECK OF ALL APPLICANTS FOR INITIAL 31
+LICENSURE, INCLUDING THE USE OF THE RESULTS OF FINGERPRINT OR OTHER 32
+BIOMETRIC DATA CHECKS COMPLIANT WITH THE REQUIREMENTS OF THE FEDERAL  33
+BUREAU OF INVESTIGATION, WITH THE EXCEPTION OF FEDERAL EMPLOYEES WHO HAVE 34
+SUITABILITY DETERMINATION IN ACCORDANCE WITH 5 CODE OF FEDERAL REGULATIONS 35
+SECTION 731.202 AND WHO SUBMIT DOCUMENTATION OF SUCH AS PROMULGATED IN THE 36
+RULES OF THE COMMISSION. 37
+5.  COMPLIES WITH THE RULES OF THE COMMISSION. 38
+SECTION 4.  COMPACT PRIVILEGE TO PRACTICE 39
+A.  MEMBER STATES SHALL RECOGNIZE THE PRIVILEGE TO PRACTICE OF AN 40
+INDIVIDUAL WHO IS LICENSED IN ANOTHER MEMBER STATE THAT IS IN CONFORMANCE 41
+WITH SECTION 3 OF THIS COMPACT. 42
+B.  TO EXERCISE THE PRIVILEGE TO PRACTICE UNDER THE TERMS AND 43
+PROVISIONS OF THIS COMPACT, AN INDIVIDUAL MUST MEET ALL OF THE FOLLOWING: 44
+1.  BE AT LEAST EIGHTEEN YEARS OF AGE. 45
+
+S.B. 1235
+
+2.  POSSESS A CURRENT UNRESTRICTED LICENSE IN A MEMBER STATE AS AN 1
+EMT, AEMT, PARAMEDIC OR STATE RECOGNIZED AND LICENSED LEVEL WITH A SCOPE 2
+OF PRACTICE AND AUTHORITY BETWEEN EMT AND PARAMEDIC. 3
+3.  PRACTICE UNDER THE SUPERVISION OF A MEDICAL DIRECTOR. 4
+C.  AN INDIVIDUAL PROVIDING PATIENT CARE IN A REMOTE STATE UNDER THE 5
+PRIVILEGE TO PRACTICE SHALL FUNCTION WITHIN THE SCOPE OF PRACTICE 6
+AUTHORIZED BY THE HOME STATE UNLESS AND UNTIL MODIFIED BY AN APPROPRIATE 7
+AUTHORITY IN THE REMOTE STATE AS MAY BE DEFINED IN THE RULES OF THE 8
+COMMISSION. 9
+D.  EXCEPT AS PROVIDED IN SUBSECTION C OF THIS SECTION, AN 10
+INDIVIDUAL PRACTICING IN A REMOTE STATE IS SUBJECT TO THE REMOTE STATE'S 11
+AUTHORITY AND LAWS.  A REMOTE STATE, IN ACCORDANCE WITH DUE PROCESS AND 12
+THAT STATE'S LAWS, MAY RESTRICT, SUSPEND OR REVOKE AN INDIVIDUAL'S 13
+PRIVILEGE TO PRACTICE IN THE REMOTE STATE AND MAY TAKE ANY OTHER NECESSARY 14
+ACTIONS TO PROTECT THE HEALTH AND SAFETY OF ITS CITIZENS.  IF A REMOTE 15
+STATE TAKES ACTION, IT SHALL PROMPTLY NOTIFY THE HOME STATE AND THE 16
+COMMISSION. 17
+E.  IF AN INDIVIDUAL'S LICENSE IN ANY HOME STATE IS RESTRICTED OR 18
+SUSPENDED, THE INDIVIDUAL IS NOT ELIGIBLE TO PRACTICE IN A REMOTE STATE 19
+UNDER THE PRIVILEGE TO PRACTICE UNTIL THE INDIVIDUAL'S HOME STATE LICENSE 20
+IS RESTORED. 21
+F.  IF AN INDIVIDUAL'S PRIVILEGE TO PRACTICE IN ANY REMOTE STATE IS 22
+RESTRICTED, SUSPENDED OR REVOKED, THE INDIVIDUAL IS NOT ELIGIBLE TO 23
+PRACTICE IN ANY REMOTE STATE UNTIL THE INDIVIDUAL'S PRIVILEGE TO PRACTICE 24
+IS RESTORED. 25
+SECTION 5.  CONDITIONS OF PRACTICE IN A REMOTE STATE 26
+AN INDIVIDUAL MAY PRACTICE IN A REMOTE STATE UNDER A PRIVILEGE TO 27
+PRACTICE ONLY IN THE PERFORMANCE OF THE INDIVIDUAL'S EMS DUTIES AS 28
+ASSIGNED BY AN APPROPRIATE AUTHORITY, AS DEFINED IN THE RULES OF THE 29
+COMMISSION, AND UNDER THE FOLLOWING CIRCUMSTANCES: 30
+1.  THE INDIVIDUAL ORIGINATES A PATIENT TRANSPORT IN A HOME STATE 31
+AND TRANSPORTS THE PATIENT TO A REMOTE STATE. 32
+2.  THE INDIVIDUAL ORIGINATES IN THE HOME STATE AND ENTERS A REMOTE 33
+STATE TO PICK UP A PATIENT AND PROVIDE CARE AND TRANSPORT OF THE PATIENT 34
+TO THE HOME STATE. 35
+3.  THE INDIVIDUAL ENTERS A REMOTE STATE TO PROVIDE PATIENT CARE OR 36
+TRANSPORT, OR BOTH, WITHIN THAT REMOTE STATE. 37
+4.  THE INDIVIDUAL ENTERS A REMOTE STATE TO PICK UP A PATIENT AND 38
+PROVIDE CARE AND TRANSPORT TO A THIRD MEMBER STATE. 39
+5.  OTHER CONDITIONS AS DETERMINED BY RULES PROMULGATED BY THE 40
+COMMISSION. 41
+SECTION 6.  RELATIONSHIP TO EMERGENCY 42
+MANAGEMENT ASSISTANCE COMPACT 43
+ON THE DECLARATION BY A MEMBER STATE'S GOVERNOR OF A STATE OF 44
+EMERGENCY OR DISASTER THAT ACTIVATES THE EMERGENCY MANAGEMENT ASSISTANCE 45
+
+S.B. 1235
+
+COMPACT (EMAC), ALL RELEVANT TERMS AND PROVISIONS OF EMAC APPLY AND, TO 1
+THE EXTENT ANY TERMS OR PROVISIONS OF THIS COMPACT CONFLICT WITH EMAC, THE 2
+TERMS OF EMAC SHALL PREVAIL WITH RESPECT TO ANY INDIVIDUAL PRACTICING IN 3
+THE REMOTE STATE IN RESPONSE TO THE DECLARATION. 4
+SECTION 7.  VETERANS AND MILITARY SERVICE MEMBERS 5
+SEPARATING FROM ACTIVE DUTY AND THEIR SPOUSES 6
+A.  MEMBER STATES SHALL CONSIDER A VETERAN, ACTIVE MILITARY SERVICE 7
+MEMBER AND MEMBER OF THE NATIONAL GUARD AND RESERVES SEPARATING FROM AN 8
+ACTIVE DUTY TOUR, AND THE SPOUSE OF ANY OF THESE, WHO HOLDS A CURRENT 9
+VALID AND UNRESTRICTED NREMT CERTIFICATION AT OR ABOVE THE LEVEL OF THE 10
+STATE LICENSE BEING SOUGHT AS SATI SFYING THE MINIMUM TRAINING AND 11
+EXAMINATION REQUIREMENTS FOR SUCH LICENSURE. 12
+B.  MEMBER STATES SHALL EXPEDITE THE PROCESSING OF LICENSURE 13
+APPLICATIONS SUBMITTED BY VETERANS, ACTIVE MILITARY SERVICE MEMBERS AND 14
+MEMBERS OF THE NATIONAL GUARD AND RESERVES SEPARATING FROM AN ACTIVE DUTY 15
+TOUR, AND THEIR SPOUSES. 16
+C.  ALL INDIVIDUALS FUNCTIONING WITH A PRIVILEGE TO PRACTICE UNDER 17
+THIS SECTION REMAIN SUBJECT TO THE ADVERSE ACTIONS PROVISIONS OF SECTION 8 18
+OF THIS COMPACT. 19
+SECTION 8.  ADVERSE ACTIONS 20
+A.  A HOME STATE HAS EXCLUSIVE POWER TO IMPOSE ADVERSE ACTION 21
+AGAINST AN INDIVIDUAL'S LICENSE ISSUED BY THE HOME STATE. 22
+B.  IF AN INDIVIDUAL'S LICENSE IN ANY HOME STATE IS RESTRICTED OR 23
+SUSPENDED, THE INDIVIDUAL IS NOT ELIGIBLE TO PRACTICE IN A REMOTE STATE 24
+UNDER THE PRIVILEGE TO PRACTICE UNTIL THE INDIVIDUAL'S HOME STATE LICENSE 25
+IS RESTORED, AND THE FOLLOWING APPLY: 26
+1.  ALL HOME STATE ADVERSE ACTION ORDERS SHALL INCLUDE A STATEMENT 27
+THAT THE INDIVIDUAL'S PRIVILEGE TO PRACTICE IS INACTIVE. THE ORDER MAY 28
+ALLOW THE INDIVIDUAL TO PRACTICE IN REMOTE STATES WITH PRIOR WRITTEN 29
+AUTHORIZATION FROM BOTH THE HOME STATE EMS AUTHORITY AND THE REMOTE STATE 30
+EMS AUTHORITY. 31
+2.  AN INDIVIDUAL WHO IS CURRENTLY SUBJECT TO ADVERSE ACTION IN THE 32
+HOME STATE SHALL NOT PRACTICE IN ANY REMOTE STATE WITHOUT PRIOR WRITTEN 33
+AUTHORIZATION FROM BOTH THE HOME STATE EMS AUTHORITY AND THE REMOTE STATE 34
+EMS AUTHORITY. 35
+C.  A MEMBER STATE SHALL REPORT ADVERSE ACTIONS AND ANY OCCURRENCES 36
+THAT THE INDIVIDUAL'S PRIVILEGE TO PRACTICE IS RESTRICTED, SUSPENDED OR 37
+REVOKED TO THE COMMISSION IN ACCORDANCE WITH THE RULES OF THE COMMISSION. 38
+D.  A REMOTE STATE MAY TAKE ADVERSE ACTION ON AN INDIVIDUAL'S 39
+PRIVILEGE TO PRACTICE WITHIN THAT STATE. 40
+E.  ANY MEMBER STATE MAY TAKE ADVERSE ACTION AGAINST AN INDIVIDUAL'S 41
+PRIVILEGE TO PRACTICE IN THAT STATE BASED ON THE FACTUAL FINDINGS OF 42
+ANOTHER MEMBER STATE SO LONG AS EACH STATE FOLLOWS ITS OWN PROCEDURES FOR 43
+IMPOSING SUCH ADVERSE ACTION. 44
+
+S.B. 1235
+
+F.  A HOME STATE'S EMS AU THORITY SHALL INVESTIGATE AND TAKE 1
+APPROPRIATE ACTION WITH RESPECT TO REPORTED CONDUCT IN A REMOTE STATE AS 2
+IT WOULD IF SUCH CONDUCT HAD OCCURRED WITHIN THE HOME STATE.  IN SUCH 3
+CASES, THE HOME STATE'S LAW SHALL CONTROL IN DETERMINING THE APPROPRIATE 4
+ADVERSE ACTION. 5
+G.  THIS COMPACT DOES NOT OVERRIDE A MEMBER STATE'S DECISION THAT 6
+PARTICIPATION IN AN ALTERNATIVE PROGRAM MAY BE USED IN LIEU OF ADVERSE 7
+ACTION AND THAT SUCH PARTICIPATION SHALL REMAIN NONPUBLIC IF REQUIRED BY 8
+THE MEMBER STATE'S LAWS.  MEMBER STATES SHALL REQUIRE INDIVIDUALS WHO 9
+ENTER ANY ALTERNATIVE PROGRAMS TO AGREE NOT TO PRACTICE IN ANY OTHER 10
+MEMBER STATE DURING THE TERM OF THE ALTERNATIVE PROGRAM WITHOUT PRIOR 11
+AUTHORIZATION FROM THE OTHER MEMBER STATE. 12
+SECTION 9.  ADDITIONAL POWERS INVESTED IN 13
+A MEMBER STATE'S EMS AUTHORITY 14
+A MEMBER STATE'S EMS AUTHORITY, IN ADDITION TO ANY OTHER POWERS 15
+GRANTED UNDER STATE LAW, IS AUTHORIZED UNDER THIS COMPACT TO: 16
+1.  ISSUE SUBPOENAS FOR BOTH HEARINGS AND INVESTIGATIONS THAT 17
+REQUIRE THE ATTENDANCE AND TESTIMONY OF WITNESSES AND THE PRODUCTION OF 18
+EVIDENCE.  SUBPOENAS ISSUED BY A MEMBER STATE'S EMS AUTHORITY FOR THE 19
+ATTENDANCE AND TESTIMONY OF WITNESSES OR THE PRODUCTION OF EVIDENCE FROM 20
+ANOTHER MEMBER STATE, OR BOTH, SHALL BE ENFORCED IN THE REMOTE STATE BY 21
+ANY COURT OF COMPETENT JURISDICTION, ACCORDING TO THAT COURT'S PRACTICE 22
+AND PROCEDURE IN CONSIDERING SUBPOENAS ISSUED IN ITS OWN PROCEEDINGS. THE 23
+ISSUING STATE EMS AUTHORITY SHALL PAY ANY WITNESS FEES, TRAVEL EXPENSES, 24
+MILEAGE AND OTHER FEES REQUIRED BY THE SERVICE STATUTES OF THE STATE WHERE 25
+THE WITNESSES OR EVIDENCE, OR BOTH, ARE LOCATED. 26
+2.  ISSUE CEASE AND DESIST ORDERS TO RESTRICT, SUSPEND OR REVOKE AN 27
+INDIVIDUAL'S PRIVILEGE TO PRACTICE IN THE MEMBER STATE. 28
+SECTION 10.  ESTABLISHMENT OF THE INTERSTATE COMMISSION 29
+FOR EMS PERSONNEL PRACTICE 30
+A.  THE COMPACT STATES HEREBY CREATE AND ESTABLISH A JOINT PUBLIC 31
+AGENCY KNOWN AS THE INTERSTATE COMMISSION FOR EMS PERSONNEL PRACTICE. THE 32
+FOLLOWING APPLY: 33
+1.  THE COMMISSION IS A BODY POLITIC AND AN INSTRUMENTALITY OF THE 34
+COMPACT STATES. 35
+2.  VENUE IS PROPER AND JUDICIAL PROCEEDINGS BY OR AGAINST THE 36
+COMMISSION SHALL BE BROUGHT SOLELY AND EXCLUSIVELY IN A COURT OF COMPETENT 37
+JURISDICTION WHERE THE PRINCIPAL OFFICE OF THE COMMISSION IS LOCATED. THE 38
+COMMISSION MAY WAIVE VENUE AND JURISDICTIONAL DEFENSES TO THE EXTENT IT 39
+ADOPTS OR CONSENTS TO PARTICIPATE IN ALTERNATIVE DISPUTE RESOLUTION 40
+PROCEEDINGS. 41
+3.  THIS COMPACT IS NOT A WAIVER OF SOVEREIGN IMMUNITY. 42
+B.  MEMBERSHIP, VOTING AND MEETINGS ARE AS FOLLOWS: 43
+1.  EACH MEMBER STATE SHALL HAVE AND BE LIMITED TO ONE DELEGATE. THE 44
+RESPONSIBLE OFFICIAL OF THE STATE EMS AUTHORITY OR THE STATE EMS 45
+
+S.B. 1235
+
+AUTHORITY'S DESIGNEE SHALL BE THE DELEGATE TO THIS COMPACT FOR EACH MEMBER 1
+STATE. ANY DELEGATE MAY BE REMOVED OR SUSPENDED FROM OFFICE AS PROVIDED BY 2
+THE LAW OF THE STATE FROM WHICH THE DELEGATE IS APPOINTED.  ANY VACANCY 3
+OCCURRING IN THE COMMISSION SHALL BE FILLED IN ACCORDANCE WITH THE LAWS OF 4
+THE MEMBER STATE IN WHICH THE VACANCY EXISTS. IN THE EVENT THAT MORE THAN 5
+ONE BOARD, OFFICE OR OTHER AGENCY WITH THE LEGISLATIVE MANDATE TO LICENSE 6
+EMS PERSONNEL AT AND ABOVE THE LEVEL OF EMT EXISTS, THE GOVERNOR OF THAT 7
+STATE WILL DETERMINE WHICH ENTITY WILL BE RESPONSIBLE FOR ASSIGNING THE 8
+DELEGATE. 9
+2.  EACH DELEGATE SHALL BE ENTITLED TO ONE VOTE WITH REGARD TO THE 10
+PROMULGATION OF RULES AND CREATION OF BYLAWS AND SHALL OTHERWISE HAVE AN 11
+OPPORTUNITY TO PARTICIPATE IN THE BUSINESS AND AFFAIRS OF THE COMMISSION. 12
+A DELEGATE SHALL VOTE IN PERSON OR BY SUCH OTHER MEANS AS PROVIDED IN THE 13
+BYLAWS.  THE BYLAWS MAY PROVIDE FOR DELEGATES' PARTICIPATION IN MEETINGS 14
+BY TELEPHONE OR OTHER MEANS OF COMMUNICATION. 15
+3.  THE COMMISSION SHALL MEET AT LEAST ONCE DURING EACH CALENDAR 16
+YEAR. ADDITIONAL MEETINGS SHALL BE HELD AS SET FORTH IN THE BYLAWS. 17
+4.  ALL MEETINGS SHALL BE OPEN TO THE PUBLIC, AND PUBLIC NOTICE OF 18
+MEETINGS SHALL BE GIVEN IN THE SAME MANNER AS REQUIRED UNDER THE 19
+RULEMAKING PROVISIONS IN SECTION 12 OF THIS COMPACT. 20
+5.  THE COMMISSION MAY CONVENE IN A CLOSED, NONPUBLIC MEETING IF THE 21
+COMMISSION MUST DISCUSS ANY OF THE FOLLOWING: 22
+(a)  NONCOMPLIANCE OF A MEMBER STATE WITH ITS OBLIGATIONS UNDER THE 23
+COMPACT. 24
+(b)  THE EMPLOYMENT, COMPENSATION, DISCIPLINE OR OTHER PERSONNEL 25
+MATTERS, PRACTICES OR PROCEDURES RELATED TO SPECIFIC EMPLOYEES OR OTHER 26
+MATTERS RELATED TO THE COMMISSION'S INTERNAL PERSONNEL PRACTICES AND 27
+PROCEDURES. 28
+(c)  THE CURRENT, THREATENED OR REASONABLY ANTICIPATED LITIGATION. 29
+(d)  THE NEGOTIATION OF CONTRACTS FOR THE PURCHASE OR SALE OF GOODS, 30
+SERVICES OR REAL ESTATE. 31
+(e)  THE ACCUSATION OF ANY PERSON OF A CRIME OR THE FORMAL CENSURE 32
+OF ANY PERSON. 33
+(f)  THE DISCLOSURE OF TRADE SECRETS OR COMMERCIAL OR FINANCIAL 34
+INFORMATION THAT IS PRIVILEGED OR CONFIDENTIAL. 35
+(g)  THE DISCLOSURE OF INFORMATION OF A PERSONAL NATURE WHERE 36
+DISCLOSURE WOULD CONSTITUTE A CLEARLY UNWARRANTED INVASION OF PERSONAL 37
+PRIVACY. 38
+(h)  THE DISCLOSURE OF INVESTIGATORY RECORDS COMPILED FOR LAW 39
+ENFORCEMENT PURPOSES. 40
+(i)  THE DISCLOSURE OF INFORMATION RELATED TO ANY INVESTIGATORY 41
+REPORTS PREPARED BY OR ON BEHALF OF OR FOR USE OF THE COMMISSION OR 42
+ANOTHER COMMITTEE CHARGED WITH RESPONSIBILITY OF INVESTIGATION OR 43
+DETERMINATION OF COMPLIANCE ISSUES PURSUANT TO THIS COMPACT. 44
+
+S.B. 1235
+
+(j)  ANY MATTER SPECIFICALLY EXEMPTED FROM DISCLOSURE BY FEDERAL OR 1
+MEMBER STATE STATUTE. 2
+6.  IF A MEETING, OR PORTION OF A MEETING, IS CLOSED PURSUANT TO 3
+THIS SUBSECTION, THE COMMISSION'S LEGAL COUNSEL OR DESIGNEE SHALL CERTIFY 4
+THAT THE MEETING MAY BE CLOSED AND SHALL REFERENCE EACH RELEVANT EXEMPTING 5
+PROVISION.  THE COMMISSION SHALL KEEP MINUTES THAT FULLY AND CLEARLY 6
+DESCRIBE ALL MATTERS DISCUSSED IN THE CLOSED MEETING AND SHALL PROVIDE A 7
+FULL AND ACCURATE SUMMARY OF ACTIONS TAKEN, AND THE REASONS THEREFORE, 8
+INCLUDING A DESCRIPTION OF THE VIEWS EXPRESSED.  ALL DOCUMENTS CONSIDERED 9
+IN CONNECTION WITH AN ACTION SHALL BE IDENTIFIED IN SUCH MINUTES.  ALL 10
+MINUTES AND DOCUMENTS OF A CLOSED MEETING SHALL REMAIN UNDER SEAL, SUBJECT 11
+TO RELEASE BY A MAJORITY VOTE OF THE COMMISSION OR AN ORDER OF A COURT OF 12
+COMPETENT JURISDICTION. 13
+C.  THE COMMISSION, BY A MAJORITY VOTE OF THE DELEGATES, SHALL 14
+PRESCRIBE BYLAWS OR RULES, OR BOTH, TO GOVERN ITS CONDUCT AS MAY BE 15
+NECESSARY OR APPROPRIATE TO CARRY OUT THE PURPOSES AND EXERCISE THE POWERS 16
+OF THIS COMPACT, INCLUDING: 17
+1.  ESTABLISHING THE FISCAL YEAR OF THE COMMISSION. 18
+2.  PROVIDING REASONABLE STANDARDS AND PROCEDURES: 19
+(a)  FOR THE ESTABLISHMENT AND MEETINGS OF OTHER COMMITTEES. 20
+(b)  GOVERNING ANY GENERAL OR SPECIFIC DELEGATION OF ANY AUTHORITY 21
+OR FUNCTION OF THE COMMISSION. 22
+3.  PROVIDING REASONABLE PROCEDURES FOR CALLING AND CONDUCTING 23
+MEETINGS OF THE COMMISSION, ENSURING REASONABLE ADVANCE NOTICE OF ALL 24
+MEETINGS AND PROVIDING AN OPPORTUNITY FOR ATTENDANCE OF SUCH MEETINGS BY 25
+INTERESTED PARTIES, WITH ENUMERATED EXCEPTIONS DESIGNED TO PROTECT THE 26
+PUBLIC'S INTEREST, THE PRIVACY OF INDIVIDUALS AND PROPRIETARY INFORMATION, 27
+INCLUDING TRADE SECRETS.  THE COMMISSION MAY MEET IN CLOSED SESSION ONLY 28
+AFTER A MAJORITY OF THE MEMBERSHIP VOTES TO CLOSE A MEETING IN WHOLE OR IN 29
+PART.  AS SOON AS PRACTICABLE, THE COMMISSION SHALL MAKE PUBLIC A COPY OF 30
+THE VOTE TO CLOSE THE MEETING REVEALING THE VOTE OF EACH MEMBER WITH NO 31
+PROXY VOTES ALLOWED. 32
+4.  ESTABLISHING THE TITLES, DUTIES AND AUTHORITY AND REASONABLE 33
+PROCEDURES FOR ELECTING THE OFFICERS OF THE COMMISSION. 34
+5.  PROVIDING REASONABLE STANDARDS AND PROCEDURES FOR ESTABLISHING 35
+THE PERSONNEL POLICIES AND PROGRAMS OF THE COMMISSION. NOTWITHSTANDING ANY 36
+CIVIL SERVICE OR OTHER SIMILAR LAWS OF ANY MEMBER STATE, THE BYLAWS SHALL 37
+EXCLUSIVELY GOVERN THE PERSONNEL POLICIES AND PROGRAMS OF THE COMMISSION. 38
+6.  PROMULGATING A CODE OF ETHICS TO ADDRESS PERMISSIBLE AND 39
+PROHIBITED ACTIVITIES OF COMMISSION MEMBERS AND EMPLOYEES. 40
+7.  PROVIDING A MECHANISM FOR WINDING UP THE OPERATIONS OF THE 41
+COMMISSION AND THE EQUITABLE DISPOSITION OF ANY SURPLUS MONIES THAT MAY 42
+EXIST AFTER THE TERMINATION OF THIS COMPACT AFTER THE PAYMENT OR RESERVING 43
+OF ALL OF THE COMMISSION'S DEBTS OR OBLIGATIONS, OR BOTH. 44
+
+S.B. 1235
+
+8.  PUBLISHING THE COMMISSION'S BYLAWS AND FILING A COPY THEREOF, 1
+AND A COPY OF ANY AMENDMENT THERETO, WITH THE APPROPRIATE AGENCY OR 2
+OFFICER IN EACH MEMBER STATE, IF ANY. 3
+9.  MAINTAINING THE COMMISSION'S FINANCIAL RECORDS IN ACCORDANCE 4
+WITH THE BYLAWS. 5
+10.  MEETING AND TAKING SUCH ACTIONS AS ARE CONSISTENT WITH THE 6
+PROVISIONS OF THIS COMPACT AND THE BYLAWS. 7
+D.  THE COMMISSION SHALL HAVE THE FOLLOWING POWERS: 8
+1.  TO PROMULGATE UNIFORM RULES TO FACILITATE AND COORDINATE 9
+IMPLEMENTATION AND ADMINISTRATION OF THIS COMPACT. THE RULES SHALL HAVE 10
+THE FORCE AND EFFECT OF LAW AND SHALL BE BINDING IN ALL MEMBER STATES. 11
+2.  TO BRING AND PROSECUTE LEGAL PROCEEDINGS OR ACTIONS IN THE NAME 12
+OF THE COMMISSION, PROVIDED THAT THE STANDING OF ANY STATE EMS AUTHORITY 13
+OR OTHER REGULATORY BODY RESPONSIBLE FOR EMS PERSONNEL LICENSURE TO SUE OR 14
+BE SUED UNDER APPLICABLE LAW SHALL NOT BE AFFECTED. 15
+3.  TO PURCHASE AND MAINTAIN INSURANCE AND BONDS. 16
+4.  TO BORROW, ACCEPT OR CONTRACT FOR SERVICES OF PERSONNEL, 17
+INCLUDING EMPLOYEES OF A MEMBER STATE. 18
+5.  TO HIRE EMPLOYEES, ELECT OR APPOINT OFFICERS, FIX COMPENSATION, 19
+DEFINE DUTIES, GRANT SUCH INDIVIDUALS APPROPRIATE AUTHORITY TO CARRY OUT 20
+THE PURPOSES OF THIS COMPACT, AND TO ESTABLISH THE COMMISSION'S PERSONNEL 21
+POLICIES AND PROGRAMS RELATING TO CONFLICTS OF INTEREST, QUALIFICATIONS OF 22
+PERSONNEL AND OTHER RELATED PERSONNEL MATTERS. 23
+6.  TO ACCEPT ANY AND ALL APPROPRIATE DONATIONS AND GRANTS OF 24
+MONIES, EQUIPMENT, SUPPLIES, MATERIALS AND SERVICES, AND TO RECEIVE, USE 25
+AND DISPOSE OF THE SAME, PROVIDED THAT AT ALL TIMES THE COMMISSION SHALL 26
+STRIVE TO AVOID ANY APPEARANCE OF IMPROPRIETY AND CONFLICT OF INTEREST. 27
+7.  TO LEASE, PURCHASE, ACCEPT APPROPRIATE GIFTS OR DONATIONS OF, OR 28
+OTHERWISE TO OWN, HOLD, IMPROVE OR USE, ANY PROPERTY, REAL, PERSONAL OR 29
+MIXED, PROVIDED THAT AT ALL TIMES THE COMMISSION SHALL STRIVE TO AVOID ANY 30
+APPEARANCE OF IMPROPRIETY. 31
+8.  TO SELL, CONVEY, MORTGAGE, PLEDGE, LEASE, EXCHANGE, ABANDON OR 32
+OTHERWISE DISPOSE OF ANY PROPERTY, REAL, PERSONAL OR MIXED. 33
+9.  TO ESTABLISH A BUDGET AND MAKE EXPENDITURES. 34
+10.  TO BORROW MONIES. 35
+11.  TO APPOINT COMMITTEES, INCLUDING ADVISORY COMMITTEES COMPOSED 36
+OF MEMBERS, STATE REGULATORS, STATE LEGISLATORS OR THEIR REPRESENTATIVES, 37
+AND CONSUMER REPRESENTATIVES, AND SUCH OTHER INTERESTED PERSONS AS MAY BE 38
+DESIGNATED IN THIS COMPACT AND THE BYLAWS. 39
+12.  TO PROVIDE AND RECEIVE INFORMATION FROM, AND TO COOPERATE WITH, 40
+LAW ENFORCEMENT AGENCIES. 41
+13.  TO ADOPT AND USE AN OFFICIAL SEAL. 42
+14.  TO PERFORM SUCH OTHER FUNCTIONS AS MAY BE NECESSARY OR 43
+APPROPRIATE TO ACHIEVE THE PURPOSES OF THIS COMPACT CONSISTENT WITH THE 44
+STATE REGULATION OF EMS PERSONNEL LICENSURE AND PRACTICE. 45
+
+S.B. 1235
+
+E.  FINANCING OF THE COMMISSION IS AS FOLLOWS: 1
+1.  THE COMMISSION SHALL PAY, OR PROVIDE FOR THE PAYMENT OF, THE 2
+REASONABLE EXPENSES OF ITS ESTABLISHMENT, ORGANIZATION AND ONGOING 3
+ACTIVITIES. 4
+2.  THE COMMISSION MAY ACCEPT ANY AND ALL APPROPRIATE REVENUE 5
+SOURCES, DONATIONS AND GRANTS OF MONIES, EQUIPMENT, SUPPLIES, MATERIALS 6
+AND SERVICES. 7
+3.  THE COMMISSION MAY LEVY ON AND COLLECT AN ANNUAL ASSESSMENT FROM 8
+EACH MEMBER STATE OR IMPOSE FEES ON OTHER PARTIES TO COVER THE COST OF THE 9
+OPERATIONS AND ACTIVITIES OF THE COMMISSION AND ITS STAFF, WHICH MUST BE 10
+IN A TOTAL AMOUNT SUFFICIENT TO COVER ITS ANNUAL BUDGET AS APPROVED EACH 11
+YEAR FOR WHICH REVENUE IS NOT PROVIDED BY OTHER SOURCES. THE AGGREGATE 12
+ANNUAL ASSESSMENT AMOUNT SHALL BE ALLOCATED BASED ON A FORMULA TO BE 13
+DETERMINED BY THE COMMISSION, WHICH SHALL PROMULGATE A RULE BINDING ON ALL 14
+MEMBER STATES. 15
+4.  THE COMMISSION SHALL NOT INCUR OBLIGATIONS OF ANY KIND BEFORE 16
+SECURING THE MONIES ADEQUATE TO MEET THE OBLIGATIONS.  THE COMMISSION 17
+SHALL NOT PLEDGE THE CREDIT OF ANY MEMBER STATE, EXCEPT BY AND WITH THE 18
+AUTHORITY OF THE MEMBER STATE. 19
+5.  THE COMMISSION SHALL KEEP ACCURATE ACCOUNTS OF ALL RECEIPTS AND 20
+DISBURSEMENTS.  THE RECEIPTS AND DISBURSEMENTS OF THE COMMISSION ARE 21
+SUBJECT TO THE AUDIT AND ACCOUNTING PROCEDURES ESTABLISHED UNDER ITS 22
+BYLAWS. HOWEVER, ALL RECEIPTS AND DISBURSEMENTS OF MONIES HANDLED BY THE 23
+COMMISSION SHALL BE AUDITED YEARLY BY A CERTIFIED OR LICENSED PUBLIC 24
+ACCOUNTANT, AND THE REPORT OF THE AUDIT SHALL BE INCLUDED IN AND BECOME 25
+PART OF THE ANNUAL REPORT OF THE COMMISSION. 26
+F.  QUALIFIED IMMUNITY, DEFENSE AND INDEMNIFICATION ARE AS FOLLOWS: 27
+1.  THE MEMBERS, OFFICERS, EXECUTIVE DIRECTOR, EMPLOYEES AND 28
+REPRESENTATIVES OF THE COMMISSION ARE IMMUNE FROM SUIT AND LIABILITY, 29
+EITHER PERSONALLY OR IN THEIR OFFICIAL CAPACITY, FOR ANY CLAIM FOR DAMAGE 30
+TO OR LOSS OF PROPERTY OR PERSONAL INJURY OR OTHER CIVIL LIABILITY CAUSED 31
+BY OR ARISING OUT OF ANY ACTUAL OR ALLEGED ACT, ERROR OR OMISSION THAT 32
+OCCURRED, OR THAT THE PERSON AGAINST WHOM THE CLAIM IS MADE HAD A  33
+REASONABLE BASIS FOR BELIEVING OCCURRED WITHIN THE SCOPE OF COMMISSION 34
+EMPLOYMENT, DUTIES OR RESPONSIBILITIES, PROVIDED THAT THIS PARAGRAPH DOES 35
+NOT PROTECT ANY SUCH PERSON FROM SUIT OR LIABILITY, OR BOTH, FOR ANY 36
+DAMAGE, LOSS, INJURY OR LIABILITY CAUSED BY THE INTENTIONAL OR WILFUL OR 37
+WANTON MISCONDUCT OF THAT PERSON. 38
+2.  THE COMMISSION SHALL DEFEND ANY MEMBER, OFFICER, EXECUTIVE 39
+DIRECTOR, EMPLOYEE OR REPRESENTATIVE OF THE COMMISSION IN ANY CIVIL ACTION 40
+SEEKING TO IMPOSE LIABILITY ARISING OUT OF ANY ACTUAL OR ALLEGED ACT, 41
+ERROR OR OMISSION THAT OCCURRED WITHIN THE SCOPE OF COMMISSION EMPLOYMENT, 42
+DUTIES OR RESPONSIBILITIES, OR THAT THE PERSON AGAINST WHOM THE CLAIM IS 43
+MADE HAD A REASONABLE BASIS FOR BELIEVING OCCURRED WITHIN THE SCOPE OF 44
+COMMISSION EMPLOYMENT, DUTIES OR RESPONSIBILITIES, PROVIDED THAT THIS 45
+
+S.B. 1235
+
+PARAGRAPH DOES NOT PROHIBIT THAT PERSON FROM RETAINING THE PERSON'S OWN 1
+COUNSEL, AND PROVIDED FURTHER THAT THE ACTUAL OR ALLEGED ACT, ERROR OR 2
+OMISSION DID NOT RESULT FROM THAT PERSON'S INTENTIONAL OR WILFUL OR WANTON 3
+MISCONDUCT. 4
+3.  THE COMMISSION SHALL INDEMNIFY AND HOLD HARMLESS ANY MEMBER, 5
+OFFICER, EXECUTIVE DIRECTOR, EMPLOYEE OR  REPRESENTATIVE OF THE COMMISSION 6
+FOR THE AMOUNT OF ANY SETTLEMENT OR JUDGMENT OBTAINED AGAINST THAT PERSON 7
+ARISING OUT OF ANY ACTUAL OR ALLEGED ACT, ERROR OR OMISSION THAT OCCURRED 8
+WITHIN THE SCOPE OF COMMISSION EMPLOYMENT, DUTIES OR RESPONSIBILITIES, OR 9
+THAT SUCH PERSON HAD A REASONABLE BASIS FOR BELIEVING OCCURRED WITHIN THE 10
+SCOPE OF COMMISSION EMPLOYMENT, DUTIES OR RESPONSIBILITIES, PROVIDED THAT 11
+THE ACTUAL OR ALLEGED ACT, ERROR OR OMISSION DID NOT RESULT FROM THE 12
+INTENTIONAL OR WILFUL OR WANTON MISCONDUCT OF THAT PERSON. 13
+SECTION 11.  COORDINATED DATABASE 14
+A.  THE COMMISSION SHALL PROVIDE FOR THE DEVELOPMENT AND MAINTENANCE 15
+OF A COORDINATED DATABASE AND REPORTING SYSTEM CONTAINING LICENSURE, 16
+ADVERSE ACTION AND SIGNIFICANT INVESTIGATORY INFORMATION ON ALL LICENSED 17
+INDIVIDUALS IN MEMBER STATES. 18
+B.  NOTWITHSTANDING ANY OTHER PROVISION OF STATE LAW TO THE 19
+CONTRARY, A MEMBER STATE SHALL SUBMIT A UNIFORM DATA SET TO THE 20
+COORDINATED DATABASE ON ALL INDIVIDUALS TO WHOM THIS COMPACT APPLIES AS 21
+REQUIRED BY THE RULES OF THE COMMISSION, INCLUDING: 22
+1.  IDENTIFYING INFORMATION. 23
+2.  LICENSURE DATA. 24
+3.  SIGNIFICANT INVESTIGATORY INFORMATION. 25
+4.  ADVERSE ACTIONS AGAINST A LICENSE. 26
+5.  AN INDICATOR THAT A PRIVILEGE TO PRACTICE IS RESTRICTED, 27
+SUSPENDED OR REVOKED. 28
+6.  NONCONFIDENTIAL INFORMATION RELATED TO ALTERNATIVE PROGRAM 29
+PARTICIPATION. 30
+7.  ANY DENIAL OF AN APPLICATION FOR LICENSURE AND THE REASON OR 31
+REASONS FOR SUCH DENIAL. 32
+8.  OTHER INFORMATION THAT MAY FACILITATE THE ADMINISTRATION OF THIS 33
+COMPACT, AS DETERMINED BY THE RULES OF THE COMMISSION. 34
+C.  THE COORDINATED DATABASE ADMINISTRATOR SHALL PROMPTLY NOTIFY ALL 35
+MEMBER STATES OF ANY ADVERSE ACTION TAKEN AGAINST, OR SIGNIFICANT 36
+INVESTIGATIVE INFORMATION ON, ANY INDIVIDUAL IN A MEMBER STATE. 37
+D.  A MEMBER STATE THAT CONTRIBUTES INFORMATION TO THE COORDINATED 38
+DATABASE MAY DESIGNATE INFORMATION THAT MAY NOT BE SHARED WITH THE PUBLIC 39
+WITHOUT THE EXPRESS PERMISSION OF THAT MEMBER STATE. 40
+E.  ANY INFORMATION SUBMITTED TO THE COORDINATED DATABASE THAT IS 41
+SUBSEQUENTLY REQUIRED TO BE EXPUNGED BY THE LAWS OF THE MEMBER STATE 42
+CONTRIBUTING THE INFORMATION SHALL BE REMOVED FROM THE COORDINATED 43
+DATABASE. 44
+
+S.B. 1235
+
+SECTION 12.  RULEMAKING 1
+A.  THE COMMISSION SHALL EXERCISE ITS RULEMAKING POWERS PURSUANT TO 2
+THE CRITERIA SET FORTH IN THIS SECTION AND THE RULES ADOPTED THEREUNDER. 3
+RULES AND AMENDMENTS BECOME BINDING AS OF THE DATE SPECIFIED IN EACH RULE 4
+OR AMENDMENT. 5
+B.  IF A MAJORITY OF THE LEGISLATURES OF THE MEMBER STATES REJECTS A 6
+RULE BY ENACTING A STATUTE OR RESOLUTION IN THE SAME MANNER USED TO ADOPT 7
+THIS COMPACT, THAT RULE SHALL HAVE NO FURTHER FORCE AND EFFECT IN ANY 8
+MEMBER STATE. 9
+C.  RULES OR AMENDMENTS TO THE RULES SHALL BE ADOPTED AT A REGULAR 10
+OR SPECIAL MEETING OF THE COMMISSION. 11
+D.  BEFORE THE COMMISSION PROMULGATES AND ADOPTS A FINAL RULE OR 12
+RULES, AND AT LEAST SIXTY DAYS BEFORE THE MEETING AT WHICH THE RULE OR 13
+RULES WILL BE CONSIDERED AND VOTED ON, THE COMMISSION SHALL FILE A NOTICE 14
+OF PROPOSED RULEMAKING: 15
+1.  ON THE WEBSITE OF THE COMMISSION. 16
+2.  ON THE WEBSITE OF EACH MEMBER STATE EMS AUTHORITY OR IN THE 17
+PUBLICATION IN WHICH EACH STATE WOULD OTHERWISE PUBLISH PROPOSED RULES. 18
+E.  THE NOTICE OF PROPOSED RULEMAKING SHALL INCLUDE ALL OF THE 19
+FOLLOWING: 20
+1.  THE PROPOSED TIME, DATE AND LOCATION OF THE MEETING IN WHICH THE 21
+RULE OR RULES WILL BE CONSIDERED AND VOTED ON. 22
+2.  THE TEXT OF THE PROPOSED RULE OR RULES OR AMENDMENT AND THE 23
+REASON FOR THE PROPOSED RULE OR RULES. 24
+3.  A REQUEST FOR COMMENTS ON THE PROPOSED RULE OR RULES FROM ANY 25
+INTERESTED PERSON. 26
+4.  THE MANNER IN WHICH INTERESTED PERSONS MAY SUBMIT NOTICE TO THE 27
+COMMISSION OF THEIR INTENTION TO ATTEND THE PUBLIC HEARING AND ANY WRITTEN 28
+COMMENTS. 29
+F.  BEFORE ADOPTING A PROPOSED RULE, THE COMMISSION SHALL ALLOW 30
+PERSONS TO SUBMIT WRITTEN DATA, FACTS, OPINIONS AND ARGUMENTS, WHICH SHALL 31
+BE MADE AVAILABLE TO THE PUBLIC. 32
+G.  THE COMMISSION SHALL GRANT AN OPPORTUNITY FOR A PUBLIC HEARING 33
+BEFORE IT ADOPTS A RULE OR AMENDMENT IF A HEARING IS REQUESTED BY ANY OF 34
+THE FOLLOWING: 35
+1.  AT LEAST TWENTY-FIVE PERSONS. 36
+2.  A GOVERNMENTAL SUBDIVISION OR AGENCY. 37
+3.  AN ASSOCIATION HAVING AT LEAST TWENTY-FIVE MEMBERS. 38
+H.  IF A HEARING IS HELD ON THE PROPOSED RULE OR AMENDMENT, THE 39
+COMMISSION SHALL PUBLISH THE PLACE, TIME AND DATE OF THE SCHEDULED PUBLIC 40
+HEARING, AND THE FOLLOWING APPLY: 41
+1.  ALL PERSONS WISHING TO BE HEARD AT THE HEARING SHALL NOTIFY THE 42
+EXECUTIVE DIRECTOR OF THE COMMISSION OR OTHER DESIGNATED MEMBER IN WRITING 43
+AT LEAST FIVE BUSINESS DAYS BEFORE THE SCHEDULED DATE OF THE HEARING OF 44
+THEIR DESIRE TO APPEAR AND TESTIFY AT THE HEARING. 45
+
+S.B. 1235
+
+2.  HEARINGS SHALL BE CONDUCTED IN A MANNER PROVIDING EACH PERSON 1
+WHO WISHES TO COMMENT A FAIR AND REASONABLE OPPORTUNITY TO COMMENT ORALLY 2
+OR IN WRITING. 3
+3.  A TRANSCRIPT OF THE HEARING IS NOT REQUIRED UNLESS A WRITTEN 4
+REQUEST FOR A TRANSCRIPT IS MADE, IN WHICH CASE THE PERSON REQUESTING THE 5
+TRANSCRIPT SHALL BEAR THE COST OF PRODUCING THE TRANSCRIPT.  A RECORDING 6
+MAY BE MADE IN LIEU OF A TRANSCRIPT UNDER THE SAME TERMS AND CONDITIONS AS 7
+A TRANSCRIPT.  THIS PARAGRAPH DOES NOT PRECLUDE THE COMMISSION FROM MAKING 8
+A TRANSCRIPT OR RECORDING OF THE HEARING IF IT SO CHOOSES. 9
+4.  THIS SECTION DOES NOT REQUIRE A SEPARATE HEARING ON EACH RULE. 10
+RULES MAY BE GROUPED FOR THE CONVENIENCE OF THE COMMISSION AT HEARINGS 11
+REQUIRED BY THIS SECTION. 12
+I.  FOLLOWING THE SCHEDULED HEARING DATE, OR BY THE CLOSE OF 13
+BUSINESS ON THE SCHEDULED HEARING DATE IF THE HEARING WAS NOT HELD, THE 14
+COMMISSION SHALL CONSIDER ALL WRITTEN AND ORAL COMMENTS RECEIVED. 15
+J.  THE COMMISSION, BY MAJORITY VOTE OF ALL MEMBERS, SHALL TAKE 16
+FINAL ACTION ON THE PROPOSED RULE AND SHALL DETERMINE THE EFFECTIVE DATE 17
+OF THE RULE, IF ANY, BASED ON THE RULEMAKING RECORD AND THE FULL TEXT OF 18
+THE RULE. 19
+K.  IF NO WRITTEN NOTICE OF INTENT TO ATTEND THE PUBLIC HEARING BY 20
+INTERESTED PARTIES IS RECEIVED, THE COMMISSION MAY PROCEED WITH 21
+PROMULGATING THE PROPOSED RULE WITHOUT A PUBLIC HEARING. 22
+L.  ON A DETERMINATION THAT AN EMERGENCY EXISTS, THE COMMISSION MAY 23
+CONSIDER AND ADOPT AN EMERGENCY RULE WITHOUT PRIOR NOTICE, OPPORTUNITY FOR 24
+COMMENT OR HEARING, PROVIDED THAT THE USUAL RULEMAKING PROCEDURES PROVIDED 25
+IN THIS COMPACT AND IN THIS SECTION ARE RETROACTIVELY APPLIED TO THE RULE 26
+AS SOON AS REASONABLY POSSIBLE, IN NO EVENT LATER THAN NINETY DAYS AFTER 27
+THE EFFECTIVE DATE OF THE RULE. FOR THE PURPOSES OF THIS SUBSECTION, AN 28
+EMERGENCY RULE IS ONE THAT MUST BE ADOPTED IMMEDIATELY IN ORDER TO DO ANY 29
+OF THE FOLLOWING: 30
+1.  MEET AN IMMINENT THREAT TO PUBLIC HEALTH, SAFETY OR WELFARE. 31
+2.  PREVENT A LOSS OF COMMISSION OR MEMBER STATE MONIES. 32
+3.  MEET A DEADLINE FOR THE PROMULGATION OF AN ADMINISTRATIVE RULE 33
+THAT IS ESTABLISHED BY FEDERAL LAW OR RULE. 34
+4.  PROTECT THE PUBLIC HEALTH AND SAFETY. 35
+M.  THE COMMISSION OR AN AUTHORIZED COMMITTEE OF THE COMMISSION MAY 36
+DIRECT REVISIONS TO A PREVIOUSLY ADOPTED RULE OR AMENDMENT FOR PURPOSES OF 37
+CORRECTING TYPOGRAPHICAL ERRORS, ERRORS IN FORMAT, ERRORS IN CONSISTENCY 38
+OR GRAMMATICAL ERRORS.  PUBLIC NOTICE OF ANY REVISIONS SHALL BE POSTED ON 39
+THE WEBSITE OF THE COMMISSION.  THE REVISION SHALL BE SUBJECT TO CHALLENGE 40
+BY ANY PERSON FOR A PERIOD OF THIRTY DAYS AFTER POSTING.  THE REVISION MAY 41
+BE CHALLENGED ONLY ON GROUNDS THAT THE REVISION RESULTS IN A MATERIAL 42
+CHANGE TO A RULE.  A CHALLENGE SHALL BE MADE IN WRITING AND DELIVERED TO 43
+THE EXECUTIVE DIRECTOR OF THE COMMISSION BEFORE THE END OF THE NOTICE 44
+PERIOD.  IF NO CHALLENGE IS MADE, THE REVISION WILL TAKE EFFECT WITHOUT 45
+
+S.B. 1235
+
+FURTHER ACTION.  IF THE REVISION IS CHALLENGED, THE REVISION MAY NOT TAKE 1
+EFFECT WITHOUT THE APPROVAL OF THE COMMISSION. 2
+SECTION 13.  OVERSIGHT, DISPUTE RESOLUTION AND ENFORCEMENT 3
+A.  OVERSIGHT OF THE COMMISSION IS AS FOLLOWS: 4
+1.  THE EXECUTIVE, LEGISLATIVE AND JUDICIAL BRANCHES OF STATE 5
+GOVERNMENT IN EACH MEMBER STATE SHALL ENFORCE THIS COMPACT AND TAKE ALL 6
+ACTIONS NECESSARY AND APPROPRIATE TO EFFECTUATE THIS COMPACT'S PURPOSES 7
+AND INTENT.  THIS COMPACT AND THE RULES PROMULGATED HEREUNDER SHALL HAVE 8
+STANDING AS STATUTORY LAW. 9
+2.  ALL COURTS SHALL TAKE JUDICIAL NOTICE OF THIS COMPACT AND THE 10
+RULES IN ANY JUDICIAL OR ADMINISTRATIVE PROCEEDING IN A MEMBER STATE 11
+PERTAINING TO THE SUBJECT MATTER OF THIS COMPACT, WHICH MAY AFFECT THE 12
+POWERS, RESPONSIBILITIES OR ACTIONS OF THE COMMISSION. 13
+3.  THE COMMISSION IS ENTITLED TO RECEIVE SERVICE OF PROCESS IN ANY 14
+SUCH PROCEEDING AND SHALL HAVE STANDING TO INTERVENE IN SUCH A PROCEEDING 15
+FOR ALL PURPOSES.  FAILURE TO PROVIDE SERVICE OF PROCESS TO THE COMMISSION 16
+RENDERS A JUDGMENT OR ORDER VOID AS TO THE COMMISSION, THIS COMPACT OR 17
+PROMULGATED RULES. 18
+B.  DEFAULT, TECHNICAL ASSISTANCE AND TERMINATION ARE AS FOLLOWS: 19
+1.  IF THE COMMISSION DETERMINES THAT A MEMBER STATE HAS DEFAULTED 20
+IN THE PERFORMANCE OF ITS OBLIGATIONS OR RESPONSIBILITIES UNDER THIS 21
+COMPACT OR THE PROMULGATED RULES, THE COMMISSION SHALL: 22
+(a)  PROVIDE WRITTEN NOTICE TO THE DEFAULTING STATE AND OTHER MEMBER 23
+STATES OF THE NATURE OF THE DEFAULT, THE PROPOSED MEANS OF CURING THE 24
+DEFAULT AND ANY OTHER ACTION TO BE TAKEN BY THE COMMISSION. 25
+(b)  PROVIDE REMEDIAL TRAINING AND SPECIFIC TECHNICAL ASSISTANCE 26
+REGARDING THE DEFAULT. 27
+2.  IF A STATE IN DEFAULT FAILS TO CURE THE DEFAULT, THE DEFAULTING 28
+STATE MAY BE TERMINATED FROM THIS COMPACT ON AN AFFIRMATIVE VOTE OF A 29
+MAJORITY OF THE MEMBER STATES, AND ALL RIGHTS, PRIVILEGES AND BENEFITS 30
+CONFERRED BY THIS COMPACT MAY BE TERMINATED ON THE EFFECTIVE DATE OF 31
+TERMINATION. A CURE OF THE DEFAULT DOES NOT RELIEVE THE OFFENDING STATE OF 32
+OBLIGATIONS OR LIABILITIES INCURRED DURING THE PERIOD OF DEFAULT. 33
+3.  TERMINATION OF MEMBERSHIP IN THIS COMPACT SHALL BE IMPOSED ONLY 34
+AFTER ALL OTHER MEANS OF SECURING COMPLIANCE HAVE BEEN EXHAUSTED.  NOTICE 35
+OF INTENT TO SUSPEND OR TERMINATE SHALL BE GIVEN BY THE COMMISSION TO THE 36
+GOVERNOR, THE MAJORITY AND MINORITY LEADERS OF THE DEFAULTING STATE'S 37
+LEGISLATURE AND EACH MEMBER STATE. 38
+4.  A STATE THAT HAS BEEN TERMINATED IS RESPONSIBLE FOR ALL 39
+ASSESSMENTS, OBLIGATIONS AND LIABILITIES INCURRED THROUGH THE EFFECTIVE 40
+DATE OF TERMINATION, INCLUDING OBLIGATIONS THAT EXTEND BEYOND THE 41
+EFFECTIVE DATE OF TERMINATION. 42
+5.  THE COMMISSION SHALL NOT BEAR ANY COSTS RELATED TO A STATE THAT 43
+IS FOUND TO BE IN DEFAULT OR THAT HAS BEEN TERMINATED FROM THIS COMPACT, 44
+
+S.B. 1235
+
+UNLESS AGREED ON IN WRITING BETWEEN THE COMMISSION AND THE DEFAULTING 1
+STATE. 2
+6.  THE DEFAULTING STATE MAY APPEAL THE ACTION OF THE COMMISSION BY 3
+PETITIONING THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA 4
+OR THE FEDERAL DISTRICT WHERE THE COMMISSION HAS ITS PRINCIPAL OFFICES. 5
+THE PREVAILING MEMBER STATE SHALL BE AWARDED ALL COSTS OF SUCH LITIGATION, 6
+INCLUDING REASONABLE ATTORNEY FEES. 7
+C.  DISPUTE RESOLUTION IS AS FOLLOWS: 8
+1.  ON REQUEST BY A MEMBER STATE, THE COMMISSION SHALL ATTEMPT TO 9
+RESOLVE DISPUTES RELATED TO THIS COMPACT THAT ARISE AMONG MEMBER STATES 10
+AND BETWEEN MEMBER AND NONMEMBER STATES. 11
+2.  THE COMMISSION SHALL PROMULGATE A RULE PROVIDING FOR BOTH 12
+MEDIATION AND BINDING DISPUTE RESOLUTION FOR DISPUTES AS APPROPRIATE. 13
+D.  ENFORCEMENT IS AS FOLLOWS: 14
+1.  THE COMMISSION, IN THE REASONABLE EXERCISE OF ITS DISCRETION, 15
+SHALL ENFORCE THE PROVISIONS AND RULES OF THIS COMPACT. 16
+2.  BY MAJORITY VOTE, THE COMMISSION MAY INITIATE LEGAL ACTION IN 17
+THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA OR THE 18
+FEDERAL DISTRICT WHERE THE COMMISSION HAS ITS PRINCIPAL OFFICES AGAINST A 19
+MEMBER STATE IN DEFAULT TO ENFORCE COMPLIANCE WITH THE PROVISIONS OF THE 20
+COMPACT AND ITS PROMULGATED RULES AND BYLAWS.  THE RELIEF SOUGHT MAY 21
+INCLUDE BOTH INJUNCTIVE RELIEF AND DAMAGES.  IF JUDICIAL ENFORCEMENT IS 22
+NECESSARY, THE PREVAILING MEMBER STATE SHALL BE AWARDED ALL COSTS OF SUCH 23
+LITIGATION, INCLUDING REASONABLE ATTORNEY FEES. 24
+3.  THE REMEDIES PRESCRIBED IN THIS COMPACT SHALL NOT BE THE 25
+EXCLUSIVE REMEDIES OF THE COMMISSION. THE COMMISSION MAY PURSUE ANY OTHER 26
+REMEDIES AVAILABLE UNDER FEDERAL OR STATE LAW. 27
+SECTION 14.  DATE OF IMPLEMENTATION OF THE INTERSTATE 28
+COMMISSION FOR EMS PERSONNEL PRACTICE AND ASSOCIATED 29
+RULES, WITHDRAWAL AND AMENDMENT 30
+A.  THIS COMPACT IS EFFECTIVE ON THE DATE ON WHICH THE COMPACT 31
+STATUTE IS ENACTED INTO LAW IN THE TENTH MEMBER STATE.  THE PROVISIONS, 32
+WHICH BECOME EFFECTIVE AT THAT TIME, SHALL BE LIMITED TO THE POWERS 33
+GRANTED TO THE COMMISSION RELATING TO ASSEMBLY AND THE PROMULGATION OF 34
+RULES.  THEREAFTER, THE COMMISSION SHALL MEET AND EXERCISE RULEMAKING 35
+POWERS NECESSARY TO IMPLEMENT AND ADMINISTER THIS COMPACT. 36
+B.  ANY STATE THAT JOINS THIS COMPACT AFTER THE COMMISSION'S INITIAL 37
+ADOPTION OF THE RULES IS SUBJECT TO THE RULES AS THEY EXIST ON THE DATE ON 38
+WHICH THIS COMPACT BECOMES LAW IN THAT STATE.  ANY RULE THAT HAS BEEN 39
+PREVIOUSLY ADOPTED BY THE COMMISSION HAS THE FULL FORCE AND EFFECT OF LAW 40
+ON THE DAY THIS COMPACT BECOMES LAW IN THAT STATE. 41
+C.  ANY MEMBER STATE MAY WITHDRAW FROM THIS COMPACT BY ENACTING A 42
+STATUTE REPEALING THE SAME, AND THE FOLLOWING APPLY: 43
+1.  A MEMBER STATE'S WITHDRAWAL DOES NOT TAKE EFFECT UNTIL SIX 44
+MONTHS AFTER ENACTMENT OF THE REPEALING STATUTE. 45
+
+S.B. 1235
+
+2.  WITHDRAWAL DOES NOT AFFECT THE CONTINUING REQUIREMENT OF THE 1
+WITHDRAWING STATE'S EMS AUTHORITY TO COMPLY WITH THE INVESTIGATIVE AND 2
+ADVERSE ACTION REPORTING REQUIREMENTS OF THIS ACT BEFORE THE EFFECTIVE 3
+DATE OF WITHDRAWAL. 4
+D.  THIS COMPACT DOES NOT INVALIDATE OR PREVENT ANY EMS PERSONNEL 5
+LICENSURE AGREEMENT OR OTHER COOPERATIVE ARRANGEMENT BETWEEN A MEMBER 6
+STATE AND A NONMEMBER STATE THAT DOES NOT CONFLICT WITH THE PROVISIONS OF 7
+THIS COMPACT. 8
+E.  THIS COMPACT MAY BE AMENDED BY THE MEMBER STATES.  AN AMENDMENT 9
+TO THIS COMPACT DOES NOT BECOME EFFECTIVE AND BINDING ON ANY MEMBER STATE 10
+UNTIL IT IS ENACTED INTO THE LAWS OF ALL MEMBER STATES. 11
+SECTION 15.  CONSTRUCTION AND SEVERABILITY 12
+THIS COMPACT SHALL BE LIBERALLY CONSTRUED SO AS TO EFFECTUATE THE 13
+PURPOSES OF THIS COMPACT.  IF THIS COMPACT IS HELD CONTRARY TO THE 14
+CONSTITUTION OF ANY STATE MEMBER THERETO, THIS COMPACT REMAINS IN FULL 15
+FORCE AND EFFECT AS TO THE REMAINING MEMBER STATES.  THIS COMPACT DOES NOT 16
+SUPERSEDE STATE LAW OR RULES RELATED TO LICENSURE OF EMS AGENCIES.  17
+Sec. 5.  Section 41-619.51, Arizona Revised Statutes, is amended to 18
+read: 19
+41-619.51.  Definitions 20
+In this article, unless the context otherwise requires: 21
+1.  "Agency" means the supreme court, the department of economic 22
+security, the department of child safety, the department of education, the 23
+department of health services, the department of juvenile corrections, the 24
+department of emergency and military affairs, the department of public 25
+safety, the department of transportation, the state real estate 26
+department, the department of insurance and financial institutions, the 27
+Arizona game and fish department, the Arizona department of agriculture, 28
+the board of examiners of nursing care institution administrators and 29
+assisted living facility managers, the state board of dental examiners, 30
+the Arizona state board of pharmacy, the board of physical therapy, the 31
+state board of psychologist examiners, the board of athletic training, the 32
+board of occupational therapy examiners, the state board of podiatry 33
+examiners, the acupuncture board of examiners, the state board of 34
+technical registration, the board of massage therapy, the board of 35
+behavioral health examiners or the Arizona department of housing.  36
+2.  "Board" means the board of fingerprinting. 37
+3.  "Central registry exception" means notification to the 38
+department of economic security, the department of child safety or the 39
+department of health services, as appropriate, pursuant to section 40
+41-619.57 that the person is not disqualified because of a central 41
+registry check conducted pursuant to section 8-804. 42
+4.  "Expedited review" means an examination, in accordance with 43
+board rule, of the documents an applicant submits by the board or its 44
+hearing officer without the applicant being present. 45
+
+S.B. 1235
+
+5.  "Good cause exception" means the issuance of a fingerprint 1
+clearance card to an employee pursuant to section 41-619.55. 2
+6.  "Person" means a person who is required to be fingerprinted 3
+pursuant to this article or who is subject to a central registry check and 4
+any of the following: 5
+(a)  Section 3-314. 6
+(b)  Section 8-105. 7
+(c)  Section 8-322. 8
+(d)  Section 8-463. 9
+(e)  Section 8-509. 10
+(f)  Section 8-802. 11
+(g)  Section 8-804. 12
+(h)  Section 15-183. 13
+(i)  Section 15-503. 14
+(j)  Section 15-512. 15
+(k)  Section 15-534. 16
+(l)  Section 15-763.01. 17
+(m)  Section 15-782.02. 18
+(n)  Section 15-1330. 19
+(o)  Section 15-1881. 20
+(p)  Section 17-215. 21
+(q)  Section 28-3228. 22
+(r)  Section 28-3413. 23
+(s)  Section 32-122.02. 24
+(t)  Section 32-122.05. 25
+(u)  Section 32-122.06. 26
+(v)  Section 32-823. 27
+(w)  Section 32-1232. 28
+(x)  Section 32-1276.01. 29
+(y)  Section 32-1284. 30
+(z)  Section 32-1297.01. 31
+(aa)  Section 32-1904. 32
+(bb)  Section 32-1941. 33
+(cc)  Section 32-1982. 34
+(dd)  Section 32-2022. 35
+(ee)  Section 32-2063. 36
+(ff)  Section 32-2108.01. 37
+(gg)  Section 32-2123. 38
+(hh)  Section 32-2371. 39
+(ii)  Section 32-3271. 40
+(jj)  Section 32-3430. 41
+(kk)  Section 32-3620. 42
+(ll)  Section 32-3668. 43
+(mm)  Section 32-3669. 44
+(nn)  Section 32-3922. 45
+
+S.B. 1235
+
+(oo)  Section 32-3924. 1
+(pp)  Section 32-4128. 2
+(qq)  Section 32-4222. 3
+(rr)  Section 36-113. 4
+(ss)  Section 36-207.  5
+(tt)  Section 36-411. 6
+(uu)  Section 36-425.03. 7
+(vv)  Section 36-446.04. 8
+(ww)  Section 36-594.01. 9
+(xx)  Section 36-594.02. 10
+(yy)  Section 36-766.01. 11
+(zz)  Section 36-882. 12
+(aaa)  Section 36-883.02. 13
+(bbb)  Section 36-897.01. 14
+(ccc)  Section 36-897.03. 15
+(ddd)  Section 36-1940. 16
+(eee)  Section 36-1940.01. 17
+(fff)  Section 36-2069. 18
+(ggg)  SECTION 36-2202. 19
+(ggg)  (hhh)  Section 36-3008. 20
+(hhh)  (iii)  Section 41-619.53. 21
+(iii)  (jjj)  Section 41-1964. 22
+(jjj)  (kkk)  Section 41-1967.01.  23
+(kkk)  (lll)  Section 41-1968. 24
+(lll)  (mmm)  Section 41-1969. 25
+(mmm)  (nnn)  Section 41-2814. 26
+(nnn)  (ooo)  Section 41-4025. 27
+(ooo)  (ppp)  Section 46-141, subsection A or B. 28
+(ppp)  (qqq)  Section 46-321. 29
+Sec. 6.  Section 41-1758, Arizona Revised Statutes, is amended to 30
+read: 31
+41-1758.  Definitions 32
+In this article, unless the context otherwise requires: 33
+1.  "Agency" means the supreme court, the department of economic 34
+security, the department of child safety, the department of education, the 35
+department of health services, the department of juvenile corrections, the 36
+department of emergency and military affairs, the department of public 37
+safety, the department of transportation, the state real estate 38
+department, the department of insurance and financial institutions, the 39
+board of fingerprinting, the Arizona game and fish department, the Arizona 40
+department of agriculture, the board of examiners of nursing care 41
+institution administrators and assisted living facility managers, the 42
+state board of dental examiners, the Arizona state board of pharmacy, the 43
+board of physical therapy, the state board of psychologist examiners, the 44
+board of athletic training, the board of occupational therapy examiners, 45
+
+S.B. 1235
+
+the state board of podiatry examiners, the acupuncture board of examiners, 1
+the state board of technical registration, the board of massage therapy, 2
+the board of behavioral health examiners or the Arizona department of 3
+housing. 4
+2.  "Division" means the fingerprinting division in the department 5
+of public safety. 6
+3.  "Electronic or internet-based fingerprinting services" means a 7
+secure system for digitizing applicant fingerprints and transmitting the 8
+applicant data and fingerprints of a person or entity submitting 9
+fingerprints to the department of public safety for any authorized purpose 10
+under this title.  For the purposes of this paragraph, "secure system" 11
+means a system that complies with the information technology security 12
+policy approved by the department of public safety. 13
+4.  "Good cause exception" means the issuance of a fingerprint 14
+clearance card to an applicant pursuant to section 41-619.55. 15
+5.  "Person" means a person who is required to be fingerprinted 16
+pursuant to any of the following: 17
+(a)  Section 3-314. 18
+(b)  Section 8-105. 19
+(c)  Section 8-322. 20
+(d)  Section 8-463. 21
+(e)  Section 8-509. 22
+(f)  Section 8-802. 23
+(g)  Section 15-183. 24
+(h)  Section 15-503. 25
+(i)  Section 15-512. 26
+(j)  Section 15-534. 27
+(k)  Section 15-763.01. 28
+(l)  Section 15-782.02. 29
+(m)  Section 15-1330. 30
+(n)  Section 15-1881. 31
+(o)  Section 17-215. 32
+(p)  Section 28-3228. 33
+(q)  Section 28-3413. 34
+(r)  Section 32-122.02. 35
+(s)  Section 32-122.05. 36
+(t)  Section 32-122.06. 37
+(u)  Section 32-823. 38
+(v)  Section 32-1232. 39
+(w)  Section 32-1276.01. 40
+(x)  Section 32-1284. 41
+(y)  Section 32-1297.01. 42
+(z)  Section 32-1904. 43
+(aa)  Section 32-1941. 44
+(bb)  Section 32-1982. 45
+
+S.B. 1235
+
+(cc)  Section 32-2022. 1
+(dd)  Section 32-2063. 2
+(ee)  Section 32-2108.01. 3
+(ff)  Section 32-2123. 4
+(gg)  Section 32-2371. 5
+(hh)  Section 32-3271. 6
+(ii)  Section 32-3430. 7
+(jj)  Section 32-3620. 8
+(kk)  Section 32-3668. 9
+(ll)  Section 32-3669. 10
+(mm)  Section 32-3922. 11
+(nn)  Section 32-3924. 12
+(oo)  Section 32-4128. 13
+(pp)  Section 32-4222.  14
+(qq)  Section 36-113. 15
+(rr)  Section 36-207. 16
+(ss)  Section 36-411. 17
+(tt)  Section 36-425.03. 18
+(uu)  Section 36-446.04. 19
+(vv)  Section 36-594.01. 20
+(ww)  Section 36-594.02. 21
+(xx)  Section 36-766.01. 22
+(yy)  Section 36-882. 23
+(zz)  Section 36-883.02. 24
+(aaa)  Section 36-897.01. 25
+(bbb)  Section 36-897.03.  26
+(ccc)  Section 36-1940. 27
+(ddd)  Section 36-1940.01. 28
+(eee)  Section 36-2069. 29
+(fff)  SECTION 36-2202. 30
+(fff)  (ggg)  Section 36-3008.  31
+(ggg)  (hhh)  Section 41-619.52. 32
+(hhh)  (iii)  Section 41-619.53. 33
+(iii)  (jjj)  Section 41-1964. 34
+(jjj)  (kkk)  Section 41-1967.01. 35
+(kkk)  (lll)  Section 41-1968.  36
+(lll)  (mmm)  Section 41-1969. 37
+(mmm)  (nnn)  Section 41-2814. 38
+(nnn)  (ooo)  Section 41-4025. 39
+(ooo)  (ppp)  Section 46-141, subsection A or B. 40
+(ppp)  (qqq)  Section 46-321. 41
+6.  "Rap back services" has the same meaning prescribed in section 42
+41-1750. 43
+7.  "Vulnerable adult" has the same meaning prescribed in section 44
+13-3623. 45
+
+S.B. 1235
+
+Sec. 7.  Section 41-1758.01, Arizona Revised Statutes, is amended to 1
+read: 2
+41-1758.01.  Fingerprinting division; powers and duties 3
+A.  The fingerprinting division is established in the department of 4
+public safety and shall: 5
+1.  Conduct fingerprint background checks for persons and applicants 6
+who are seeking licenses from state agencies, employment with licensees, 7
+contract providers and state agencies or employment or educational 8
+opportunities with agencies that require fingerprint background checks 9
+pursuant to sections 3-314, 8-105, 8-322, 8-463, 8-509, 8-802, 15-183, 10
+15-503, 15-512, 15-534, 15-763.01, 15-782.02, 15-1330, 15-1881, 17-215, 11
+28-3228, 28-3413, 32-122.02, 32-122.05, 32-122.06, 32-823, 32-1232, 12
+32-1276.01, 32-1284, 32-1297.01, 32-1904, 32-1941, 32-1982, 32-2022, 13
+32-2063, 32-2108.01, 32-2123, 32-2371, 32-3271, 32-3430, 32-3620, 32-3668, 14
+32-3669, 32-3922, 32-3924, 32-4128, 32-4222, 36-113, 36-207, 36-411, 15
+36-425.03, 36-446.04, 36-594.01, 36-594.02, 36-766.01, 36-882, 36-883.02, 16
+36-897.01, 36-897.03, 36-1940, 36-1940.01, 36-2069, 36-2202, 36-3008, 17
+41-619.52, 41-619.53, 41-1964, 41-1967.01, 41-1968, 41-1969, 41-2814 and  18
+41-4025, section 46-141, subsection A or B and section 46-321. 19
+2.  Issue fingerprint clearance cards.  On issuance, a fingerprint 20
+clearance card becomes the personal property of the cardholder and the 21
+cardholder shall retain possession of the fingerprint clearance card. 22
+3.  On submission of an application for a fingerprint clearance 23
+card, collect the fees established by the board of fingerprinting pursuant 24
+to section 41-619.53 and deposit, pursuant to sections 35-146 and 35-147, 25
+the monies collected in the board of fingerprinting fund. 26
+4.  Inform in writing each person who submits fingerprints for a 27
+fingerprint background check of the right to petition the board of 28
+fingerprinting for a good cause exception pursuant to section 41-1758.03, 29
+41-1758.04 or 41-1758.07. 30
+5.  If after conducting a state and federal criminal history records 31
+check the division determines that it is not authorized to issue a 32
+fingerprint clearance card to a person, inform the person in writing that 33
+the division is not authorized to issue a fingerprint clearance card.  The 34
+notice shall include the criminal history information on which the denial 35
+was based.  This criminal history information is subject to dissemination 36
+restrictions pursuant to section 41-1750 and Public Law 92-544. 37
+6.  Notify the person in writing if the division suspends, revokes 38
+or places a driving restriction notation on a fingerprint clearance card 39
+pursuant to section 41-1758.04.  The notice shall include the criminal 40
+history information on which the suspension, revocation or placement of 41
+the driving restriction notation was based.  This criminal history 42
+information is subject to dissemination restrictions pursuant to section 43
+41-1750 and Public Law 92-544. 44
+7.  Administer and enforce this article. 45
+
+S.B. 1235
+
+B.  The fingerprinting division may contract for electronic or 1
+internet-based fingerprinting services through an entity or entities for 2
+the acquisition and transmission of applicant fingerprint and data 3
+submissions to the department, including identity verified fingerprints 4
+pursuant to section 15-106.  The entity or entities contracted by the 5
+department of public safety may charge the applicant a fee for services 6
+provided pursuant to this article.  The entity or entities contracted by 7
+the department of public safety shall comply with: 8
+1.  All information privacy and security measures and submission 9
+standards established by the department of public safety. 10
+2.  The information technology security policy approved by the 11
+department of public safety.  12
+
+APPROVED BY THE GOVERNOR JUNE 19, 2026.
+
+FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 22, 2026.
