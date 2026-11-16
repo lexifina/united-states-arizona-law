@@ -1,0 +1,8 @@
+# Sec. 23-11. Nuisances.
+
+A. Anything which is obnoxious to health, or is indecent, or is offensive to the senses, or is an obstruction to the free use of property so as to interfere with the comfortable enjoyment of life or property by any considerable
+number of persons, or unlawfully obstructs any public street, alley, sidewalk or highway is hereby declared a nuisance and may be abated by order of the City Court. Every person who commits or maintains a nuisance shall be guilty of a misdemeanor.
+
+B. Any building, structure or utility determined to be unsafe and an imminent danger to the health, safety or welfare of the citizens of the City of Phoenix by the Superintendent of the Housing Services Division, or any building, structure or lot which is in such a condition as to constitute an imminent danger of fire, as determined by the Fire Marshal, shall constitute a public nuisance, subject to summary abatement, through either repair, cleaning up and removal of offending material, or the prevention of access through boarding up or other appropriate means.
+
+C. Should any of the conditions as set forth in section (B) hereof be found to exist by the designated official, such official is hereby authorized to summarily abate the nuisance in one of the manners set forth above and the cost of such abatement shall be certified to the City Treasurer who shall collect the sum due, together with interest thereon at the rate established by law, from the owner of the subject property or the person, or persons, entitled to immediate possession thereof. (Code 1962, § 27-47; Ord. No. G-1496, § 1)
