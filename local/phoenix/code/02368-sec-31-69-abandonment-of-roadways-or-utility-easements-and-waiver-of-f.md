@@ -1,0 +1,5 @@
+# Sec. 31-69. Abandonment of roadways or utility easements and waiver of federal patent land right-of-way; application and filing; fees.
+
+Fees required for processing applications for abandonment of roadways or easements and waiver of federal patent land rights-of-way shall be as set forth in appendix A.2 of the City Code. No application for abandonment or waiver will be accepted by the Development Services Department until the processing fee is paid. However, no fee shall be charged when the Planning and Development Department initiates an application for abandonment or waiver. Nor shall any fee be charged for letter requests to exchange roadway or for letter requests for disposition of unnecessary roadway. (Code 1962, § 35-81; Ord. No. G-1040, § 2; Ord. No. G-1442, § 1; Ord. No. G-1992, § 1; Ord. No. G-2241, § 1; Ord. No. G-2515, § 1; Ord. No. G-2523, § 1; Ord. No. G-2731, § 1; Ord. No. G-2771, § 1; Ord. No. G-2884, § 1; Ord. No. G-3015, § 1; Ord. No. G-3313, § 1; Ord. No. G-3346, § 3; Ord. No. G-3497, § 1; Ord. No. G-5590, § 1, 2011)
+
+---
