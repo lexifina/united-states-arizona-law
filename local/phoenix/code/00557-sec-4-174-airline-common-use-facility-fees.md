@@ -1,0 +1,6 @@
+# Sec. 4-174. Airline common use facility fees.
+
+A. Airline rates and charges for the common use facilities (including international Federal Inspection Services) are set forth in the airline rates and charges schedule.
+B. All fees and surcharges not timely paid shall be deemed delinquent and assessed a delinquent account fee in accordance with Section 4-7.
+
+C. The Aviation Director is authorized to promulgate by separate administrative rule such reasonable and appropriate definitions as are deemed necessary to implement the provisions of this section. (Ord. No. G-4116, § 2, 1998; Ord. No. G-4190, § 2, 1999; Ord. No. G-4276, § 2, 2000; Ord. No. G-4315, § 2, 2000; Ord. No. G-4353, § 2, 2001; Ord. No. G-4400, §§ 2, 3, 2001; Ord. No. G-4440, §§ 2, 3, 2002; Ord. No. G-4475, § 2, 2002; Ord. No. G-4518, § 2, 2003; Ord. No. G-4612, §§ 2, 3, 2004; Ord. No. G-4708, §§ 2, 3, 2005; Ord. No. G-4803, §§ 2, 3, 2006; Ord. No. G-4908, § 1, 2007; Ord. No. G-5160, §§ 2, 3, 2008; Ord. No. G-5361, §§ 2, 3, 2009; Ord. No. G-5516, §§ 2, 3, 2010; Ord. No. G-5621, 2011; Ord. No. G-5704, 2012; Ord. No. G-5807, 2013; Ord. No. G-5917, 2014; Ord. No. G-6039, 2015; Ord. No. G-6169, 2016; Ord. No. G-6321, 2017; Ord. No. G-6394, 2017)
