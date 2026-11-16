@@ -1,0 +1,6 @@
+# Sec. 7-4. Chapter exclusions; public property; certain dancehalls; nonprofit associations and educational institutions.
+
+A. The provisions of this Chapter shall not apply to any device or establishment located upon any property owned by the United States of America, the State of Arizona, or Maricopa County. In addition, the provisions of this
+Chapter shall not apply to any device or amusement taking place upon property owned by the City of Phoenix unless the device or establishment is privately owned or privately operated, in which case the provisions of this Chapter shall apply.
+
+B. The provisions of this Chapter shall not apply to teenage dancehalls in which dances are conducted and controlled exclusively by qualifying charitable organizations or public or private schools and in which dances are under the exclusive planning and direction of duly elected or appointed officers or committees of such institutions, organizations or schools and whereby after payment of expenses all of the proceeds collected as admission fee or cover charge therefor go directly to charitable or welfare purposes or directly into the treasury of such institutions, organizations or schools. (Ord. No. G-1964, § 3; Ord. No. G-3571, § 2; Ord. No. G-3598, § 1; Ord. No. G-3599, § 2; Ord. No. G-3922, § 3, 1996; Ord. No. G-4409, § 3, 2002; Ord. No. G-5389, § 4, 2009)
