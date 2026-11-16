@@ -1,0 +1,3 @@
+# Sec. 39-13.2. Recording a notice of violation.
+
+The City may record a notice of violation with the Office of the County Recorder. A recorded notice of violation shall run with the land and shall constitute notice, for all purposes of this ordinance, to all persons or entities thereafter acquiring an interest in the property. Failure to record a notice of violation shall not affect the validity of the notice as to persons who receive the notice. when the property is brought into compliance, if a notice of violation was recorded, a satisfaction of notice of violation shall be recorded. (Ord. No. G-5353, § 9, 2009)
