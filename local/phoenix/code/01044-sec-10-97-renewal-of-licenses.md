@@ -1,0 +1,3 @@
+# Sec. 10-97. Renewal of licenses.
+
+Any license issued pursuant to the provisions of this Article that has not been revoked may be renewed for a period of time not to exceed one year on written application to the City Clerk made at least forty-five days, but no earlier than the fifth city business day of October, prior to the expiration date of the current valid license. The renewal application shall be on a form provided by the City Clerk, shall contain all of the information required by Section 10-91, and shall include the renewal fee provided for in this Article. (Ord. No. G-2941, § 1; Ord. No. G-3216, § 1; Ord. No. G-3683, § 29; Ord. No. G-5035, § 12, 2007)
