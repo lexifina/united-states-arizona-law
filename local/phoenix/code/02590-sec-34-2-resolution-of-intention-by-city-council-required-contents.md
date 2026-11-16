@@ -1,0 +1,3 @@
+# Sec. 34-2. Resolution of intention by City Council—Required; contents.
+
+Before ordering and directing the planting, care and maintenance of grass, shrubbery and trees on any street, the City Council shall pass a resolution of intention to do so briefly and sufficiently describing the work proposed to be done and specifying the date, as nearly as possible, at which and the period of time, not to exceed ten years, for which it is proposed that the City assume charge of such planting, care and maintenance. In the resolution of intention there shall be fixed a time and place for the hearing of protests respecting the proposed improvement, which time shall not be less than fifteen days from the date of its adoption. (Code 1962, § 35-23)
