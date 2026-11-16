@@ -1,0 +1,3 @@
+# Sec. 23-89. Railroads—Unused tickets.
+
+It shall be unlawful for any person except such person as may be a regularly authorized agent of a railroad company maintaining offices within the City to engage in the business of buying or selling the unused portions of nontransferable tickets, the use of which is restricted to the original purchaser by the railroad company issuing them, or to act as vender or broker of partially used nontransferable railroad tickets, or to solicit personally or by advertisement or in any other manner to aid in the sale or purchase of partially used nontransferable railroad tickets, or the unused portion of nontransferable tickets within the limits of the City. (Code 1962, § 27-61)
