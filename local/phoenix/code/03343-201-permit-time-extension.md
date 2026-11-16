@@ -1,0 +1,7 @@
+# 201 Permit Time Extension.
+
+One-time Permit Extension 50% of current permit fee
+
+Application and payment must be received prior to expiration date of the permit.
+
+(Ord. No. G-5458, § 1(Exh. A), 2009; Ord. No. G-5472, § 1(Exh. A), 2010)
