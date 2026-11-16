@@ -1,0 +1,4 @@
+# Sec. 2-922. Terms of office.
+
+A. The members of the Historic Preservation Commission shall serve terms on the Heritage Commission concurrent with their terms on the Historic Preservation Commission.
+B. The two additional members on the Commission shall be appointed by the City Council upon nomination by the Mayor, City Council member, City staff or a member of the public and shall serve staggered three-year terms. One of the members initially appointed shall serve a three-year term. The remaining member initially appointed shall serve a two-year term. All subsequent appointments shall be for three-year terms. No member shall serve more than two full terms, together with any term or partial term that is less than three years. Any vacancy occurring during a term shall be filled by appointment by the City Council for the balance of the unexpired term. (Ord. No. G-4174, § 1, 1999; Ord. No. G-5318, § 1, 2009)
