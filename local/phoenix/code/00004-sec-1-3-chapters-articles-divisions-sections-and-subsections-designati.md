@@ -1,0 +1,3 @@
+# Sec. 1-3. Chapters, articles, divisions, sections and subsections—Designations, headings, and catchlines.
+
+All designations and headings of chapters, articles, or divisions; all catchlines of sections printed in boldface type; and all catchlines of subsections printed in italic type are intended only for convenience in arrangement and as mere catchwords to indicate the contents of such chapters, articles, divisions, sections or subsections. They shall not be deemed or taken to be any part of or title of such chapters, articles, divisions, sections or subsections; nor, unless expressly so provided, shall they be so deemed upon amendment or re-enactment; nor shall they be construed to alter the otherwise intended meaning of any provision of this Code. (Code 1962, § 1-3)
