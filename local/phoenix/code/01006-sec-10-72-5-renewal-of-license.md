@@ -1,0 +1,5 @@
+# Sec. 10-72.5. Renewal of license.
+
+A. The holder of a primary alarm business license, reciprocal alarm business license or alarm agent license shall renew the license annually by submitting a renewal application containing the information listed in Section 10-72.2 or 10-72.3, as applicable, and paying the required renewal fee and the costs for a criminal history investigation. The holder of a reciprocal alarm business license, as a condition of renewal, shall also submit a copy of the approved primary alarm business license upon which reciprocity is based.
+
+B. Applications for license renewal shall be filed with the licensing authority not later than ninety days prior to the expiration of the license currently in effect. Applications for license renewal shall not be accepted after ninety days prior to the expiration date of the license. In the event that a license expires without the licensee having submitted a timely application for renewal, the holder of the expired license must file a new application for initial license and shall comply with all of the requirements provided herein for obtaining an initial license. (Ord. No. G-4378, § 4, 2001)
