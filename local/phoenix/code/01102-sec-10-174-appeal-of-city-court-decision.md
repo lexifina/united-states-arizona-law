@@ -1,0 +1,3 @@
+# Sec. 10-174. Appeal of City Court decision.
+
+Any party may appeal the judgment of the City Court to the Superior Court. Appeals from civil proceedings shall be in accordance with the Superior Court Rules of Appellate Procedure, Civil. Appeals from criminal proceedings shall be in accordance with the Superior Court Rules of Appellate Procedure, Criminal. Execution of any judgment shall be stayed pending appeal when the defendant posts an appeal bond in accordance with the order of the trial court, or when no bond is fixed and a notice of appeal has not been filed. (Ord. No. G-4299, § 1, 2000)
