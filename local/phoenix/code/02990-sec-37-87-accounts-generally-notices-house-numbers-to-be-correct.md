@@ -1,0 +1,3 @@
+# Sec. 37-87. Accounts generally; notices; house numbers to be correct.
+
+The Department will identify all water accounts in its records by the house number and street name. The Department will send all notices regarding water accounts, and all notices regarding any other matter pertaining to the City water supply to any property, to the house number and street name of the property. The customer may submit a written request to have notices sent instead to an email address or to an address other than the service account address. Changes of address or notifications of an incorrect address must be promptly submitted to the Department. (Ord. No. G-6741, § 2 (Exh. A), 2020)
