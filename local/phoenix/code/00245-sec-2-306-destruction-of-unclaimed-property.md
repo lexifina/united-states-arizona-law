@@ -1,0 +1,3 @@
+# Sec. 2-306. Destruction of unclaimed property.
+
+After the expiration of the period provided for in 2-301(a), articles of no monetary worth which are not needed for prosecution may be summarily destroyed without preparing and serving the notice of disposition provided for in 2-302. After the expiration of the claim periods provided for in 2-304, all remaining unclaimed property which is not needed for prosecution and which is deemed to be of limited value or which is a thing which is commonly not the subject of sale, except firearms, may be destroyed by the Police Department. All unclaimed firearms, regardless of value, shall be disposed of pursuant to section 2-306.01. (Ord. No. G-1785, § 1; Ord. No. G-2280, § 1; Ord. No. G-2467, § 4; Ord. No. G-3715, § 2)
