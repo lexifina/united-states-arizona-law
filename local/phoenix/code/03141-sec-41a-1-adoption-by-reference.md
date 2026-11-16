@@ -1,0 +1,3 @@
+# Sec. 41A-1. Adoption by reference.
+
+The document on file with the City Clerk, marked, known, and designated as the "Zoning Fee Schedule," and each and all of the terms and provisions thereof are hereby adopted and made a part hereof as if set forth at length. (Ord. No. G-3377, § 1; Ord. No. G-3421, § 1; Ord. No. G-3428, § 1; Ord. No. G-3547, § 1; Ord. No. G-3655, § 1; Ord. No. G-3985, § 1, 1997; Ord. No. G-4192, § 1, 1999; Ord. No. G-4270, § 1, 2000; Ord. No. G-4365, § 1, 2001; Ord. No. G-4555, 2003; Ord. No. G-4681, 2005; Ord. No. G-5137, §§ 2, 3, 2008; Ord. No. G-5138, §§ 2, 3, 2008; Ord. No. G-5380, § 11, 2009; Ord. No. G-5391, § 1(App. A), 2009; Ord. No. G-5611, 2011)
