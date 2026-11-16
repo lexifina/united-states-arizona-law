@@ -1,0 +1,3 @@
+# Sec. 28-13. Interceptors—Type; capacity; location.
+
+Interceptors must be of a type and capacity approved by the Director. The Director will maintain a list of approved interceptors, which will be published by the Department. Additional type and capacity requirements are established in policy and the current adopted plumbing code, and will be published by the Department. All interceptors must be located as to be free from obstructions, and readily and easily accessible for cleaning and inspection. If an interceptor is located in a potentially hazardous location, such as active traffic locations, the Director reserves the right to temporarily close the area to traffic to allow inspection of the device. (Ord. No. G-1935, § 2; Ord. No. G-6740, § 1, 2020)
