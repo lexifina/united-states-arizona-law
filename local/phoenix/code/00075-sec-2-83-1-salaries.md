@@ -1,0 +1,6 @@
+# Sec. 2-83.1. Salaries.
+
+A. A Judge of the City Court is entitled to receive an annual salary in an amount as provided for by the Council of the City of Phoenix and in addition thereto, each Judge of the City Court shall be entitled to receive the same benefits, including increases to base wages, as provided for in the middle management pay plan of the City.
+B. A Judge of the City Court designated as the Assistant Presiding Judge by the Presiding Judge pursuant to Section 2-83(8) is entitled to receive an annual salary in an amount equal to 110 percent of the salary paid to a Judge of the Phoenix City Court and in addition thereto, the Assistant Presiding Judge shall be entitled to receive the same benefits, including increases to base wages, as provided for in the executive pay plan of the City of Phoenix.
+
+C. The salary of the Presiding Judge of the Municipal Court of the City of Phoenix shall be in an amount as provided for by the Council of the City of Phoenix and, in addition thereto, the Presiding Judge shall be entitled to the same fringe benefits as provided for in the executive pay plan of the City of Phoenix. (Ord. No. G-1704, § 1; Ord. No. G-1883, § 1; Ord. No. G-3174, § 1; Ord. No. G-3205, § 1; Ord. No. G-4579, § 1, 2004; Ord. No. G-6941, § 1, 2022)
