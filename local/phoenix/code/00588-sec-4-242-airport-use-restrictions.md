@@ -1,0 +1,3 @@
+# Sec. 4-242. Airport use restrictions.
+
+Notwithstanding any other provisions of this Article, no use may be made of land or water within any zone established by this Article that will create electrical interference with navigational signals or radio communication between an airport and aircraft, make it difficult for pilots to distinguish between airport lights and others, result in glare in the eyes of pilots using an airport, impair visibility in the vicinity of an airport, wildlife hazards or otherwise in any way endanger or interfere with the landing, takeoff, or maneuvering of aircraft intending to use an airport. (Ord. No. G-5179, § 1, 2008)
