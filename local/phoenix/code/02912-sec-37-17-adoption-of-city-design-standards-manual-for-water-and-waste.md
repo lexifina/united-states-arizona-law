@@ -1,0 +1,5 @@
+# Sec. 37-17. Adoption of City Design Standards Manual for Water and Wastewater Systems.
+
+The Director will prepare and maintain a City Design Standards Manual for Water and Wastewater Systems with policies, standards, procedures, and practices related to compliance with this chapter. The Design Standards Manual for Water and Wastewater Systems is a comprehensive, state-of-the-practice water and wastewater design document that addresses water and wastewater design criteria, water distribution and transmission systems, wastewater collection including lift stations, and force main requirements for public and private development within the City. For the purposes of this chapter, the City Design Standards Manual for Water and Wastewater Systems includes the checklists, engineering details, policies and procedures, and specifications and details referenced and used in the City Design Standards Manual. The Design Standards Manual for Water and Wastewater Systems will be on file in the Office of the City Clerk and will be available on the Department’s website. (Ord. No. G-6741, § 2 (Exh. A), 2020)
+
+---
