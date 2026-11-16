@@ -1,0 +1,3 @@
+# Sec. 4-135. Revocation or denial of permit.
+
+Permits will be revoked or denied by the Aviation Director when he has evidence that a permittee has violated any condition of the permit. Notice of revocation or denial of a permit shall be in writing supported by a statement of facts and witnesses, and personally served on permittee or applicant or by certified mail, return receipt requested. The aggrieved party shall have seven days from receipt of service to request a hearing before the City Manager or his designee. If requested, a hearing will be conducted as soon as reasonably practicable. (Ord. No. G-4116, § 2, 1998)
