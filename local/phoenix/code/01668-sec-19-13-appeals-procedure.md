@@ -1,0 +1,7 @@
+# Sec. 19-13. Appeals procedure.
+
+A. When the designated or authorized City official, as listed in this chapter; Articles I, II and III of Chapter 7; Articles I, III, IV, V, VI, VII, X, XII, XIV and XV of Chapter 10; Division 2, Article III of Chapter 2; and Article II of Chapter 31 issues an order of denial, nonrenewal, suspension or revocation of a license or denial of a reasonable accommodation request under Article XV of Chapter 10, notice thereof must be sent to the applicant or licensee by certified mail or by hand delivery. The applicant or licensee may appeal said notice of denial, nonrenewal, revocation or suspension or, where applicable, a denial of a reasonable accommodation request to the License Appeal Board within ten days of receipt of said notice.
+
+B. The notice of appeal shall be in writing and shall be addressed to the License Appeal Board, in care of the City Clerk, Phoenix City Hall, 200 W. Washington Street, 15th Floor, Phoenix, Arizona 85003.
+
+C. Time for appeal shall be computed under the Federal Rules of Civil Procedure, Rule 6(a). The tenth day shall end at 5:00 p.m. MST. Any letters or requests for appeal submitted after said time or not in conformity with these provisions shall not be heard. (Code 1962, § 24-85; Ord. No. G-1601, § 1; Ord. No. G-3667, § 5; Ord. No. G-3683, § 44; Ord. No. G-3836, § 1; Ord. No. G-4292, § 1, 2000; Ord. No. G-4571, § 3, 2004; Ord. No. G-5462, § 40, 2009; Ord. No. G-6453, 2018)
