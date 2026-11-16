@@ -1,0 +1,5 @@
+# Sec. 10-144. Loitering and exterior lighting and monitoring requirements.
+
+A. It shall be the duty of the licensee of a sexually oriented business to: (a) initiate and enforce a no loitering policy within the external boundaries of the real property upon which the sexually oriented businesses is located; (b) post conspicuous signs stating that no loitering is permitted on such property; (c) designate one or more employees to monitor the activities of persons on such property by visually inspecting such property at least once every thirty minutes or inspecting such property by use of video cameras and monitors; and (d) provide adequate lighting of the exterior premises to provide for visual inspection or video monitoring to prohibit loitering. The video cameras and monitors shall operate continuously at all times that the premises is open for business. The monitors shall be installed within a manager’s station.
+
+B. It shall be unlawful for a person having a duty under this section to knowingly fail to fulfill that duty. (Ord. No. G-3671, § 2; Ord. No. G-3775, § 13)
