@@ -1,0 +1,3 @@
+# Sec. 31-61. Duty of abutting property owners; construction by City.
+
+It shall be the duty of the owner of any lot or parcel abutting upon any proposed sidewalk to proceed to construct such sidewalk as provided by the terms of the resolution of the City Council. Upon the failure of such owner to comply with such resolution and the notice provided in the preceding section, the City shall have the right to construct such sidewalks and assess the costs and expenses thereof to the abutting property owner. From and after the entering of the assessment upon the records of the City, such costs shall be a lien against the property and shall be entered upon the tax rolls of the City and be collected as other taxes. (Code 1962, § 35-73)
