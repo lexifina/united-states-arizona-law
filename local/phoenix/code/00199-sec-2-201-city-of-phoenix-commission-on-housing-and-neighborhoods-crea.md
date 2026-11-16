@@ -1,0 +1,3 @@
+# Sec. 2-201. City of Phoenix Commission on Housing and Neighborhoods—Creation; members.
+
+There is hereby created a City of Phoenix Commission on Housing and Neighborhoods to consist of not less than eleven or more than fifteen members to be appointed by the Mayor, subject to approval of the City Council. The Mayor shall endeavor to appoint a commission that is racially and ethnically diverse, and includes members of labor, financial, business, professional and public interest groups. (Ord. No. G-1108, § 1; Ord. No. G-1127, § 1; Ord. No. G-1172, § 1; Ord. No. G-2819, § 1; Ord. No. G-3744, § 1; Ord. No. G-4355, § 1, 2001; Ord. No. G-4714, § 1, 2005)
