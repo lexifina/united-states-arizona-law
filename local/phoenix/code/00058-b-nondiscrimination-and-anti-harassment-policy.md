@@ -1,0 +1,3 @@
+# B. Nondiscrimination and anti-harassment policy.
+
+When acting in the course and scope of their duties during their term of office, City of Phoenix elected officials, board members, and volunteers must not by words or conduct harass or discriminate against any person based on the person’s race, color, religion, sex, national origin, ethnicity, age, sexual orientation, marital status, gender, gender identity or expression, or disability. In addition, City of Phoenix elected officials, board members, and volunteers must not retaliate against any person who makes a complaint of discrimination or participates in the investigation of a complaint.
