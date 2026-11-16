@@ -1,0 +1,3 @@
+# Sec. 37-69. Charges to the customer.
+
+The Department will bill a customer for all rates, rate components, charges, fees and penalties for water supplied to the customer from the City public water system, including charges for meters supplied, installed or repaired, charges for labor or materials furnished for installing any service connection or for tapping City mains, charges for turning water on or off, and all fines and penalties assessed or imposed by this chapter or the rules of the Department. The customer must pay all validly billed rates, rate components, charges, fees and penalties. (Ord. No. G-6741, § 2 (Exh. A), 2020)
