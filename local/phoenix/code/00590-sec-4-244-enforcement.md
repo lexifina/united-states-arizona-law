@@ -1,0 +1,4 @@
+# Sec. 4-244. Enforcement.
+
+A. Zoning Administrator. It shall be the duty of the Zoning Administrator, or their designee, to administer and enforce this Article with such duties and powers granted to them through the City of Phoenix Zoning Ordinance. A building permit shall not be issued by the City for any building or obstacle which does not comply with this Article unless a variance is first obtained. Applications for variances from this Article shall be made on a form available in the Office of the Zoning Administrator, and shall be transmitted to the Airport Board of Adjustment for hearing and decision.
+B. Variances. Any person aggrieved by a decision or interpretation of the Zoning Administrator in enforcing this Ordinance, may appeal that decision or interpretation to the Board. (Ord. No. G-5179, § 1, 2008)
