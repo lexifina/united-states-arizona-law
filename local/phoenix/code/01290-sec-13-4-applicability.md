@@ -1,0 +1,4 @@
+# Sec. 13-4. Applicability.
+
+The provisions of this article shall apply to the rights and remedies of the City of Phoenix to recover taxes, fees, penalties and interest due to the City of Phoenix arising out of liabilities or obligations created by the privilege license tax, Article IV of Chapter 14; use tax, Article VI of Chapter 14; cable television license fees, Article III of Chapter 5; alcoholic beverage permit taxes and fees, Article II of Chapter 6; amusement application and license fees, Article II of Chapter 7; business application, license, transaction and permit fees, Chapter 10; business
+application, transaction and license fees, Articles I and IV of Chapter 19; or street vendors’ license fees, Article II of Chapter 31; all of the Phoenix City Code. (Ord. No. G-2075, § 1; Ord. No. G-2097, § 2; Ord. No. G-2976, § 3; Ord. No. G-3192, § 2; Ord. No. G-5349, § 1, 2009; Ord. No. G-5619, 2011)
