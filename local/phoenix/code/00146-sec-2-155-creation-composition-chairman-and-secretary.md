@@ -1,0 +1,3 @@
+# Sec. 2-155. Creation; composition; chairman and secretary.
+
+There is hereby created a committee to be known as the Human Resources Committee which shall consist of the City Manager, who shall act as chairman, the Human Resources Director, who shall act as secretary, and a third member to be chosen from time to time by the other two members, such third member to be appointed from among the directors and department heads, for the purpose of enabling such persons to become familiar with the personnel program and with the integration of all City positions and personnel into the classification and pay plans. (Code 1962, § 2-76; Ord. No. G-5444, § 3, 2009)
