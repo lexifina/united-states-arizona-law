@@ -1,0 +1,5 @@
+# Sec. 42-12. Offers of judgment; binding effect.
+
+A. In addition to the settlement authority provided herein, the City shall have the authority to file any offer of judgment with respect to the City and any covered corporation, covered City entity or covered individual for whom the City has undertaken the defense and indemnification without reservation, following notice to but without requiring the approval of such corporation, entity or individual; upon condition that such offer shall constitute the irrevocable obligation of the City to pay such offer if properly accepted under applicable statutes or court rules, and shall further constitute the obligation of the City to, upon payment of such offer, secure the dismissal or satisfaction of judgment in complete indemnification of any individual or entity for whom such offer was filed.
+
+B. The level of authorization for any offer of judgment shall be the same as for settlement of a claim or demand under Section 42-11. (Ord. No. G-4186, §§ 1, 2, 1999; Ord. No. G-5618, 2011)
