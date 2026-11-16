@@ -1,0 +1,3 @@
+# Sec. 31-13. Obstructing visibility at intersections.
+
+a. On all corner lots at public street intersections in any area zoned as residential there shall be no fence, wall, hedge or other landscaping higher than three feet, nor any obstruction to vision other than a post, column or tree not exceeding one foot in its greatest cross-sectional dimension between a height of three feet and a height of ten feet above the established grade of either street within that triangular area (unobstructed sight triangle) formed by the lot lines on the street side of such lot and a diagonal line joining points located at distances from the point of their intersection as enumerated in the following table:
