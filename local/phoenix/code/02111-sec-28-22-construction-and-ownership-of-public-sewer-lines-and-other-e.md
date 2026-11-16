@@ -1,0 +1,3 @@
+# Sec. 28-22. Construction and ownership of public sewer lines and other equipment maintained by Water Services Department.
+
+The ownership of all public sewer lines, pumping stations, treatment facilities, and equipment and other appurtenances to the sewer system maintained, or accepted for maintenance, by the Department will vest exclusively in the City, and in no case will the owner of any premises have a legal or equitable right or interest to any part thereof except where otherwise provided in the City Code. (Ord. No. G-1935, § 2; Ord. No. G-2649, § 2; Ord. No. G-3346, § 2; Ord. No. G-5444, § 3, 2009; Ord. No. G-5590, § 1, 2011; Ord. No. G-6740, § 1, 2020)
