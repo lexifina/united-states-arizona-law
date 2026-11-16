@@ -1,0 +1,3 @@
+# Sec. 31-35. Permit—Required; approved by Planning and Development Director.
+
+It shall be unlawful for any person to make, build, construct or remove any pavement or pavement widening, driveway, sidewalk, curb, gutter, pipeline, except pipelines provided for in the Plumbing Code, or grade, oil or gravel any public street of the City, without first having received a written permit from the Planning and Development Director, the plan for which has been approved by the Planning and Development Director. Work described in this section that proceeds without the required permit shall be subject to the investigation and remediation fee set forth in appendix A.2 of the City Code. (Code 1962, § 35-50; Ord. No. G-3313, § 1; Ord. No. G-3346, § 3; Ord. No. G-5590, § 1, 2011)
