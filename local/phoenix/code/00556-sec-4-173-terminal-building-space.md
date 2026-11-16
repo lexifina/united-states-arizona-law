@@ -1,0 +1,13 @@
+# Sec. 4-173. Terminal building space.
+
+A. Commercial aircraft operators who occupy terminal space shall pay the terminal rates and charges at Phoenix Sky Harbor International Airport as provided in subsection B of this section.
+
+B. Airline rates and charges to be paid for the use of the terminals, cargo areas, and ground service equipment are set forth in the airline rates and charges schedule.
+
+C. Jointly occupied terminal space costs shall be prorated on the basis of 20 percent distributed equally among the joint users and 80 percent distributed in proportion to each joint user’s enplaned passenger count. Effective January 1, 2012, in lieu of the above described proration of costs, and applicable only to airlines enplaning less than one percent of total enplanements at Phoenix Sky Harbor International Airport, jointly occupied terminal space costs shall be distributed in proportion to each joint user’s enplaned passenger count.
+
+D. All rents and fees assessed in accordance with this section are due and payable prorated monthly in advance on the first day of each month, and are delinquent if not received in the office of the Aviation Director by the tenth day of the month. Rents and fees shall be deemed delinquent and assessed a delinquent account fee in accordance with Section 4-7.
+
+E. Each commercial aircraft operator shall pay monthly in advance for its exclusive and jointly occupied terminal building space, at the rates per square foot per year as provided in subsection B of this section, and in accordance with the procedure of subsection D of this section.
+
+F. Each commercial aircraft operator shall pay its proportionate share of any deficiency the City incurs when terminal space costs exceed revenues received from said operators under this section in any fiscal year of the City; conversely, when such revenues exceed the City’s cost to provide the facilities each commercial aircraft operator shall be credited with its proportionate share of the excess. (Ord. No. G-4116, § 2, 1998; Ord. No. G-4190, § 1, 1999; Ord. No. G-4276, § 1, 2000; Ord. No. G-4315, § 1, 2000; Ord. No. G-4353, § 1, 2001; Ord. No. G-4400, § 1, 2001; Ord. No. G-4440, § 1, 2002; Ord. No. G-4475, § 1, 2002; Ord. No. G-4518, § 1, 2003; Ord. No. G-4612, § 1, 2004; Ord. No. G-4708, § 1, 2005; Ord. No. G-4803, § 1, 2006; Ord. No. G-4908, § 1, 2007; Ord. No. G-5160, § 1, 2008; Ord. No. G-5361, § 1, 2009; Ord. No. G-5429, § 1, 2009; Ord. No. G-5516, § 1, 2010; Ord. No. G-5621, 2011; Ord. No. G-5704, 2012; Ord. No. G-5807, 2013; Ord. No. G-5917, 2014; Ord. No. G-6039, 2015; Ord. No. G-6169, 2016; Ord. No. G-6321, 2017; Ord. No. G-6394, 2017)
