@@ -1,0 +1,3 @@
+# Sec. 8-19. Incorporation by reference.
+
+A.R.S. § 11-1002 (powers and duties of the State Veterinarian and the Arizona Department of Agriculture), A.R.S. § 11-1003 (powers and duties of Department of Health Services), A.R.S. § 11-1010 (anti-rabies vaccination—vaccination and license stations), A.R.S. § 11-1016 (removing impounded animals), A.R.S. § 11-1017 (unlawful keeping of dogs), and A.R.S. § 11-1020 (dogs; liability) be and same are hereby incorporated by reference into this ordinance as if such sections were fully set forth herein. (Ord. No. G-1872, § 3; Ord. No. G-1909, § 3; Ord. No. G-2932, § 2)
