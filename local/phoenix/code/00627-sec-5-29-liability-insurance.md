@@ -1,0 +1,3 @@
+# Sec. 5-29. Liability insurance.
+
+A. During the term of the license, the licensee must file with the City and continuously maintain for the benefit of the City, the public and the licensee a commercial general liability insurance policy, written on an occurrence basis, that covers losses related to the licensee’s cable system and appurtenances. The insurance must cover claims that result from any act, omission or negligence of the licensee or its officers, agents, representatives, and employees during all times that the licensee will be operating the cable system. The minimum types of coverage and limits of liability coverage are:
