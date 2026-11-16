@@ -1,0 +1,3 @@
+# Sec. 26-8. Retention of library books or other library property after notice to return unlawful.
+
+It shall be unlawful to retain any book, newspaper, magazine, pamphlet, manuscript or other property belonging in or to, or on deposit with, the Phoenix public library, or any branch or bookmobile operated in connection therewith, for a period exceeding twenty-one days after notification by first class mail to the borrower’s address on file with such library, given after the expiration of the time during which by the rules of the library such article or other property may be kept; such notice shall bear on its face a copy of this section. (Code 1962, § 30-7.1)
