@@ -1,0 +1,5 @@
+# Sec. 32A-23. Adoption of City of Phoenix Stormwater Policies and Standards Manual.
+
+The Street Transportation Department Director in coordination with the Planning and Development Director shall prepare and maintain a City of Phoenix Stormwater Policies and Standards Manual with policies, standards, procedures, and practices related to stormwater management and compliance with this code. The City of Phoenix Stormwater Policies and Standards Manual is a comprehensive, state-of-the-practice drainage design document that addresses flood hydrology, stormwater drainage facilities, grading requirements and floodplain regulation and shall govern all drainage requirements for development, public and private, within the City of Phoenix. The City of Phoenix Stormwater Policies and Standards Manual shall be placed on file in the office of the City Clerk and shall be available to the public on the City of Phoenix website, www.phoenix.gov. (Ord. No. G-2786, § 6; Ord. No. G-3313, § 1; Ord. No. G-3887, § 1; Ord. No. G-5590, § 1, 2011; Ord. No. G-5707, 2012)
+
+---
