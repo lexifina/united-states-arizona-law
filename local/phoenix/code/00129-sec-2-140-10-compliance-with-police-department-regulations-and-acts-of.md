@@ -1,0 +1,3 @@
+# Sec. 2-140.10. Compliance with Police Department regulations and acts of the Council.
+
+Reserve Police Officers shall adhere to and be governed by the rules and regulations laid down for the guidance of regular Police Officers insofar as such rules and regulations are applicable to and consistent with the special class of duty prescribed for Reserve Police Officers by the Director of the Police Department. Reserve Police Officers shall also comply with all other applicable ordinances, rules and regulations adopted by the City Council and as instructed by the Director of the Police Department. (Ord. No. G-904, § 1; Ord. No. G-5444, § 3, 2009)
