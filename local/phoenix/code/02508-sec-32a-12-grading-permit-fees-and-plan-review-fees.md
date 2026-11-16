@@ -1,0 +1,5 @@
+# Sec. 32A-12. Grading permit fees and plan review fees.
+
+A. Before issuance of a grading permit, the Planning and Development Director shall collect the fees set forth in Appendix A.2 of the City Code. Such fees shall be paid in lawful money of the United States or by collectible draft or check. Should such draft or check be uncollectible within a reasonable time, the permit shall be null and void. The application for permit shall state the quantity of excavation and fill involved. For excavation and fill on the same site, the fee shall be based on the volume of the excavation or fill, whichever is greater.
+
+B. The Planning and Development Director shall collect the fees set forth in Appendix A.2 of the City Code before providing grading and drainage plan review services. (Ord. No. G-1177, § 1; Ord. No. G-1192, § 1; Ord. No. G-1203, § 3; Ord. No. G-2216, § 1; Ord. No. G-2225, § 2; Ord. No. G-2511, § 1; Ord. No. G-2628, § 1; Ord. No. G-2786, §§ 2, 3; Ord. No. G-3010, § 1; Ord. No. G-3127, § 2; Ord. No. G-3313, § 1; Ord. No. G-3346, § 5; Ord. No. G-5590, § 1, 2011)
