@@ -1,0 +1,6 @@
+# Sec. 5-92. Application fees for initial license.
+
+A. Notwithstanding any other requirement of this chapter, each applicant for an initial license must furnish with its proposal a nonrefundable filing fee in the amount of $10,000.00 by certified or cashier’s check made payable to the City of Phoenix. No proposal for an initial license shall be considered without receipt of said check.
+
+B. All checks received will be deposited to an account of the City and will serve to recover expenses incurred by the City in the preparation and granting of initial licenses and regulation of licenses pursuant to this chapter.
+C. Any licensee under an initial license, upon acceptance of such initial license, shall reimburse all additional expenses, including, but not limited to, any and all administrative, engineering, publication, or legal costs and consultants’ expenses incurred in connection with the processing, evaluation and preparation of documents relating to the initial license. The City shall document all such expenses by invoice. If expenses exceed the total amount of filing fees collected from the applicant(s), the licensee shall pay to the City the excess amount within 60 days of written demand by the City. (Ord. No. G-6034, 2015)
