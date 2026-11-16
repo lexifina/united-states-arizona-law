@@ -1,0 +1,7 @@
+# Sec. 18-106. Small Business Enterprise Subcontracting Goals Oversight Committee.
+
+A. The City Manager shall appoint a Small Business Enterprise Subcontracting Goals Oversight Committee (Oversight Committee) to monitor implementation of the SBE participation program established by this article. The Oversight Committee shall review and comment on the City Manager’s administrative rules designed to implement the ordinance codified in this article and periodically review and comment on the City’s progress in meeting the objectives of the SBE Subcontracting Goals Program. SBE Oversight Committee membership shall consist of up to eight persons and will be composed of standing and ad hoc members. There will be four standing members who are permanent representatives and will include: the City Engineer; the Equal Opportunity Department Director; a management/board representative of the Arizona Chapter, Associated General Contractors of America (AZAGC), and Associated Minority Contractors of Arizona (AMCA). There will be up to four ad hoc members will consist of up to two representatives each from the AZAGC and the AMCA.
+
+B. The revisions herein to this article shall not apply to any contract publicly advertised before the effective date of the ordinance codified in this article or to any contract executed before the effective date of the ordinance codified in this article. (Ord. No. G-5518, § 1, 2010; Ord. No. G-6742, § 1, 2020)
+
+---
