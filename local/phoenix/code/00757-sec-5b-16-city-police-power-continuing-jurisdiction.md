@@ -1,0 +1,5 @@
+# Sec. 5B-16. City police power; continuing jurisdiction.
+
+a. The provider shall at all times be subject to all lawful exercise of the police power by the City, including any and all chapters, rules, or regulations which the City has adopted or may adopt, and all laws, rules, regulations, orders, and policies of the State and the United States government. In the event of a conflict between this chapter and other provisions of the City Code, the stricter requirement shall apply.
+
+b. The City shall have continuing jurisdiction and supervision over any facilities located within or on City rights-of-way. However, it is recognized that the daily administrative, supervisory, and enforcement responsibilities of the provisions of this chapter shall be delegated and entrusted to the City Manager or designee to interpret, administer, and enforce the provisions of this chapter, and to promulgate standards regarding the construction, reconstruction, relocation, maintenance, dismantling, abandonment, or use of the facilities within the City rights-of-way. (Ord. No. G-4060, § 1, 1997)
