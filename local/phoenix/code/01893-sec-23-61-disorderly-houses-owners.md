@@ -1,0 +1,5 @@
+# Sec. 23-61. Disorderly houses—Owners.
+
+a. It shall be unlawful for the owner, his agent or employee, or any person having charge or control of any house, building, apartment, room or premises to rent or lease any such house, building, apartment, room or premises to any person to be used as a place of prostitution or to knowingly permit any such house, building, apartment, room or premises to be used for prostitution or for immoral purposes or practices, and any such owner, agent, employee or person violating any of the provisions of this section shall be guilty of a misdemeanor.
+
+b. The owner or person having charge or control of any house, building, apartment, room or premises shall be and is hereby authorized to summarily remove and eject from such house, building, apartment, room or premises, any tenant, subtenant, lessee or sublessee or any person who shall commit any act of prostitution, or any immoral act or practice or who shall knowingly suffer or permit to be committed any act of prostitution or any immoral act or practice in or about such house, building, apartment, room or premises. (Code 1962, § 27-22; Ord. No. G-2286, § 1)
