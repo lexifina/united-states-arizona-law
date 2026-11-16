@@ -1,0 +1,3 @@
+# Sec. 32-2. Purpose and intent.
+
+The purpose of this chapter is to provide for the orderly growth and harmonious development of the City of Phoenix; to ensure adequate traffic circulation through coordinated street systems with relation to major thoroughfares, adjoining subdivisions, and public facilities; to achieve individual property lots of reasonable utility and livability; to secure adequate provisions for water supply, drainage, sanitary sewerage, and other health requirements; to ensure consideration for adequate sites for schools, recreation areas, and other public facilities; to promote the conveyance of land by accurate legal description, and to provide logical procedures for the achievement of this purpose. (Ord. No. G-3588, § 2; Ord. No. G-5707, 2012)
