@@ -7,7 +7,7 @@
   "history": "current-only",
   "history_from": "1971-02-01",
   "record_to": "2026-12-01",
-  "record_note": "The Arizona Legislature publishes only the current text of each section, with no earlier versions or history notes, so each act has one version here: the text as retrieved on the day given in the table of README.md. The online compilation includes the 2026 session and reflects the law effective on January 1 following the most recent session. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 3,009 versions are secondary copies (official source blocked or without a free copy), each labelled.",
+  "record_note": "The Arizona Legislature publishes only the current text of each section, with no earlier versions or history notes, so each act has one version here: the text as retrieved on the day given in the table of README.md. The online compilation includes the 2026 session and reflects the law effective on January 1 following the most recent session. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 3,009 versions are secondary copies (official source blocked or without a free copy), each labelled. On 2026-12-01 every root-level folder of the first builds moved, unchanged, into the standard layout (code/, constitution/, session-laws/<year>/, administrative-code/, court-rules/) in one documentation commit; data/layout-moves.tsv lists each old and new folder, and readers follow each file's history across the move.",
   "built": "2026-11-10",
   "in_force_trailer": "In-force",
   "has_future_branch": false,
@@ -31,7 +31,7 @@
   },
   "reuse": "The text of the law carries no copyright: under the government edicts doctrine (Georgia v. Public.Resource.Org, Inc., 590 U.S. 255 (2020)) nobody owns works made by legislators in their official capacity, which covers the statutes and the Constitution the Arizona Legislature publishes.",
   "citation": {
-    "file": "(title-[0-9]+-chapter-[0-9a-z-]+)/([0-9]+-[0-9]+)\\.md",
+    "file": "((?:code/uncodified/|code/|constitution/|session-laws/[0-9]{4}/|administrative-code/|court-rules/)?title-[0-9]+-chapter-[0-9a-z-]+)/([0-9]+-[0-9]+)\\.md",
     "cites": "(§§ ?|§ ?|[Ss]ections? |A[.]R[.]S[.] ){n}([^0-9.]|[.]([^0-9]|$)|$)",
     "note": "files are title-<n>-chapter-<NN>/<section>.md, the section number as cited (A.R.S. § 13-1105 is title-13-chapter-11/13-1105.md); decimal sections (13-3875.01 -> 13-3875-01.md) and the Constitution (constitution-article-NN/section-NN.md) are not matched by this rule."
   },
