@@ -1,13 +1,13 @@
 {
-  "corpus": "us/arizona/statutes",
+  "corpus": "us/arizona/acts",
   "parent": "us/federal/usc",
-  "name": "Constitution of the State of Arizona and the Arizona Revised Statutes",
-  "label": "Arizona statutes",
+  "name": "Arizona law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Arizona law",
   "language": "en",
   "history": "current-only",
-  "history_from": "2026-10-30",
-  "record_to": "2026-11-10",
-  "record_note": "The Arizona Legislature publishes only the current text of each section, with no earlier versions or history notes, so each act has one version here: the text as retrieved on the day given in the table of README.md. The online compilation includes the 2026 session and reflects the law effective on January 1 following the most recent session.",
+  "history_from": "1971-02-01",
+  "record_to": "2026-12-01",
+  "record_note": "The Arizona Legislature publishes only the current text of each section, with no earlier versions or history notes, so each act has one version here: the text as retrieved on the day given in the table of README.md. The online compilation includes the 2026 session and reflects the law effective on January 1 following the most recent session. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 3,009 versions are secondary copies (official source blocked or without a free copy), each labelled.",
   "built": "2026-11-10",
   "in_force_trailer": "In-force",
   "has_future_branch": false,
@@ -35,5 +35,11 @@
     "cites": "(§§ ?|§ ?|[Ss]ections? |A[.]R[.]S[.] ){n}([^0-9.]|[.]([^0-9]|$)|$)",
     "note": "files are title-<n>-chapter-<NN>/<section>.md, the section number as cited (A.R.S. § 13-1105 is title-13-chapter-11/13-1105.md); decimal sections (13-3875.01 -> 13-3875-01.md) and the Constitution (constitution-article-NN/section-NN.md) are not matched by this rule."
   },
-  "tool": "tools/az.py"
+  "tool": "tools/az.py",
+  "path": "united-states/arizona/acts",
+  "code": "US-AZ",
+  "coverage": "9,676 dated versions of 35,153 files from 1971-02-01 to 2026-12-01: constitution 353 files; code 25,911 files; session laws 2,574 files, 2018-2026; administrative code 355 files; register 2 files, 2007-2010; court rules 609 files; city codes (2 cities) 5,349 files",
+  "checked_on": "2026-12-01",
+  "publisher": "Arizona Legislature",
+  "future_branch": "future"
 }
