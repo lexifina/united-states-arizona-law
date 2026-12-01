@@ -13,7 +13,7 @@ The Constitution of the State of Arizona and titles of the Arizona Revised Statu
 
 | Folder | What | Sections | Retrieved |
 | --- | --- | ---: | --- |
-| `constitution-article-NN/`, `constitution-preamble/` | Constitution of the State of Arizona: preamble and 29 articles | 323 | 2026-10-30 |
+| `constitution-article-NN/`, `constitution/preamble/` | Constitution of the State of Arizona: preamble and 29 articles | 323 | 2026-10-30 |
 | `title-1-chapter-NN/` | Arizona Revised Statutes, Title 1 (General Provision): 8 of 8 chapters | 66 | 2026-11-10 |
 | `title-3-chapter-NN/` | Arizona Revised Statutes, Title 3 (Agriculture): 17 of 17 chapters | 734 | 2026-11-10 |
 | `title-4-chapter-NN/` | Arizona Revised Statutes, Title 4 (Alcoholic Beverages and Alternative Nicotine Products): 4 of 4 chapters | 89 | 2026-11-10 |
@@ -77,7 +77,7 @@ The Legislature's site says the compilation includes the sections revised by the
 | Every change to a section (after later builds) | `git log -p -- constitution-article-02/section-04.md` |
 | Who is credited for each line | `git blame <file>` |
 
-Files: each A.R.S. chapter is a folder, `title-13-chapter-11/13-1105.md` is A.R.S. § 13-1105 (Title 13, Chapter 11), and a decimal section such as § 13-3875.01 is `13-3875-01.md` (file names have no dots); `tools/az.py` finds the folder for you. `constitution-article-02/section-04.md` is Ariz. Const. art. 2, § 4; Article 6.1 is `constitution-article-06-1/`, a section such as art. 2, § 2.1 is `section-02-1.md`, and Article 4's two parts are `part-1-section-NN.md` and `part-2-section-NN.md`. Where two ballot measures amended a section differently, the Legislature prints both texts, and so does this record: art. 5, § 1 is `section-01.md` and its "Version 1" ("Version amended by 1992 Proposition 107") is `section-01-version-1.md`; which one governs is for the reader to judge from the measures themselves. The A.R.S. do the same where a session law leaves two texts of a section: § 13-1204's second text ("(L26, Ch. 177, sec. 2)", listed as "Version 2" in the Legislature's index) is `13-1204-version-2.md`. Each file starts with the section's heading line as printed (`# 13-101. Purposes`), then one paragraph per line, as the page prints them.
+Files: each A.R.S. chapter is a folder, `code/title-13-chapter-11/13-1105.md` is A.R.S. § 13-1105 (Title 13, Chapter 11), and a decimal section such as § 13-3875.01 is `13-3875-01.md` (file names have no dots); `tools/az.py` finds the folder for you. `constitution/article-02/section-04.md` is Ariz. Const. art. 2, § 4; Article 6.1 is `constitution/article-06-1/`, a section such as art. 2, § 2.1 is `section-02-1.md`, and Article 4's two parts are `part-1-section-NN.md` and `part-2-section-NN.md`. Where two ballot measures amended a section differently, the Legislature prints both texts, and so does this record: art. 5, § 1 is `section-01.md` and its "Version 1" ("Version amended by 1992 Proposition 107") is `section-01-version-1.md`; which one governs is for the reader to judge from the measures themselves. The A.R.S. do the same where a session law leaves two texts of a section: § 13-1204's second text ("(L26, Ch. 177, sec. 2)", listed as "Version 2" in the Legislature's index) is `13-1204-version-2.md`. Each file starts with the section's heading line as printed (`# 13-101. Purposes`), then one paragraph per line, as the page prints them.
 
 ## Dates and authors
 
